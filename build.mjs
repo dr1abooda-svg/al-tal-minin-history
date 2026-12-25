@@ -325,7 +325,7 @@ const privacy = `<div class="privacy" id="analytics-privacy" hidden>
 
 function page(path, title, description, body, { search = false, atlas = false, library = false } = {}) {
   const prefix = path.includes("/") ? "../" : "./";
-  const current = path.startsWith("document-") ? "library" : (path.startsWith("profile-") || path.startsWith("family-") || path==="families.html") ? "people" : path.startsWith("place-") ? "explore" : path.startsWith("article-") ? "articles" :
+  const current = path.startsWith("document-") ? "library" : (path.startsWith("profile-") || path.startsWith("family-") || path==="families.html" || path==="families-review.html") ? "people" : path.startsWith("place-") ? "explore" : path.startsWith("article-") ? "articles" :
     path.startsWith("source-") ? "sources" : path.startsWith("question-") ? "questions" : path.replace(".html", "");
   const nav = Object.entries(sectionNames).map(([id, name]) =>
     `<a href="${prefix}${id}.html"${current === id ? ' aria-current="true"' : ""}>${name}</a>`).join("");
@@ -579,6 +579,7 @@ page("families.html","فهرس عائلات التل وحرنة","الأسماء
   </div>
   <details class="family-help"><summary>المصادر وحدود التغطية</summary>
     <p><a href="method.html#family-documentation">كيف نعرض درجات توثيق أخبار العائلات؟</a></p>
+    <p><a href="families-review.html">حصيلة مراجعة ملفات العائلات</a></p>
     <p>يضم الفهرس ٣٤ اسمًا في القوائم المحلية المنسوبة إلى سجلات قديمة، و٢٨ من قائمة حرنة مع أربعة في هامشها، و١٨٠ صفًا في جدول المشاع منها أسماء متكررة، و١٨٩ مدخلًا في دليل أحيكو. أضيفت صفحة شاهرلي من إفادة تربط الاسم ببرمو في التل. تتداخل هذه المجموعات ولا تجمع أعدادها لحساب عدد الأسر.</p>
     <p>جُمعت صيغ متقاربة في الهمزة والتعريف لتسهيل البحث. أبقينا بعض التهجئات منفصلة ريثما يتضح الأصل. قد يدل الاسم على شخص أو لقب أو كنية في جيل آخر. الحضور في الدليل المعاصر يدل على الفهرسة فقط، والغياب منه لا يثبت انقطاع أسرة.</p>
     <p>تتقارب مادتا المعجم المحلي ويوميات التل، كما تتكرر إحالات دراسة العلاوي في أكثر من موقع. يرجع القارئ إلى بطاقة الشاهد لمعرفة إن كان نصًا أو نقلًا أو مقتطفًا مفهرسًا. شملت المقارنة التراجم والدوريات وأرشيف الصحف وملفات المشاع وتصريحات أهل الأسر. مداخل الاسم قابلة للمراجعة متى ظهرت قسائم أصلية أو تراجم جديدة.</p>
@@ -675,6 +676,39 @@ for (const family of families) {
       </article>
     </div>`);
 }
+
+const familyReviewNotes = Object.values(familyResearch).flat();
+const assessedFamilyNotes = familyReviewNotes.filter(note => note.assessment);
+const familyReadingSources = new Set(familyReviewNotes.flatMap(note => note.refs));
+const familyReviewEditions = [
+  [25, "معيار توثيق الخبر ومراجعة العينة", 0],
+  [26, "حجج دمشق والذكر العثماني", 34],
+  [27, "المشاع وجدول الأهالي", 74],
+  [28, "قائمة حرنة وأسماء الهامش", 32],
+  [29, "الفروع والألقاب المركبة", 47],
+  [30, "القرابات والمصاهرات", 20],
+  [31, "القدوم والهجرات والانتشار", 56],
+  [32, "الشهادات الشفوية وأسماء الماضي", 19],
+  [33, "الأسماء قليلة الشواهد والرسوم المتشابهة", 29],
+  [34, "مراجعة التغطية ومواضع الأصول المطلوبة", 0],
+];
+const familyReviewDescription = "حصيلة مراجعة عوائل التل وحرنة، ومواضع الشواهد والفجوات التي بقيت بعد الإصدارات ٢٥–٣٤.";
+page("families-review.html", "حصيلة توثيق عائلات التل وحرنة", familyReviewDescription, `
+  ${heading("حصيلة توثيق عائلات التل وحرنة", "الإصدارات ٢٥–٣٤")}
+  <article class="reading">
+    <p>تضم المراجعة ${number(families.length)} صفحة و${number(familyReviewNotes.length)} قراءة مرتبطة بـ${number(familyReadingSources.size)} بطاقة مصدر. وتظهر درجة التوثيق أو حالة التحقيق بجوار ${number(assessedFamilyNotes.length)} قراءة. يمكن لبطاقتين أن تحيلا إلى أصل واحد، وقد تظهر صلة الفرع في صفحتي طرفيها.</p>
+    <p><a href="families.html">تصفح فهرس العائلات</a> · <a href="method.html#family-documentation">اقرأ درجات التوثيق</a></p>
+    <section id="review-editions"><h2>الدفعات</h2>
+      <ul>${familyReviewEditions.map(([edition,title,count])=>`<li><a href="releases.html#edition-${edition}">${number(edition)} · ${title}</a>${count ? ` · ${number(count)} صفحة في الدفعة الأساسية` : ""}</li>`).join("")}</ul>
+    </section>
+    <section id="originals"><h2>الأصول وفجوات البحث</h2>
+      <ul>
+        <li>تحدد النقول السجل ٥ والوثيقة ٢٥٦، والسجل ٦٣ والوثيقة ٢٠٢، وموضع خبر دار البخاش في عرض الكتاب. وصلنا إلى فهارس الحفظ في دمشق وإسام. صور الحجج وأرقام الأوراق الدقيقة قيد التحقيق. <a href="question-court-originals.html">حجج المحاكم</a> · <a href="document-isam-damascus-registers.html">مجموعة سجلات دمشق</a></li>
+        <li>قورنت صفوف جدول الأهالي ونقل تقسيم المشاع بفهرس المسح العقاري وأرقام الجرد. يفيد البند ٤٤٨ في البحث عن أسماء قرى القسمة، و٤٥١ في تتبّع حساب المساحات، و٤٥٥ في تتبّع رسوم الحدود على مستوى القضاء. ما زال أصل دفتر التل وصورة غلافه قيد البحث. <a href="question-commons-original.html">أصل الدفتر</a> · <a href="document-duraffourd-cadastre.html">جرد المسح العقاري</a></li>
+        <li>عُوينت صورة ص ١٠ من دليل التقسيمات الإدارية لسنة ١٩٥٢، وصورة ص ١٥ من الجزء الثاني من معجم المؤلفين. تضبط الأولى مواضع التل وحرنة ومنين في زمنها، وتضبط الثانية ترجمة أحمد المنيني في طبعة ١٩٥٧. <a href="document-syria-admin-1952.html">الدليل الإداري</a> · <a href="document-kahlala-minini-1957.html">الترجمة المصوّرة</a></li>
+      </ul>
+    </section>
+  </article>`);
 
 page("people.html", "الأعلام والعائلات", "بطاقات لأعلام وجماعات وردت لها شواهد في مواد أرشيف التل.", `
   ${heading("الأعلام والعائلات", "استكشف بطاقات الأسماء وعلاقاتها الموثّقة بالأماكن والأحداث والمصادر.")}
@@ -919,6 +953,7 @@ page("releases.html", "سجل الإصدارات", "تغييرات الموسو�
   <article class="reading">${[...releases].reverse().map(r => `<section id="edition-${r.edition}">
     <h2>الإصدار ${number(r.edition)}</h2><p>${html(r.notes)}</p>
     ${r.count ? `<p>الملفات المكتملة في الدفعة · ${number(r.count)}</p>` : `<p><a href="families.html">تصفح صفحات العائلات</a></p>`}
+    ${r.edition === 34 ? '<p><a href="families-review.html">حصيلة توثيق العائلات وما بقي قيد التحقيق</a></p>' : ""}
     ${r.edition === 15 ? `<p>راجع <a href="topics.html">حصيلة المحاور العشرة</a> و<a href="families.html">فهرس الأسر وفروعها</a>. لم نحتج إلى نقل حصة من محور إلى آخر عند إقفال الجولة.</p>
     <p>فصّلنا <a href="article-shalabi-cyprus.html#section-years">سنوات عمل زهير الشلبي</a> من بطاقة الكاتب، وأضفنا رواية الجدّين إلى <a href="article-jamous-memory.html#section-brothers">ملف جاموس</a>. وقارنّا <a href="article-counting-shares.html#section-sum">حساب المشاع</a> بجدول الأسر بعدما ظهر اختلاف المجاميع. أضفنا سؤالًا عن أقدم ذكر للتل بعدما تقدّمت إحالات الوقف على تاريخ الرحلة المتداول.</p>` : ""}
     ${r.edition === 14 ? `<h3>مراجعة المواد السابقة</h3>
@@ -993,6 +1028,8 @@ for (const question of questions) {
 }
 
 const searchRecords = [
+  { path:"families-review.html", title:"حصيلة توثيق عائلات التل وحرنة", text:familyReviewDescription,
+    group:"العائلات", periods:[], places:["al-tal","harna"], keywords:"دفعات التحقيق حجج المحاكم دفتر المشاع مراجعة الأنساب" },
   ...familyRecords,
   ...articles.map(entry => ({ path: articlePath(entry.id), title: entry.title, text: entry.summary, group: "المقالات",
     periods: [entry.period], places: places.filter(place => place.articles.includes(entry.id)).map(place => place.id),
