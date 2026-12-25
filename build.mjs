@@ -43,8 +43,95 @@ const periodsById = new Map(periods.map(period => [period.id, period]));
 const sourcesById = new Map(sources.map(source => [source.id, source]));
 
 const precisionNames = {day:"يوم محدد",month:"شهر",year:"سنة",range:"فترة",approx:"تقدير",disputed:"تاريخ مختلف عليه"};
+const families=JSON.parse(readFileSync(resolve(root, "families.json"),"utf8"));
+const byFamily=new Map(families.map(f=>[f.id,f]));
+const surname = name => name.replace(/^ال/,"").replace(/[أإآ]/g,"ا");
+families.sort((a,b)=>surname(a.name).localeCompare(surname(b.name),"ar"));
+const familyPath=id=>"families.html#"+id;
+const familyLink=id=>`<a href="${familyPath(id)}">${html(byFamily.get(id).name)}</a>`;
+const familyLabels={
+  index:"فهرس أحيكو المعاصر",alpha:"فهرس المعجم المحلي",blog:"مدخل في يوميات التل",roll:"جدول الأسر المنقول عن المشاع",
+  harna:"حرنة في عرض الدراسة العثمانية",margin:"حرنة في الهامش",historic:"اسم منسوب إلى سجل قديم",past:"من أخبار الأسماء القديمة",
+  oral:"موضوع في وصف لقاء إرث",commons:"قائمة مجموعات المشاع",note:"قراءة في المصدر",branch:"فروع في رواية المعجم",parent:"أُدرج تحت",kin:"قرابة مروية مع",journey:"رواية القدوم",route:"رواية الانتقال"
+};
+const filtersFamily={historic:"الذكر العثماني المنقول",harna:"أسماء حرنة وهوامشها",roll:"جدول الأسر المنسوب إلى ١٩٤٠",kin:"الفروع والقرابة المروية",journey:"الموطن والقدوم",index:"الدليل المعاصر",oral:"لقاءات إرث",note:"ملاحظات ومقارنات"};
+function familyTags(f){
+  return [...new Set(f.evidence.map(e=>({branch:"kin",parent:"kin",route:"journey",margin:"harna"})[e.kind]||e.kind))];
+}
+function familyText(e) {
+  switch(e.kind) {
+    case "note": return e.info;
+    case "historic":return `تضع القائمة المحلية الاسم في مجموعة «${e.info}». هذا تاريخ الذكر بحسب الناقل، ولا يؤرخ بدء الأسرة.`;
+    case "harna":return "ضمن الأسماء التي ينسبها عارض كتاب التل إلى وثائق حرنة، دون تاريخ منفرد لهذا الاسم.";
+    case "margin":return "ذكره الهامش ضمن أسماء لم يجدها الباحث في الوثائق التي راجعها. لا نعدّه ذكرًا عثمانيًا مثبتًا.";
+    case "roll":return `الصف ${number(+e.info)} بحسب ترتيب النقل، وإجمالي الأفراد فيه ${number(+e.detail)}. خانة الإناث ${e.women==="-"?"شرطة":number(+e.women)} وخانة الذكور ${number(+e.men)}. الأرقام التاريخية محل مراجعة.`;
+    case "kin":return "قرابة يرويها المصدر مع "+e.info;
+    case "parent":return "فرع منسوب في المعجم إلى "+e.info;
+    case "branch":return "من فروعه بحسب المعجم "+e.info;
+    case "journey":case "route":return `الموطن أو محطة القدوم في الرواية المحلية · ${e.info}${e.detail?" · "+e.detail:""}.`;
+    case "oral":return "سمّاه وصف الجزء الثاني المنشور في أيار ٢٠٢٣. لم يُستخرج نسب من عنوان الحلقة.";
+    case "past":return "أدرجه صاحب المشاركة في أخبار الأسر القديمة. لا نعرف من هذه القائمة إن كان اسمها أو ذريتها مستمرين اليوم.";
+    case "commons":return "ورد ضمن أسماء المجموعات في رواية قسمة الأرض. لا يُستنتج من ذلك حق عقاري قائم.";
+    default:return familyLabels[e.kind]+(e.info?" · "+e.info:"");
+  }
+}
+function familyCard(f){
+  const groups=new Map();
+  for(const e of f.evidence){
+    const key=e.source+"-"+e.kind;
+    if(!groups.has(key))groups.set(key,[]);
+    groups.get(key).push(e);
+  }
+  const rows=[...groups.values()].sort((a,b)=>Number(b[0].kind==="note")-Number(a[0].kind==="note")).map(items=>{
+    const e=items[0],s=sourcesById.get(e.source);
+    return `<li><span class="f-label">${html(familyLabels[e.kind])}</span>
+      ${e.target?items.map(t=>familyLink(t.target)).join("، "):["alpha","index","blog"].includes(e.kind)?"":items.map(t=>html(familyText(t))).join(" ")}
+      <a class="f-source" href="${sourcePath(e.source)}">${html(s.title)}</a></li>`;
+  }).join("");
+  const key=surname(f.name).charAt(0);
+  const names=[f.name,...f.variants];
+  const related=f.articles.map(id=>`<a href="${articlePath(id)}">${html(byArticle.get(id).title)}</a>`);
+  return `<details class="family-row" id="${f.id}" data-tags="${familyTags(f).join(" ")}" data-letter="${html(key)}"
+    data-words="${html([...names,...f.evidence.flatMap(e=>[e.kind==="roll"?"مشاع ١٩٤٠":e.info,e.kind==="roll"?"":e.detail])].join(" "))}">
+    <summary><strong>${html(f.name)}</strong><span>${html(f.evidence.find(e=>e.kind==="journey")?.info || familyLabels[f.evidence.find(e=>["historic","harna","margin","note","parent","roll"].includes(e.kind))?.kind||f.evidence[0].kind])}</span></summary>
+    <div class="family-body">
+      <a href="${familyPath(f.id)}">رابط هذا المدخل</a>
+      ${f.variants.length?`<p>صيغ للبحث · ${f.variants.map(html).join("، ")}</p>`:""}
+      <ul>${rows}</ul>
+      ${f.see.length?`<p>قارن دون افتراض القرابة · ${f.see.map(familyLink).join("، ")}</p>`:""}
+      ${related.length?`<p>للقراءة في السياق · ${related.join(" · ")}</p>`:""}
+    </div></details>`;
+}
+const familyRecords=families.map(f=>{
+  const tags=familyTags(f);
+  const periods=new Set(f.articles.map(a=>byArticle.get(a).period));
+  if(tags.includes("roll")||tags.includes("commons"))periods.add("modern");
+  if(tags.includes("historic")||f.evidence.some(e=>e.kind==="harna"))periods.add("ottoman");
+  if(tags.includes("index")||tags.includes("oral")||tags.includes("blog")||tags.includes("alpha"))periods.add("recent");
+  const head=f.evidence.find(e=>e.kind==="note")||f.evidence.find(e=>e.kind==="journey")||f.evidence[0];
+  return {path:familyPath(f.id),title:f.name,text:familyText(head),group:"العائلات",periods:[...periods],places:tags.includes("harna")?["harna","al-tal"]:["al-tal"],
+    keywords:[...f.variants,"آل "+f.name,"عائلة "+f.name,"أسرة "+f.name,...f.evidence.map(e=>familyText(e))].join("\n")};
+});
+
 function validateContent() {
-  for (const group of [axes, articles, sources, questions, periods, places, events, entities, institutions, memory.visuals, memory.testimonies, memory.pairs]) {
+  assert.equal(byFamily.size,families.length);
+  const roll=families.flatMap(f=>f.evidence.filter(e=>e.kind==="roll")).sort((a,b)=>Number(a.info)-Number(b.info));
+  assert.deepEqual(roll.map(e=>Number(e.info)),Array.from({length:180},(_,i)=>i+1));
+  assert.equal(roll.reduce((sum,e)=>sum+Number(e.detail),0),4974);
+  for(const f of families){
+    assert.ok(f.evidence.length && f.articles.every(id=>byArticle.has(id)), f.id);
+    assert.ok(f.see.every(id=>byFamily.has(id)&&id!==f.id),f.id);
+    validateReferences({refs:f.evidence.map(e=>e.source)});
+    for(const e of f.evidence) {
+      assert.ok(Object.hasOwn(familyLabels,e.kind),f.id);
+      if(e.target) assert.ok(e.target!==f.id && byFamily.has(e.target),f.id);
+    }
+  }
+  if(data.version==="15.0.0"){
+    assert.equal(articles.length,250);
+    for(const a of axes)assert.equal(articles.filter(x=>x.axis===a.id).length,a.target);
+  }
+  for (const group of [axes, articles, sources, questions, periods, places, events, entities, institutions, families, memory.visuals, memory.testimonies, memory.pairs]) {
     assert.equal(new Set(group.map(entry => entry.id)).size, group.length, "Duplicate record ID");
     for (const entry of group) {
       assert.match(entry.id, /^[a-z][a-z0-9-]*$/);
@@ -167,7 +254,7 @@ const privacy = `<div class="privacy" id="analytics-privacy" hidden>
 
 function page(path, title, description, body, { search = false, atlas = false, library = false } = {}) {
   const prefix = path.includes("/") ? "../" : "./";
-  const current = path.startsWith("document-") ? "library" : path.startsWith("profile-") ? "people" : path.startsWith("place-") ? "explore" : path.startsWith("article-") ? "articles" :
+  const current = path.startsWith("document-") ? "library" : (path.startsWith("profile-") || path==="families.html") ? "people" : path.startsWith("place-") ? "explore" : path.startsWith("article-") ? "articles" :
     path.startsWith("source-") ? "sources" : path.startsWith("question-") ? "questions" : path.replace(".html", "");
   const nav = Object.entries(sectionNames).map(([id, name]) =>
     `<a href="${prefix}${id}.html"${current === id ? ' aria-current="true"' : ""}>${name}</a>`).join("");
@@ -185,6 +272,7 @@ function page(path, title, description, body, { search = false, atlas = false, l
   <title>${html(title === siteName ? title : `${title} | ${siteName}`)}</title>
   <link rel="stylesheet" href="${prefix}archive.css">
   ${atlas ? '<link rel="stylesheet" href="leaflet.css">' : ""}
+  ${path === "families.html" ? '<script defer src="families.js"></script>' : ""}
   ${path === "memory.html" ? '<script defer src="memory.js"></script>' : ""}
   ${path === "articles.html" || path.startsWith("article-") || path === "people.html" ? '<script defer src="reading.js"></script>' : ""}
   ${search ? `<script defer src="${prefix}search.js"></script>` : ""}
@@ -407,8 +495,38 @@ function entityLinks(items) {
     `<li><a href="${entityPath(item.id)}">${html(item.name)}</a></li>`).join("")}</ul>` : "";
 }
 
+page("families.html","فهرس عائلات التل وحرنة","الأسماء والكنى والفروع وروايات القدوم من الكتب والوثائق المنقولة وشهادات الأهالي.",`
+  <div class="breadcrumbs"><a href="people.html">الأعلام والعائلات</a><span>معجم الأسماء</span></div>
+  ${heading("عائلات التل وحرنة", "ابحث باللقب أو الفرع أو موطن القدوم. افتح الاسم لتجد الشواهد، وتتبّع صلاته كما ترويها المصادر.")}
+  <div class="family-intro">
+    <section><h2>كيف نقرأ النسب؟</h2><p>هنا ${number(families.length)} مدخلًا للأسماء والفروع وصيغها، وقد يتكرر البيت بأكثر من اسم. لا تدل كثرة الإحالات على استقلال الرواة. لم نفترض نسبًا مشتركًا من تشابه اللقب أو من بلد القدوم.</p>
+    <a href="question-family-links.html">ما الذي يثبت اتصال فرعين؟</a></section>
+    <section><h2>من دفاتر المشاع إلى الذاكرة</h2>
+      <p>يبدأ العدّ من صف سنجاب وينتهي بقداح. تختلف مجاميع الجدول المنسوب إلى ١٩٤٠. أوردنا أرقام الصفوف لتسهيل المراجعة، ولا تمثّل عدد أفراد الأسر اليوم.</p>
+      <a href="document-town-families.html">راجع فروق الحساب</a> · <a href="article-household-counts.html">أثر الزواج في العدّ</a>
+    </section>
+  </div>
+  <details class="family-help"><summary>المصادر وحدود التغطية</summary>
+    <p>يضم الفهرس ٣٤ اسمًا في القوائم المحلية المنسوبة إلى سجلات قديمة، و٢٨ من قائمة حرنة مع أربعة في هامشها، و١٨٠ صفًا في جدول المشاع منها أسماء متكررة، و١٨٩ مدخلًا في دليل أحيكو. تتداخل هذه المجموعات ولا تجمع أعدادها لحساب عدد الأسر.</p>
+    <p>جُمعت صيغ متقاربة في الهمزة والتعريف لتسهيل البحث. أبقينا بعض التهجئات منفصلة ريثما يتضح الأصل. قد يدل الاسم على شخص أو لقب أو كنية في جيل آخر. الحضور في الدليل المعاصر يدل على الفهرسة فقط، والغياب منه لا يثبت انقطاع أسرة.</p>
+    <p>تتقارب مادتا المعجم المحلي ويوميات التل، كما تتكرر إحالات دراسة العلاوي في أكثر من موقع. يرجع القارئ إلى بطاقة الشاهد لمعرفة إن كان نصًا أو نقلًا أو مقتطفًا مفهرسًا. لا تضم القائمة قيودًا مدنية خاصة، ولا تغطي بالضرورة كل أسر المدينة.</p>
+    <p>${[...new Set(families.flatMap(f=>f.evidence.map(e=>e.source)))].map(id=>`<a href="${sourcePath(id)}">${html(sourcesById.get(id).title)}</a>`).join(" · ")}</p>
+  </details>
+  <p>قراءات مختارة · <a href="article-yusuf-faraj.html">فرج في حرنة</a> · <a href="article-jamous-digital.html">شجرة آل جاموس</a> · <a href="article-erth-series.html">لقاءات إرث</a> · <a href="article-asaad-branches.html">أسعد والشلبي واللاذقاني</a></p>
+  <div id="family-tools" hidden>
+    <div class="family-fields"><label>الاسم أو الموطن أو تاريخ الذكر<input id="f-name" type="search" maxlength="100" autocomplete="off" placeholder="جرّب السوادي أو حلبون"></label>
+    <label>نوع الشاهد<select id="f-kind"><option value="">كلّ الشواهد</option>${Object.entries(filtersFamily).map(([id,v])=>`<option value="${id}">${v}</option>`).join("")}</select></label>
+    <button type="button" id="f-reset">عرض الجميع</button></div>
+    <div id="f-letters" aria-label="أوائل الأسماء">${[...new Set(families.map(f=>surname(f.name).charAt(0)))].map(x=>`<button type="button" aria-pressed="false">${html(x)}</button>`).join("")}</div>
+    <output id="f-count" aria-live="polite"></output>
+  </div>
+  <section id="families" aria-label="أسماء العائلات">${families.map(familyCard).join("")}</section>
+  <p><a href="families.html">العودة إلى بداية الفهرس</a></p>`);
+
 page("people.html", "الأعلام والعائلات", "بطاقات لأعلام وجماعات وردت لها شواهد في مواد أرشيف التل.", `
   ${heading("الأعلام والعائلات", "استكشف بطاقات الأسماء وعلاقاتها الموثّقة بالأماكن والأحداث والمصادر.")}
+  <section class="f-feature"><h2><a href="families.html">فهرس عائلات التل وحرنة</a></h2>
+  <p>${number(families.length)} مدخلًا للأسماء والكنى والفروع. ابحث في روايات القدوم، وأسماء حرنة القديمة، وصفوف المشاع، والأدلة المعاصرة.</p><a href="families.html">تصفّح الفهرس العائلي</a></section>
   <div class="profile-filter" hidden><label for="person-name">ابحث في الأسماء والمهن والمؤسسات</label>
     <input type="search" id="person-name" autocomplete="off"><output id="person-count"></output></div>
   ${["شخص", "عائلة"].map(type => `<section class="period"><div class="section-heading"><h2>${type === "شخص" ? "الأعلام" : "العائلات"}</h2></div>
@@ -528,7 +646,7 @@ page("index.html", siteName, "موسوعة تاريخية موثّقة عن مد
       <p class="place-label">ريف دمشق، سوريا</p>
       <h1>أرشيف التل <br>وتل منين</h1>
       <p class="intro">موسوعة لتاريخ المدينة عبر العصور. اقرأ عن التل وجوارها، وتتبع الوثائق والشواهد التي تحمل أسماءها وأخبارها.</p>
-      <p><a href="explore.html">استكشف الخريطة والخط الزمني</a></p>
+      <p><a href="families.html">فهرس العائلات والأنساب</a> · <a href="explore.html">الخريطة والخط الزمني</a></p>
       <form class="search-box" role="search" action="articles.html" method="get">
         <label for="home-search">ابحث في الأرشيف</label>
         <div><input type="search" name="q" id="home-search" placeholder="اسم مكان، وثيقة، موضوع"><button>بحث</button></div>
@@ -623,10 +741,11 @@ page("method.html", "عن الأرشيف", "منهج البحث والتوثيق
 
 page("topics.html", "محاور الموسوعة", "دليل موضوعي لملفات المدينة وجوارها.", `
   ${heading("محاور الموسوعة", "تُحسب الدراسة مرة واحدة في محورها الرئيسي. وتظهر روابط إضافية تحت المحاور المتصلة بها.")}
+  <p>حصيلة الجولة الأولى · ${number(articles.length)} دراسة من ${number(axes.reduce((s,a)=>s+a.target,0))} مستهدفة. تعرض الأرقام عدد الدراسات مقابل هدف كل محور. تبقى <a href="families.html">مداخل العائلات</a> و<a href="questions.html">أسئلة التحقيق</a> خارج هذا العدّ.</p>
   <div class="axis-grid">${axes.map(axis => {
     const items = articles.filter(a => a.axis === axis.id);
     const connected = articles.filter(a=>a.also?.includes(axis.id));
-    return `<section id="${axis.id}"><h2>${html(axis.title)} <small>${number(items.length)}</small></h2>
+    return `<section id="${axis.id}"><h2>${html(axis.title)} <small>${number(items.length)} من ${number(axis.target)}</small></h2>
       ${items.length ? `<ul>${items.map(a => `<li><a href="${articlePath(a.id)}">${html(a.title)}</a></li>`).join("")}</ul>` : "<p>البحث جارٍ في هذا المحور.</p>"}
       ${connected.length?`<details><summary>من محاور أخرى · ${number(connected.length)}</summary><ul>${connected.map(a=>`<li><a href="${articlePath(a.id)}">${html(a.title)}</a></li>`).join("")}</ul></details>`:""}</section>`;
   }).join("")}</div>`);
@@ -636,6 +755,8 @@ page("releases.html", "سجل الإصدارات", "تغييرات الموسو�
   <article class="reading">${[...releases].reverse().map(r => `<section id="edition-${r.edition}">
     <h2>الإصدار ${number(r.edition)}</h2><p>${html(r.notes)}</p>
     <p>الملفات المكتملة في الدفعة · ${number(r.count)}</p>
+    ${r.edition === 15 ? `<p>راجع <a href="topics.html">حصيلة المحاور العشرة</a> و<a href="families.html">فهرس الأسر وفروعها</a>. لم نحتج إلى نقل حصة من محور إلى آخر عند إقفال الجولة.</p>
+    <p>فصّلنا <a href="article-shalabi-cyprus.html#section-years">سنوات عمل زهير الشلبي</a> من بطاقة الكاتب، وأضفنا رواية الجدّين إلى <a href="article-jamous-memory.html#section-brothers">ملف جاموس</a>. وقارنّا <a href="article-counting-shares.html#section-sum">حساب المشاع</a> بجدول الأسر بعدما ظهر اختلاف المجاميع. أضفنا سؤالًا عن أقدم ذكر للتل بعدما تقدّمت إحالات الوقف على تاريخ الرحلة المتداول.</p>` : ""}
     ${r.edition === 14 ? `<h3>مراجعة المواد السابقة</h3>
     <p>أضفنا إلى <a href="article-aid-letter-2016.html#section-delivery">ملف موافقات الإغاثة</a> ما أعلنه <a href="source-icrc-feb.html">الصليب الأحمر</a> عن بدء التلقي، وأبقينا <a href="article-delivery-dispute.html">الخلاف على الحمولة</a> مفتوحًا.</p>
     <p>أضفنا <a href="source-geo-tal.html">المعجم الجغرافي</a> لتوضيح موقع المدينة في <a href="article-qalamun-flints.html#section-p3">دراسة الواديين</a>. وأصبح المحور الأول للوحة البانوراما التاريخ المعاصر لارتباطها بذكرى ٢٠٢٥، ولتفسير اسم منين الجغرافيا لاتصاله بأسماء المواضع. بقي الملفان في فهرس التراث أيضًا.</p>` : ""}
@@ -645,6 +766,7 @@ page("releases.html", "سجل الإصدارات", "تغييرات الموسو�
 for (const article of articles) {
   const axis = byAxis.get(article.axis);
   const question = questions.find(q => q.id === article.question);
+  const familyRefs=families.filter(f=>f.articles.includes(article.id));
   const localPlaces = places.filter(p => p.articles.includes(article.id));
   page(articlePath(article.id), article.title, article.summary, `
     <div class="breadcrumbs"><a href="articles.html">الموسوعة</a><a href="topics.html#${axis.id}">${html(axis.title)}</a><span>${html(periodsById.get(article.period).name)}</span></div>
@@ -661,6 +783,7 @@ for (const article of articles) {
         `<section id="section-${section.id}"><h2>${html(section.title)}</h2><p>${html(section.text)}</p>
           <div class="proof"><span>الشواهد</span>${citations(section.refs, `${article.id}-${section.id}`)}</div></section>`).join("")}
         ${question ? `<p class="research-link">قيد التحقيق · <a href="${questionPath(question.id)}">${html(question.title)}</a></p>` : ""}
+        ${familyRefs.length?`<details class="family-help"><summary>أسماء ذات صلة في فهرس العائلات · ${number(familyRefs.length)}</summary><p>${familyRefs.map(f=>familyLink(f.id)).join(" · ")}</p></details>`:""}
         ${entities.some(entity => entity.articles.includes(article.id)) ? `<h2>أعلام وعائلات</h2>${entityLinks(entities.filter(entity => entity.articles.includes(article.id)))}` : ""}
         ${events.some(e=>e.article===article.id) ? `<h2>في الخط الزمني</h2><ul>${orderedEvents.filter(e=>e.article===article.id).map(e=>`<li><a href="explore.html#event-${e.id}">${html(e.date)} · ${html(e.title)}</a></li>`).join("")}</ul>` : ""}
         ${memory.pairs.filter(p=>p.items.some(s=>s.article===article.id)).map(p=>`<p class="research-link">قارن الشواهد · <a href="memory.html#${p.id}">${html(p.title)}</a></p>`).join("")}
@@ -674,6 +797,7 @@ for (const source of sources) {
   page(sourcePath(source.id), source.title, source.note, `
     <div class="breadcrumbs"><a href="sources.html">المصادر</a><span>${html(source.type)}</span></div>
     ${heading(source.title, source.by)}
+    ${families.some(f=>f.evidence.some(e=>e.source===source.id))?`<details class="family-help"><summary>الأسماء المرتبطة بهذا الشاهد في فهرس العائلات</summary><p>${families.filter(f=>f.evidence.some(e=>e.source===source.id)).map(f=>familyLink(f.id)).join(" · ")}</p></details>`:""}
     <div class="reading">
       <dl class="source-facts">
         <div><dt>التاريخ</dt><dd>${html(source.year)}</dd></div>
@@ -705,6 +829,7 @@ for (const question of questions) {
 }
 
 const searchRecords = [
+  ...familyRecords,
   ...articles.map(entry => ({ path: articlePath(entry.id), title: entry.title, text: entry.summary, group: "المقالات",
     periods: [entry.period], places: places.filter(place => place.articles.includes(entry.id)).map(place => place.id),
     keywords: [entry.topic, entry.scope, entry.focus, periodsById.get(entry.period).name, ...entry.sections.flatMap(s => [s.title,s.text])].join("\n") })),
@@ -755,6 +880,7 @@ for (const article of articles) {
 for (const record of searchRecords) {
   const linked = [...institutions.filter(o=>record.path===institutionPath(o.id)), ...places.filter(p => record.path === placePath(p.id)), ...entities.filter(e => record.path === entityPath(e.id))];
   const axes = new Set(relatedAxes.get(record.path));
+  if(record.path.startsWith("families.html#"))axes.add("people");
   for (const id of linked.flatMap(x => x.articles)) axes.add(byArticle.get(id).axis);
   const event = events.find(e => record.path === `explore.html#event-${e.id}`);
   const memoryItem = [...memory.visuals, ...memory.testimonies].find(m => record.path === `memory.html#${m.id}`);

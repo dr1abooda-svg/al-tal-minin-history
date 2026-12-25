@@ -235,3 +235,36 @@ summary { cursor: pointer; }
 .pair-result strong {display:block}
 .visual-entry .historical-image{background:transparent}
 @media(max-width:640px){.pair-switch select{inline-size:100%}.visual-entry{padding:.8rem}}
+.family-intro,.family-fields{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.family-intro section,.f-feature{border:1px solid var(--rule);border-block-start:4px solid var(--teal);background:var(--surface);padding:1.3rem}
+.family-intro p,.f-feature p{margin-bottom:.6rem}
+.family-help,.f-feature{margin-block:1.25rem}
+.family-help summary,.family-row summary{cursor:pointer;color:var(--teal);font-weight:bold}
+.family-help summary{padding-block:.55rem}
+.family-help p{overflow-wrap:anywhere;line-height:2.15}
+#family-tools{background:var(--dark);color:white;padding:1rem 1.2rem;margin:1.6rem auto 1rem}
+.family-fields{grid-template-columns:1.4fr 1fr auto;align-items:end}
+.family-fields label{min-width:0}
+.family-fields input,.family-fields select,#family-tools button{font:inherit;border:1px solid var(--rule);border-radius:4px;color:var(--ink);background:var(--surface);min-height:44px}
+.family-fields input,.family-fields select{display:block;inline-size:100%;padding:.4rem .65rem}
+#family-tools button{padding:.35rem .75rem;min-width:40px;min-height:44px}
+#f-letters{display:flex;flex-wrap:wrap;gap:.35rem;margin:1rem auto}
+#f-letters button{background:transparent;color:white;border-color:#759991}
+#f-letters button[aria-pressed=true],#f-letters button:hover,#f-reset:hover{background:var(--gold);color:var(--dark)}
+.family-row{border-block-end:1px solid var(--rule);scroll-margin-top:6rem}
+.family-row[open]{background:var(--surface);border-inline-start:4px solid var(--teal)}
+.family-row:target{box-shadow:inset 0 0 0 2px var(--gold)}
+.family-row summary{padding:.8rem 1rem}
+.family-row summary strong{display:inline-block;min-width:min(38%,19rem);font-size:1.09rem}
+.family-row summary span{font-size:.9rem;color:var(--muted);font-weight:normal}
+.family-body{max-width:75ch;padding:0 1.3rem 1rem;overflow-wrap:anywhere}
+.family-body ul{padding:0;list-style:none}
+.family-body li{padding-block:.65rem;border-block-end:1px solid var(--rule)}
+.family-body p{margin-block:.6rem 0}
+.f-label{display:block;font-weight:bold;color:var(--teal)}
+.f-source{display:block;font-size:.91rem;color:var(--muted)}
+@media(max-width:680px){
+  .family-fields,.family-intro{grid-template-columns:minmax(0,1fr)}
+  .family-row summary span{display:block;margin-inline-start:1.15rem}
+  #family-tools,.family-intro section,.family-body{padding:.85rem}
+}
