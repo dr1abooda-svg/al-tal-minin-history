@@ -46,6 +46,20 @@ const precisionNames = {day:"يوم محدد",month:"شهر",year:"سنة",range
 const families=JSON.parse(readFileSync(resolve(root, "families.json"),"utf8"));
 const byFamily=new Map(families.map(f=>[f.id,f]));
 const familyResearch = JSON.parse(readFileSync(resolve(root, "family-research.json"), "utf8"));
+const familyGrades = {
+  original: "موثّق بالأصل",
+  corroborated: "مؤيّد بمصادر مستقلة",
+  single: "رواية من مصدر واحد",
+  conflicting: "مختلف فيه",
+};
+const witnessTypes = {
+  original: "معاينة الأصل أو صورته",
+  text: "معاينة نص المصدر",
+  excerpt: "نقل عن الوثيقة",
+  catalogue: "وصف فهرسي",
+  oral: "شهادة شفوية",
+  contextual: "شاهد للسياق",
+};
 const familySections = {
   history: "التاريخ وأقدم الشواهد",
   origins: "الأصول وروايات القدوم",
@@ -137,10 +151,29 @@ function validateContent() {
   assert.equal(byFamily.size,families.length);
   for(const [id,notes] of Object.entries(familyResearch)) {
     assert.ok(byFamily.has(id) && notes.length, id);
+    const assessedIds = new Set();
     for(const note of notes){
       assert.ok(Object.hasOwn(familySections,note.section) && note.text, id);
       validateReferences(note);
       if(note.profile) assert.ok(entities.some(entity=>entity.id===note.profile),id);
+      if (!note.assessment) continue;
+      const {grade, witnesses, gap, question} = note.assessment;
+      assert.match(note.id, /^[a-z][a-z0-9-]*$/);
+      assert.ok(!assessedIds.has(note.id), `${id}: duplicate claim ${note.id}`);
+      assessedIds.add(note.id);
+      assert.ok(Object.hasOwn(familyGrades, grade) || (grade === "unresolved" && question), id);
+      assert.deepEqual(witnesses.map(witness => witness.source), note.refs, id);
+      for (const witness of witnesses) {
+        assert.ok(Object.hasOwn(witnessTypes, witness.type) && witness.locator?.trim(), id);
+      }
+      if (grade === "original") assert.ok(witnesses.some(witness => witness.type === "original"), id);
+      if (grade === "corroborated" || grade === "conflicting") {
+        assert.ok(witnesses.filter(witness => witness.type !== "contextual").length >= 2, id);
+      }
+      if (question) {
+        assert.ok(questions.some(entry => entry.id === question) && gap?.trim(), id);
+      }
+      if (["single", "conflicting"].includes(grade)) assert.ok(question, id);
     }
   }
   const roll=families.flatMap(f=>f.evidence.filter(e=>e.kind==="roll")).sort((a,b)=>Number(a.info)-Number(b.info));
@@ -535,6 +568,7 @@ page("families.html","فهرس عائلات التل وحرنة","الأسماء
     </section>
   </div>
   <details class="family-help"><summary>المصادر وحدود التغطية</summary>
+    <p><a href="method.html#family-documentation">كيف نعرض درجات توثيق أخبار العائلات؟</a></p>
     <p>يضم الفهرس ٣٤ اسمًا في القوائم المحلية المنسوبة إلى سجلات قديمة، و٢٨ من قائمة حرنة مع أربعة في هامشها، و١٨٠ صفًا في جدول المشاع منها أسماء متكررة، و١٨٩ مدخلًا في دليل أحيكو. أضيفت صفحة شاهرلي من إفادة تربط الاسم ببرمو في التل. تتداخل هذه المجموعات ولا تجمع أعدادها لحساب عدد الأسر.</p>
     <p>جُمعت صيغ متقاربة في الهمزة والتعريف لتسهيل البحث. أبقينا بعض التهجئات منفصلة ريثما يتضح الأصل. قد يدل الاسم على شخص أو لقب أو كنية في جيل آخر. الحضور في الدليل المعاصر يدل على الفهرسة فقط، والغياب منه لا يثبت انقطاع أسرة.</p>
     <p>تتقارب مادتا المعجم المحلي ويوميات التل، كما تتكرر إحالات دراسة العلاوي في أكثر من موقع. يرجع القارئ إلى بطاقة الشاهد لمعرفة إن كان نصًا أو نقلًا أو مقتطفًا مفهرسًا. شملت المقارنة التراجم والدوريات وأرشيف الصحف وملفات المشاع وتصريحات أهل الأسر. مداخل الاسم قابلة للمراجعة متى ظهرت قسائم أصلية أو تراجم جديدة.</p>
@@ -580,11 +614,22 @@ function familyPlaceEvidence(family) {
 function renderFamilySection(family, id, title) {
   const notes = (familyResearch[family.id] || []).filter(note => note.section === id);
   const evidence = id === "places" ? familyPlaceEvidence(family) : familyPageEvidence(family, id);
-  const references = notes.map(note => `<div class="family-reading"><p>${html(note.text)}
+  const references = notes.map(note => `<div class="family-reading"${note.id ? ` id="claim-${html(note.id)}"` : ""}><p>${html(note.text)}
     ${note.profile ? ` <a href="${entityPath(note.profile)}">بطاقة الشخصية</a>` : ""}</p>
-    <div class="proof">${citations(note.refs)}</div></div>`).join("");
+    ${note.assessment ? familyAssessment(note.assessment) : `<div class="proof">${citations(note.refs)}</div>`}</div>`).join("");
   return `<section id="${id}"><h2>${title}</h2>${references}${evidence}
     ${!references && (!evidence || id === "places") && familyGaps[id] ? `<p class="family-gap">${familyGaps[id]}</p>` : ""}</section>`;
+}
+
+function familyAssessment({grade, witnesses, gap, question}) {
+  return `<div class="family-assessment">
+    ${grade === "unresolved" ? "" : `<p class="family-grade"><strong>${familyGrades[grade]}</strong></p>`}
+    <ul class="citations" aria-label="شواهد هذه المعلومة">${witnesses.map(({source, locator, type}) => `<li>
+      <a href="${sourcePath(source)}">${html(sourcesById.get(source).title)}</a>
+      <span> · ${witnessTypes[type]} · ${html(locator)}</span></li>`).join("")}</ul>
+    ${gap ? `<p class="family-limitation"><strong>حدود التوثيق وفجوات البحث</strong><br>${html(gap)}
+      ${question ? ` <a href="${questionPath(question)}">قيد التحقيق</a>` : ""}</p>` : ""}
+  </div>`;
 }
 for (const family of families) {
   const recorded = (familyResearch[family.id] || []).length;
@@ -828,6 +873,17 @@ page("questions.html", "قيد التحقيق", "أسئلة تاريخية في 
 page("method.html", "عن الأرشيف", "منهج البحث والتوثيق والخصوصية في أرشيف التل.", `
   ${heading("عن الأرشيف", "موسوعة عربية عن مدينة التل في ريف دمشق، من أقدم العصور إلى اليوم.")}
   <article class="reading">
+    <section id="family-documentation"><h2>توثيق أخبار العائلات</h2>
+      <p>تُقدّر درجة التوثيق لكل خبر. قد يثبت موقع سكن شخص وتبقى صلته بفرع من العائلة قيد البحث.</p>
+      <dl>
+        <dt>${familyGrades.original}</dt><dd>عُوين نص الوثيقة الأصلية أو صورتها، ويدل الموضع المحدد فيها على المعلومة.</dd>
+        <dt>${familyGrades.corroborated}</dt><dd>تتفق مصادر مستقلة على المعلومة نفسها. يُنسب تكرار النقل في مواقع عدة إلى مصدره المشترك.</dd>
+        <dt>${familyGrades.single}</dt><dd>ترد المعلومة في شاهد واحد. يظهر اسم المصدر وموضع الخبر والفجوة التي تبقى بعد قراءته.</dd>
+        <dt>${familyGrades.conflicting}</dt><dd>تتباين الشواهد. تُعرض مواضع الاختلاف وما يمكن الرجوع إليه لحسمه.</dd>
+        <dt>قيد التحقيق</dt><dd>سؤال مفتوح يرافق الخبر. يقود الرابط إلى مادة البحث والوثيقة أو القرينة المطلوبة.</dd>
+      </dl>
+      <p>تُظهر بطاقة الشاهد إن كنا عاينا النص أو اطلعنا على نقل أو وصف فهرسي. يتسع تطبيق هذا العرض مع مراجعة العائلات على دفعات.</p>
+    </section>
     <section><h2>كيف نقرأ الشاهد؟</h2><p>يشير كل مقال إلى موضع محدّد في وثيقة أو كتاب أو جدول منشور. نميّز النص الذي عوين أمامنا من النقل عن طبعة أو ملخّص، ونوثّق تاريخ المصدر وتاريخ الواقعة كلًّا على حدة. تُراجَع التهجئات بحسب الجغرافيا والسياق الإداري والزمني.</p></section>
     <section><h2>نطاق المدينة والجوار</h2><p>تُقرأ الأسماء بحسب استعمالها في كل مصدر. «التل» قد تدل على المدينة أو ناحية أو منطقة. تُذكر منين وغيرها من المواضع المجاورة حين توضّح الشواهد صلتها بتاريخ المدينة. صيغة «تل منين» مدرجة للبحث ولها سؤال مخصص في قسم التحقيق.</p></section>
     <section><h2>الحقوق وخصوصية الأفراد</h2><p>نعرض المواد التي تسمح شروطها بالعرض ونحيل إلى الجهة الحافظة عندما يكون الأصل مقيّدًا. تُراجع الروايات والأسماء بعناية، وتُميّز الإشارات المحتملة من العلاقات الموثقة.</p></section>

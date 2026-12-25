@@ -271,6 +271,9 @@ summary { cursor: pointer; }
 .family-study section{scroll-margin-top:2rem}
 .family-study .proof{margin:.4rem 0 1.25rem}
 .family-study .family-gap{color:var(--muted)}
+.family-assessment{margin-block:.75rem 1.5rem;padding-inline-start:1rem;border-inline-start:2px solid var(--rule)}
+.family-assessment .family-grade{margin-block:.45rem;color:var(--muted);font-size:.92rem}
+.family-assessment .family-limitation{font-size:.95rem;margin-block:.65rem}
 .family-proof{list-style:none;padding:0}
 .family-proof li{border-block-end:1px solid var(--rule);padding:.65rem 0}
 .family-proof strong{display:block;color:var(--teal);font-size:.92rem}
