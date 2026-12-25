@@ -98,7 +98,30 @@
         "miro-obit",
         "miro-cabinet"
       ],
-      "profile": "miro"
+      "profile": "miro",
+      "id": "legacy-3",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "miro-damascus",
+            "type": "text",
+            "locator": "فقرتا المولد والدراسة، ثم المناصب في المحافظات والحكومتان"
+          },
+          {
+            "source": "miro-obit",
+            "type": "text",
+            "locator": "الفقرة التي تبدأ بتعيين مولده ثم السيرة الحكومية"
+          },
+          {
+            "source": "miro-cabinet",
+            "type": "contextual",
+            "locator": "تاريخ التشكيل والمراسيم في مطلع صفحة الحكومة"
+          }
+        ],
+        "gap": "تتفق التراجم في الخط العام للعمل. تُراجع مراسيم كل تشكيل لحسم مدة الحكومتين، ويُعامل وصف الحكومة الأولى في الموقع نفسه بوصفه قرينة من المصدر ذاته.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -265,7 +288,25 @@
         "ahmar-house",
         "sharbaji-memory"
       ],
-      "profile": "ahmad-teacher"
+      "profile": "ahmad-teacher",
+      "id": "legacy-4",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "ahmar-house",
+            "type": "text",
+            "locator": "التراجم من أبي بكر إلى بدر الدين، والهوامش ١–٧"
+          },
+          {
+            "source": "sharbaji-memory",
+            "type": "oral",
+            "locator": "فقرة بدء التعليم في كتّاب الشيخ عبد اللطيف الأحمر"
+          }
+        ],
+        "gap": "يؤرخ الصواف دراسة الأب وعمله، ويشهد الشربجي لكتّاب الابن. يحتاج جمع المراحل في سيرة واحدة إلى تواريخ مستقلة لكل شخص.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "people",
@@ -274,7 +315,25 @@
         "erth-april",
         "erth-may"
       ],
-      "profile": "red-erth"
+      "profile": "red-erth",
+      "id": "legacy-5",
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "erth-april",
+            "type": "original",
+            "locator": "وصف حلقة حكايا رمضان، اسم الضيف وفريق الإعداد"
+          },
+          {
+            "source": "erth-may",
+            "type": "original",
+            "locator": "وصف الناشر المفهرس، قائمة الأسر وأنواع الأسانيد المذكورة"
+          }
+        ],
+        "gap": "تحدد بطاقتا الحلقات اسم الضيف والموضوع في وصف الناشر. نسبة خبر قضائي معين إلى السجل تحتاج إلى رقم الحجة أو الصفحة التي اعتمدها.",
+        "question": "oral-family-attestations"
+      }
     },
     {
       "section": "places",
@@ -309,7 +368,30 @@
         "ahmar-house",
         "representation-1994",
         "rif-parliament"
-      ]
+      ],
+      "id": "legacy-7",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "ahmar-house",
+            "type": "text",
+            "locator": "التراجم من أبي بكر إلى بدر الدين، والهوامش ١–٧"
+          },
+          {
+            "source": "representation-1994",
+            "type": "excerpt",
+            "locator": "دائرة ريف دمشق، الفئة ب، والمقدمة عن قرار الداخلية ١٢٥٦ في ٢٧ آب ١٩٩٤"
+          },
+          {
+            "source": "rif-parliament",
+            "type": "contextual",
+            "locator": "القائمة تحت عنوان الدور التشريعي السادس، صفا الصمل والأحمر"
+          }
+        ],
+        "gap": "تطابق عبد الرحمن بن سعيد مفتاح مقارنة. تُطلب ترجمة عامة تذكر مولده ونسبته الأسرية، مع اعتماد المرسوم في تعيين صفة العضو وحدها.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -376,7 +458,25 @@
         "council-2024",
         "tal-ramadan-grants"
       ],
-      "profile": "samer-council"
+      "profile": "samer-council",
+      "id": "legacy-10",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "council-2024",
+            "type": "text",
+            "locator": "حديث سامر الأحمر عن الكراج والنقل والآبار والمنطقة الصناعية"
+          },
+          {
+            "source": "tal-ramadan-grants",
+            "type": "text",
+            "locator": "كلمة سامر الأحمر عن مرحلتي المساعدة، والمطلع عن لجنة العمل التنموي"
+          }
+        ],
+        "gap": "تثبت المقابلتان دور سامر في التاريخ المعني. تفاصيل المساعدات قول في مقابلة نيسان؛ يُطلب محضر عام مؤرخ للتحقق من التنفيذ وتوقيته.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "people",
@@ -384,7 +484,20 @@
       "refs": [
         "ahmar-house"
       ],
-      "profile": "abubakr-ahmar"
+      "profile": "abubakr-ahmar",
+      "id": "legacy-11",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "ahmar-house",
+            "type": "text",
+            "locator": "التراجم من أبي بكر إلى بدر الدين، والهوامش ١–٧"
+          }
+        ],
+        "gap": "سنة ٩٩٣ هـ في ترجمة الصواف. يلزم رقم السجل ووجه الوثيقة لتمييز تاريخ الذكر من تاريخ قدوم الأسرة.",
+        "question": "ottoman-family-dates"
+      }
     },
     {
       "section": "people",
@@ -393,7 +506,25 @@
         "ahmar-house",
         "valley-cycle"
       ],
-      "profile": "ali-water"
+      "profile": "ali-water",
+      "id": "legacy-12",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "ahmar-house",
+            "type": "text",
+            "locator": "التراجم من أبي بكر إلى بدر الدين، والهوامش ١–٧"
+          },
+          {
+            "source": "valley-cycle",
+            "type": "contextual",
+            "locator": "الفقرات عن ترتيب القرى ودورة الأيام الخمسة عشر وعين الصاحب"
+          }
+        ],
+        "gap": "مشاركة علي بن أحمد في السقاية في ترجمة الصواف. تلزم حجة أو دفتر مياه يذكر دوره، إذ يصف تومين شبكة عامة في زمن آخر.",
+        "question": "parcel-bounds"
+      }
     },
     {
       "section": "people",
@@ -403,7 +534,30 @@
         "sharbaji-memory",
         "daraya-kuttab"
       ],
-      "profile": "abdullatif-teacher"
+      "profile": "abdullatif-teacher",
+      "id": "legacy-13",
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "ahmar-house",
+            "type": "text",
+            "locator": "التراجم من أبي بكر إلى بدر الدين، والهوامش ١–٧"
+          },
+          {
+            "source": "sharbaji-memory",
+            "type": "oral",
+            "locator": "فقرة بدء التعليم في كتّاب الشيخ عبد اللطيف الأحمر"
+          },
+          {
+            "source": "daraya-kuttab",
+            "type": "oral",
+            "locator": "فقرة التعليم الأولي في كتّاب عبد اللطيف الأحمر في المقتطف المفهرس"
+          }
+        ],
+        "gap": "تتفق ترجمة الصواف والشهادتان على تدريس عبد اللطيف في داريا. خبر مكان الغرفة خاص بإحدى الشهادات ويحتاج تاريخ بدء الكتّاب إلى وثيقة.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "people",
@@ -412,7 +566,25 @@
         "ahmar-house",
         "arnout-talk"
       ],
-      "profile": "said-watch"
+      "profile": "said-watch",
+      "id": "legacy-14",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "ahmar-house",
+            "type": "text",
+            "locator": "التراجم من أبي بكر إلى بدر الدين، والهوامش ١–٧"
+          },
+          {
+            "source": "arnout-talk",
+            "type": "oral",
+            "locator": "إجابة السؤال الأول عن النشأة، من دخول الدكان إلى اختبار القراءة والصرف"
+          }
+        ],
+        "gap": "المسار التعليمي من ترجمة الصواف ودكان الساعات من حديث الأرناؤوط. يُطلب قيد حرفي أو تجاري إذا أريد تحديد تاريخ عمل سعيد في السوق.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "people",
@@ -421,7 +593,25 @@
         "family-dictionary",
         "family-blog"
       ],
-      "profile": "ahmad-sculptor"
+      "profile": "ahmad-sculptor",
+      "id": "legacy-15",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "النحت في خبر المعجم الذي تعيده المدونة. ينبغي التثبت من اسم الأب في عمل موقع قبل وصله باسم عالم من العائلة.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "branches",
@@ -788,7 +978,25 @@
       "refs": [
         "family-dictionary",
         "council-interview"
-      ]
+      ],
+      "id": "legacy-3",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "council-interview",
+            "type": "text",
+            "locator": "تعريف رئيس المجلس ثم حديثه عن الصلاحيات والمشاريع"
+          }
+        ],
+        "gap": "المعجم يذكر أحمد أحمد في المقاولات، والمقابلة تعرّف الصمل بعمله العام. يلزم شاهد يحمل الاسم الكامل والوظيفتين للمطابقة بين شخصين محتملين.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -822,7 +1030,25 @@
       "refs": [
         "family-dictionary",
         "representation-1994"
-      ]
+      ],
+      "id": "legacy-5",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "representation-1994",
+            "type": "excerpt",
+            "locator": "دائرة ريف دمشق، الفئة ب، والمقدمة عن قرار الداخلية ١٢٥٦ في ٢٧ آب ١٩٩٤"
+          }
+        ],
+        "gap": "يضيف نقل المرسوم اسم الأب والدائرة. يُطلب سجل يربط عضو ١٩٩٤ بفرع السوادي الذي قصده المعجم.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "history",
@@ -863,7 +1089,25 @@
         "family-dictionary",
         "family-blog"
       ],
-      "profile": "suwadi-builder"
+      "profile": "suwadi-builder",
+      "id": "legacy-7",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "السعودية وجهة العمل في نص المعجم. يظل اسم المؤسسة وزمن عمل أحمد أحمد فيها بحاجة إلى سجل مهني أو خبر مؤرخ.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "people",
@@ -871,7 +1115,20 @@
       "refs": [
         "ramadan-cannon"
       ],
-      "profile": "firas"
+      "profile": "firas",
+      "id": "legacy-8",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "ramadan-cannon",
+            "type": "text",
+            "locator": "حديث فراس السوادي عن البانوراما ثم كلام خالد الهبشة عن النبك"
+          }
+        ],
+        "gap": "المقابلة توثّق دور فراس في رواية ذاكرة المدينة. انتسابه إلى فرع السوادي بعينه أو موضع عمله وزمنه يحتاج إلى مصدر مستقل.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "history",
@@ -1208,7 +1465,20 @@
       "refs": [
         "council-interview"
       ],
-      "profile": "sammal"
+      "profile": "sammal",
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "council-interview",
+            "type": "text",
+            "locator": "تعريف رئيس المجلس ثم حديثه عن الصلاحيات والمشاريع"
+          }
+        ],
+        "gap": "تعيّن مقابلة أيلول ٢٠٢١ الاسم والوظيفة في ذلك الوقت. يحدد قرار التكليف أو محضر المجلس بدايتها ومدتها.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "people",
@@ -1217,7 +1487,30 @@
         "family-dictionary",
         "representation-1994",
         "rif-parliament"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "representation-1994",
+            "type": "excerpt",
+            "locator": "دائرة ريف دمشق، الفئة ب، والمقدمة عن قرار الداخلية ١٢٥٦ في ٢٧ آب ١٩٩٤"
+          },
+          {
+            "source": "rif-parliament",
+            "type": "text",
+            "locator": "القائمة تحت عنوان الدور التشريعي السادس، صفا الصمل والأحمر"
+          }
+        ],
+        "gap": "يعين نقل ١٩٩٤ محمد خير بن مصطفى ودائرته. إعادة الاسم في قائمة المحافظة ترتب المادة نفسها، وتبقى صورة المرسوم وسجل العضوية مطلوبة للمقابلة.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "history",
@@ -1275,7 +1568,25 @@
         "faraj-biography",
         "faraj-note"
       ],
-      "profile": "ahmad-faraj"
+      "profile": "ahmad-faraj",
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "faraj-biography",
+            "type": "text",
+            "locator": "ص ٥١، المدخل الذي يبدأ بالاسم الثلاثي في المقتطف المفهرس"
+          },
+          {
+            "source": "faraj-note",
+            "type": "contextual",
+            "locator": "الجزء الأول، الهامش الثالث في المقتطف المفهرس لصفحة الترجمة"
+          }
+        ],
+        "gap": "أعمال أحمد علي ومكان الدفن من ترجمته. يلزم تعيين أسماء القرى، وصورة لوحة القبر أو نقل موثوق لها لمقابلة اسم الدفن وتاريخه.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "people",
@@ -1283,7 +1594,20 @@
       "refs": [
         "faraj-harna"
       ],
-      "profile": "yusuf-faraj"
+      "profile": "yusuf-faraj",
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "faraj-harna",
+            "type": "text",
+            "locator": "معجم البابطين لشعراء العربية، ترجمة يوسف فرج، فقرتا المولد والعمل"
+          }
+        ],
+        "gap": "المولد والوفاة بحرنة من معجم البابطين. يُبحث عن سجل تعليمي مؤرخ في القرية لتدقيق مدة العمل والعودة.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -1317,7 +1641,20 @@
       "refs": [
         "school-flowers"
       ],
-      "profile": "maher-faraj"
+      "profile": "maher-faraj",
+      "id": "legacy-3",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "school-flowers",
+            "type": "text",
+            "locator": "حديث مدير التربية وتهاني صافي وأسماء مدارس منين"
+          }
+        ],
+        "gap": "تسمي التغطية ماهر فرج في دور تربوي عام. يحتاج وصله بفرج حرنة إلى شاهد أسري أو ترجمة تصرح بالصلة.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "history",
@@ -1503,7 +1840,20 @@
       "refs": [
         "erth-april"
       ],
-      "profile": "fatima-jamous"
+      "profile": "fatima-jamous",
+      "id": "legacy-4",
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "erth-april",
+            "type": "original",
+            "locator": "وصف حلقة حكايا رمضان، اسم الضيف وفريق الإعداد"
+          }
+        ],
+        "gap": "بطاقة الناشر تسمي فاطمة جاموس في فريق الحلقة المعينة. تُراجع بطاقات الحلقات الأخرى لتحديد ما تولته في كل واحدة.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -1657,7 +2007,30 @@
         "brighash-memo",
         "breighish-journal"
       ],
-      "profile": "breighish"
+      "profile": "breighish",
+      "id": "legacy-2",
+      "assessment": {
+        "grade": "conflicting",
+        "witnesses": [
+          {
+            "source": "brighash-talk",
+            "type": "oral",
+            "locator": "أسئلة البطاقة الشخصية والإنتاج والعمل والآمال"
+          },
+          {
+            "source": "brighash-memo",
+            "type": "text",
+            "locator": "صحيفة أحواله وحياته العملية وقائمة الأعمال وحديث الديوان"
+          },
+          {
+            "source": "breighish-journal",
+            "type": "text",
+            "locator": "الترجمة في مقدمة الدراسة، الاسم الكامل والدراسة والمدارس"
+          }
+        ],
+        "gap": "يتفق مسار الدراسة إجمالًا، وتختلف رواية الكاتب والسير في سنة الدبلوم. المطلوب قيد جامعي أو صورة شهادة لتعيين السنة.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -1718,7 +2091,30 @@
         "brighash-talk",
         "brighash-memo",
         "breighish-house"
-      ]
+      ],
+      "id": "legacy-5",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "brighash-talk",
+            "type": "oral",
+            "locator": "أسئلة البطاقة الشخصية والإنتاج والعمل والآمال"
+          },
+          {
+            "source": "brighash-memo",
+            "type": "text",
+            "locator": "صحيفة أحواله وحياته العملية وقائمة الأعمال وحديث الديوان"
+          },
+          {
+            "source": "breighish-house",
+            "type": "text",
+            "locator": "مطلع الترجمة حول نحت الأب للصخر وتحمل الابن مسؤولية العمل"
+          }
+        ],
+        "gap": "مهنة الأب مذكورة في البحث الذي يحيل إلى شهادة الابن. يُطلب عمل موقّع أو سجل مهني لتأريخ نشاط الأب على نحو مستقل.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "branches",
@@ -1815,7 +2211,30 @@
         "shalabi-union",
         "shalabi-career"
       ],
-      "profile": "shalabi"
+      "profile": "shalabi",
+      "id": "legacy-2",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "shalabi-katara",
+            "type": "text",
+            "locator": "البيانات الشخصية ثم السيرة الحياتية في الفهرس"
+          },
+          {
+            "source": "shalabi-union",
+            "type": "text",
+            "locator": "المولد والعضوية ونماذج الأعمال في النص المفهرس"
+          },
+          {
+            "source": "shalabi-career",
+            "type": "text",
+            "locator": "حقلا الدراسة والعمل في النص المفهرس"
+          }
+        ],
+        "gap": "البطاقات تشهد للوظائف والعناوين بدرجات تفصيل مختلفة. تُراجع فهارس الطبعات وسجل التعيين لتوثيق تواريخ كل عمل.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -2006,7 +2425,30 @@
         "family-blog",
         "celebration-report"
       ],
-      "profile": "badr-khatib"
+      "profile": "badr-khatib",
+      "id": "legacy-2",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "celebration-report",
+            "type": "text",
+            "locator": "تصريح المحافظ وإمام الجامع في النص المفهرس"
+          }
+        ],
+        "gap": "الوطن يعرّف بدر الدين بعمله في الجامع الكبير. يحتاج وصله ببدر المذكور في المعجم إلى اسم الأب، ويظل محمد في مدخل مهني منفصل.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "people",
@@ -2014,7 +2456,20 @@
       "refs": [
         "judo-interview"
       ],
-      "profile": "khatib-judo"
+      "profile": "khatib-judo",
+      "id": "legacy-3",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "judo-interview",
+            "type": "oral",
+            "locator": "المقدمة وفقرتا بداية واعدة وإنجاز عربي"
+          }
+        ],
+        "gap": "خالد الخطيب يروي تأسيس تدريب الجودو وتطوره. يُطلب محضر للنادي أو نتائج مؤرخة للبطولات لتأكيد ترتيب المشاركات ولقاء عمّان.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "origins",
@@ -2087,7 +2542,25 @@
         "celebration-report",
         "tal-khaddour"
       ],
-      "profile": "badr-khatib"
+      "profile": "badr-khatib",
+      "id": "legacy-6",
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "celebration-report",
+            "type": "text",
+            "locator": "تصريح المحافظ وإمام الجامع في النص المفهرس"
+          },
+          {
+            "source": "tal-khaddour",
+            "type": "text",
+            "locator": "قسم التل، فقرات المساجد والأئمة والتفاوض، مع الإحالات ٢٦–٣٠"
+          }
+        ],
+        "gap": "الخبر الصحافي ودراسة خضور يربطان بدر بالجامع الكبير في التل. يبقى تاريخ التكليف وبداية العمل قبل الحرب بحاجة إلى سجل.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "people",
@@ -2096,7 +2569,25 @@
         "family-dictionary",
         "family-blog"
       ],
-      "profile": "imam-khatib"
+      "profile": "imam-khatib",
+      "id": "legacy-7",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "صفة محمد الخطيب من المعجم وتتبعه المدونة. تعيين المسجد يتطلب اسمه الرسمي في سجل إمامة أو تقرير معاصر.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "branches",
@@ -2191,7 +2682,25 @@
         "corniche-planting",
         "nour-annual"
       ],
-      "profile": "bunni"
+      "profile": "bunni",
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "corniche-planting",
+            "type": "text",
+            "locator": "حديث مفوض جمعية نور عن المسافات والخطوات"
+          },
+          {
+            "source": "nour-annual",
+            "type": "text",
+            "locator": "أهم أنشطة ٢٠١٩، ص ٠٩ المطبوعة، ورقة الملف ١١"
+          }
+        ],
+        "gap": "تثبت المواد نشاط عبد اللطيف في مناسبة التشجير وتكريم النادي. يُطلب محضر الجمعية لتعيين تاريخ التفويض وصيغة الوظيفة.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "people",
@@ -2199,7 +2708,20 @@
       "refs": [
         "club-dabbour"
       ],
-      "profile": "wael-bunni"
+      "profile": "wael-bunni",
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "club-dabbour",
+            "type": "text",
+            "locator": "النقل عن ٢١ آب ٢٠٢٣، فقرات كرة الطاولة والشطرنج والأكاديمية والصعوبات"
+          }
+        ],
+        "gap": "يعرّف المصدر وائل البني رئيسًا للنادي في آب ٢٠٢٣. يُطلب سجل انتخاب أو تعيين لتحديد المدة وتواريخ افتتاح الأكاديميات.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -2321,7 +2843,30 @@
         "family-blog",
         "arnous-interview"
       ],
-      "profile": "arnous"
+      "profile": "arnous",
+      "id": "legacy-2",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "arnous-interview",
+            "type": "text",
+            "locator": "مطلع حديث كمال عرنوس عن التأسيس والمركز الطبي"
+          }
+        ],
+        "gap": "يميز الشاهد خبر بدوي وجميل في التربية من دور كمال في الجمعية. يحتاج كل اسم إلى قيد مؤرخ يحدد مدة عمله.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "origins",
@@ -2456,7 +3001,20 @@
       "text": "يتتبع البحث خطيبًا من عرنوس في المسجد الذي يسميه باسم الأسرة. يرسم اسمه باللاتينية بصيغتي Salam وSalem في موضعين. نحفظ الوظيفة والمكان ونترك الضبط العربي بحاجة إلى خبر محلي.",
       "refs": [
         "tal-khaddour"
-      ]
+      ],
+      "id": "legacy-7",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "tal-khaddour",
+            "type": "text",
+            "locator": "قسم التل، فقرات المساجد والأئمة والتفاوض، مع الإحالات ٢٦–٣٠"
+          }
+        ],
+        "gap": "يختلف رسم الاسم بين Salam وSalem داخل البحث. يُطلب شاهد عربي محلي يثبت اسمه الكامل وزمن توليه العمل في المسجد.",
+        "question": "family-name-spellings"
+      }
     },
     {
       "section": "places",
@@ -2531,9 +3089,33 @@
       "text": "يذكر المعجم الدكتور إبراهيم والمهندس كامل، ويورد عبد الوهاب ومصلحًا في سياق شخصيات الأسرة. يختص كامل بخبر الريادة في الهندسة، ويظل ترتيب الأوائل بحاجة إلى مراجعة قيود الدراسة والنقابة.",
       "refs": [
         "family-dictionary",
-        "family-blog"
+        "family-blog",
+        "sinjab-notice-2026"
       ],
-      "profile": "sinjab-engineer"
+      "profile": "sinjab-engineer",
+      "id": "legacy-2",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "sinjab-notice-2026",
+            "type": "contextual",
+            "locator": "العدد ١١٠، ص ٣، فقرة خلاصات عقود الإيجار، الإعلان ٣١٠٤"
+          }
+        ],
+        "gap": "ريادة كامل في الهندسة من المعجم. يُطلب سجل من الجامعة أو النقابة يعرّفه بالاسم الكامل والأسلاف المهنيين الذين تقاس بهم الأولوية.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "origins",
@@ -2576,7 +3158,25 @@
         "family-dictionary",
         "family-blog"
       ],
-      "profile": "tahhan"
+      "profile": "tahhan",
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "نسبة رئاسة البلدية لأحمد وقضاء يوسف من مواد محلية مترابطة. تُطلب قرارات أو سجلات رسمية لتأريخ المهمتين.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "branches",
@@ -2686,7 +3286,25 @@
       "refs": [
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "المعجم أصل خبر الخط والشعر والعمل في السعودية. يُبحث عن عمل موقع لصالح، وعن تسمية المؤسسة ومادة عامة تؤرخ عمل حسن.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -2720,7 +3338,25 @@
       "refs": [
         "erth-ubayd",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-3",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "erth-ubayd",
+            "type": "oral",
+            "locator": "٥:٥٥–٧:٠٧ من الجزء الثاني"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "تُطلب نسخة من شعر محمد بن حسن ليُضبط الاسم والكنية، وعمل موقّع لصالح لتمييز الشخصين في الفهرسة.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "origins",
@@ -2870,9 +3506,44 @@
       "refs": [
         "ahmad-manini",
         "minini-tarajm",
-        "sham-virtues"
+        "sham-virtues",
+        "muradi-ahmad-minini",
+        "kahlala-minini-1957"
       ],
-      "profile": "shihab-manini"
+      "profile": "shihab-manini",
+      "id": "legacy-3",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "ahmad-manini",
+            "type": "text",
+            "locator": "النبذة وإحالتا الأعلام ج ١ ص ١٨١ وسلك الدرر ج ١ ص ١٣٣"
+          },
+          {
+            "source": "minini-tarajm",
+            "type": "text",
+            "locator": "حقل الميلاد ثم الترجمة وقائمة الكتب"
+          },
+          {
+            "source": "sham-virtues",
+            "type": "text",
+            "locator": "حقل المؤلف وتصنيف ٩٥٦ في الفهرس الرقمي"
+          },
+          {
+            "source": "muradi-ahmad-minini",
+            "type": "text",
+            "locator": "ج ١، ص ١٣٣–١٣٤، عنوان أحمد المنيني، أول الترجمة"
+          },
+          {
+            "source": "kahlala-minini-1957",
+            "type": "text",
+            "locator": "الجزء الثاني، ص ١٥ المطبوعة، الصورة ٢١. صفحة العنوان في الصورة ٧."
+          }
+        ],
+        "gap": "مولد أبي النجاح في منين من كتب التراجم، وتُفحص عناوين الأعمال في بطاقاتها ومخطوطاتها لتوثيق صيغها وتواريخها.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -2923,18 +3594,66 @@
       "text": "يظهر عبد الرحمن في ترجمة منيني الأصل دمشقي المولد. وتؤرخ حياته من جهة الولادة سنة ١١٤٢ هـ وتروي تلقيه عن أبيه وإجازات علماء من مصر.",
       "refs": [
         "abderrahman-manini",
-        "ahmad-manini"
+        "ahmad-manini",
+        "muradi-ahmad-minini"
       ],
-      "profile": "abd-manini"
+      "profile": "abd-manini",
+      "id": "legacy-5",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "abderrahman-manini",
+            "type": "text",
+            "locator": "بطاقة الشخصية ثم نص الإجازات ومجلس الأدب"
+          },
+          {
+            "source": "ahmad-manini",
+            "type": "contextual",
+            "locator": "النبذة وإحالتا الأعلام ج ١ ص ١٨١ وسلك الدرر ج ١ ص ١٣٣"
+          },
+          {
+            "source": "muradi-ahmad-minini",
+            "type": "contextual",
+            "locator": "ج ١، ص ١٣٣–١٣٤، عنوان أحمد المنيني، أول الترجمة"
+          }
+        ],
+        "gap": "ترجمة عبد الرحمن الابن تضبط الولادة في ١١٤٢ هـ. ينبغي مقابلة وثائق الإجازات، وتمييزه من عبد الرحمن أخي أبيه.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "people",
       "text": "ولد إسماعيل ابن أحمد بدمشق بحسب ترجمته، وتروي عمله في خطابة الأموي ورحلته إلى القسطنطينية. تفصله الترجمة عن عبد الملك، أخي أبيه، الذي عُرف له عمل إفتاء في بلاد الروم في نقل آخر.",
       "refs": [
         "ismail-manini",
-        "minini-family"
+        "minini-family",
+        "muradi-ismail-minini"
       ],
-      "profile": "ismail-son"
+      "profile": "ismail-son",
+      "id": "legacy-6",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "ismail-manini",
+            "type": "text",
+            "locator": "فقرات التعليم بدمشق والخطابة والسفر والإفتاء"
+          },
+          {
+            "source": "minini-family",
+            "type": "text",
+            "locator": "ورقة الملف ١٤٨، التعريف بالمنيني وخبر أخيه عبد الملك في الفهرس"
+          },
+          {
+            "source": "muradi-ismail-minini",
+            "type": "text",
+            "locator": "ج ١، ص ٢٤١–٢٤٣، عنوان الشيخ إسماعيل المنيني، وخصوصًا ص ٢٤٢"
+          }
+        ],
+        "gap": "إسماعيل ابن أحمد هو صاحب رحلة القسطنطينية. يخص خبر بلاد الروم غير المعينة عبد الملك عمّه، وتظل بلدة إفتائه بحاجة إلى مصدر.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "people",
@@ -2943,7 +3662,25 @@
         "hilya-manini",
         "grandson-manini"
       ],
-      "profile": "ahmad-grandson"
+      "profile": "ahmad-grandson",
+      "id": "legacy-7",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "hilya-manini",
+            "type": "text",
+            "locator": "مطلع الترجمة وسنة الولادة وأسماء المشايخ"
+          },
+          {
+            "source": "grandson-manini",
+            "type": "text",
+            "locator": "حقل الاسم الكامل والحياة والتاريخ"
+          }
+        ],
+        "gap": "حلية البشر تسمّي الحفيد وتؤرخ مولده. تحتاج مطابقة لقب صاحب الفتح الوهبي إلى ضبط كل حلقة في كتب التراجم أو إجازة تحمل النسب.",
+        "question": "kinship-type"
+      }
     },
     {
       "section": "people",
@@ -2952,7 +3689,25 @@
         "mufti-manini",
         "ahmad-manini"
       ],
-      "profile": "qadi-manini"
+      "profile": "qadi-manini",
+      "id": "legacy-8",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "mufti-manini",
+            "type": "text",
+            "locator": "النص المنقول عن تاريخ علماء دمشق في القرن الرابع عشر الهجري، فقرات الدراسة والتدريس والقضاء"
+          },
+          {
+            "source": "ahmad-manini",
+            "type": "text",
+            "locator": "النبذة وإحالتا الأعلام ج ١ ص ١٨١ وسلك الدرر ج ١ ص ١٣٣"
+          }
+        ],
+        "gap": "يُتتبع نسب محمد الكامل في ترجمته. وتحتاج مدد التدريس والقضاء إلى قرارات أو سجلات مؤرخة تدخل تحت الاسم نفسه.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "people",
@@ -3036,7 +3791,30 @@
         "ghadban-catalog",
         "ghadban-memory"
       ],
-      "profile": "munir-ghadban"
+      "profile": "munir-ghadban",
+      "id": "legacy-2",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "ghadban-interview",
+            "type": "oral",
+            "locator": "المقطع الأول عن المولد والدراسة والعمل في التعليم ثم مكة"
+          },
+          {
+            "source": "ghadban-catalog",
+            "type": "text",
+            "locator": "حقلا المولد والمؤهلات ثم العمل ومؤلفاته"
+          },
+          {
+            "source": "ghadban-memory",
+            "type": "text",
+            "locator": "حقل المكان والتاريخ ومواد النعي المرتبطة"
+          }
+        ],
+        "gap": "سنة الميلاد في حديث منير وفهرس ترجمته. تحتاج تفاصيل عمله في السعودية إلى تأريخ كل وظيفة، وتتحقق المؤلفات من فهارس طبعاتها.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "people",
@@ -3044,7 +3822,20 @@
       "refs": [
         "mosaic-ghadban"
       ],
-      "profile": "ghadban"
+      "profile": "ghadban",
+      "id": "legacy-3",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "mosaic-ghadban",
+            "type": "oral",
+            "locator": "حديث ياسر رضوان الغضبان عن التعلّم وتأمين الأخشاب ثم فقرة المعارض الخارجية"
+          }
+        ],
+        "gap": "معرونة وورشة التل في حديث ياسر عن نفسه. يلزم شاهد منفصل لربطه بفرع منير، وظاهر اللقب يحدد موضع المقارنة.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -3180,7 +3971,20 @@
       "refs": [
         "alawi-review"
       ],
-      "profile": "tamim-yusuf"
+      "profile": "tamim-yusuf",
+      "id": "legacy-2",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "عرض الفصل الثاني، ص ٤٤، السجل ٥، الوثيقة ٢٥٦"
+          }
+        ],
+        "gap": "يسمي نقل الوثيقة تميمًا وأباه بصفة الشيخ. تُطلب صورة ٥/٢٥٦ لضبط سياق اللفظ وموضوع المعاملة.",
+        "question": "court-originals"
+      }
     },
     {
       "section": "history",
@@ -3257,7 +4061,7 @@
           {
             "source": "alawi-review",
             "type": "excerpt",
-            "locator": "عرض الفصول الخمسة، ومنه إحالات إلى الصفحات ٤٤ و١٢٠ و٢٣٥ وإلى السجلين ٥ و٦٣، ومنه قائمة حرنة وهامش الأسماء الغائبة عن الوثائق."
+            "locator": "عرض فصل المعالم، ص ٢٣٥، شراء دار وساحة البخاش"
           }
         ],
         "gap": "البنوة ومجموعة المشترين في نقل معاملة دار البخاش. تُطلب صورتها لضبط الأسماء والأنصبة، ثم قيد آخر لأسماء الأعقاب.",
@@ -3713,7 +4517,25 @@
         "family-dictionary",
         "family-blog"
       ],
-      "profile": "halibi"
+      "profile": "halibi",
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "نحت منصور الحليبي من رواية المعجم. يلزم عمل موقع أو تاريخ موثّق لورشة قبل نسبة أثر بعينه إليه.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "history",
@@ -3776,7 +4598,25 @@
         "family-dictionary",
         "family-blog"
       ],
-      "profile": "zaraa"
+      "profile": "zaraa",
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "التصوير والكنية في المصدر المحلي المتكرر. تُطلب بطاقة صورة أو سالب محفوظ أو توقيع يربط لقطة بزكريا الزرع.",
+        "question": "family-public-roles"
+      }
     }
   ],
   "family-034": [
@@ -3807,7 +4647,25 @@
         "family-dictionary",
         "family-blog"
       ],
-      "profile": "jandal"
+      "profile": "jandal",
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "يُذكر نذير جندل في الخط. يحتاج توثيق العمل إلى أثر موقع ومؤرخ أو مادة مستقلة تصف عمله ومكانه.",
+        "question": "family-public-roles"
+      }
     }
   ],
   "family-110": [
@@ -3818,7 +4676,25 @@
         "family-dictionary",
         "family-blog"
       ],
-      "profile": "saleh-printer"
+      "profile": "saleh-printer",
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "أولوية مطبعة عبد الرحمن خبر في الذاكرة المحلية. يُطلب مطبوع يحمل الاسم والتاريخ، وأصل مؤرخ يخص خبر عبد اللطيف.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "history",
@@ -3981,7 +4857,25 @@
       "refs": [
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "الغناء والدبكة في الرواية عن أبي يوسف. يُطلب تسجيل عام أو خبر حفل يذكر تاريخ النشاط واسم صاحبه كاملًا.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -4044,7 +4938,30 @@
         "commons-1940",
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "توافق كامل دعمش في المعجم والقسمة قرينة اسمية. يحتاج إلحاق صاحب الحصة بالمذكور في خبر الجهاد إلى اسم الأب وشاهد مؤرخ.",
+        "question": "family-public-roles"
+      }
     }
   ],
   "family-093": [
@@ -4204,7 +5121,25 @@
       "refs": [
         "family-dictionary",
         "erth-april"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "erth-april",
+            "type": "text",
+            "locator": "وصف حلقة حكايا رمضان، اسم الضيف وفريق الإعداد"
+          }
+        ],
+        "gap": "رئاسة راتب في المعجم غير مؤرخة، وعبد الرحمن في دور تصوير محدد. يلزم سجل البلدية لتأريخ الأول، وقيد آخر إذا أريد وصل الشخصين.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "branches",
@@ -4267,7 +5202,25 @@
         "association-visit",
         "clothing-course"
       ],
-      "profile": "mariam"
+      "profile": "mariam",
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "association-visit",
+            "type": "text",
+            "locator": "عنوان الخبر ونص الزيارة"
+          },
+          {
+            "source": "clothing-course",
+            "type": "text",
+            "locator": "العدد والمدة وحديث عماد مريم ثم رواية المشاركات في الفقرة الختامية"
+          }
+        ],
+        "gap": "المصدران يسميان رياض وعماد في أدوار مختلفة. صلة القرابة تحتاج إلى وثيقة مستقلة، ومدة كل دور تحتاج سجل الجمعية أو الدورة.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "people",
@@ -4275,7 +5228,20 @@
       "refs": [
         "clothing-course"
       ],
-      "profile": "imad"
+      "profile": "imad",
+      "id": "legacy-2",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "clothing-course",
+            "type": "text",
+            "locator": "العدد والمدة وحديث عماد مريم ثم رواية المشاركات في الفقرة الختامية"
+          }
+        ],
+        "gap": "خبر الانتقال من الدورة إلى العمل من تصريح عماد. تُطلب نتائج منشورة للدورة إذا أريد ضبط عدد العاملات وتوقيت التحاقهن.",
+        "question": "family-public-roles"
+      }
     }
   ],
   "family-131": [
@@ -4286,7 +5252,25 @@
         "othman",
         "erth-april"
       ],
-      "profile": "osama"
+      "profile": "osama",
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "othman",
+            "type": "text",
+            "locator": "مطلع الترجمة والدراسة والعمل قبل ٢٠١١ ثم التعريف بدوره العام"
+          },
+          {
+            "source": "erth-april",
+            "type": "text",
+            "locator": "وصف حلقة حكايا رمضان، اسم الضيف وفريق الإعداد"
+          }
+        ],
+        "gap": "تحدد السيرة مولد أسامة وعمله الهندسي، ويعرّف الوصف إبراهيم مشرفًا على الحلقة. يلزم شاهد مستقل يعيّن صلة الفردين قبل إضافتها.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "history",
@@ -4365,7 +5349,25 @@
         "basla",
         "basla-memory"
       ],
-      "profile": "bassam"
+      "profile": "bassam",
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "basla",
+            "type": "text",
+            "locator": "فقرتا النشأة والنشاط المدني في التل"
+          },
+          {
+            "source": "basla-memory",
+            "type": "text",
+            "locator": "المطلع والتعريف بصاحب الكنية ومكان الولادة"
+          }
+        ],
+        "gap": "تضبط المادتان النشاط العام الذي يخص بسام بصلة. يحتاج ترتيب المراحل إلى تواريخ مستقلة، وتُربط كل محطة بالشخص المسمى في مصدرها.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "history",
@@ -4510,7 +5512,20 @@
       "text": "يسمي بحث خضور محمد حجازي خطيبًا لمسجد الباشا في التل. يربط الخبر اسم الخطيب بمسجد يحمل اللقب الآخر، ولا يحدد قرابته بالأشخاص الذين تسميهم رواية المصاهرة.",
       "refs": [
         "tal-khaddour"
-      ]
+      ],
+      "id": "legacy-4",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "tal-khaddour",
+            "type": "text",
+            "locator": "قسم التل، فقرات المساجد والأئمة والتفاوض، مع الإحالات ٢٦–٣٠"
+          }
+        ],
+        "gap": "وظيفة محمد حجازي في مسجد الباشا في دراسة خضور. يحتاج ربطه بفرع الباشا المروي في المصاهرة إلى شاهد صريح.",
+        "question": "family-public-roles"
+      }
     }
   ],
   "family-210": [
@@ -4727,7 +5742,20 @@
       "text": "يسمي بحث خضور محمد حجازي خطيبًا لمسجد الباشا في التل. يربط الخبر اسم الخطيب بمسجد يحمل اللقب الآخر، ولا يحدد قرابته بالأشخاص الذين تسميهم رواية المصاهرة.",
       "refs": [
         "tal-khaddour"
-      ]
+      ],
+      "id": "legacy-4",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "tal-khaddour",
+            "type": "text",
+            "locator": "قسم التل، فقرات المساجد والأئمة والتفاوض، مع الإحالات ٢٦–٣٠"
+          }
+        ],
+        "gap": "يسمي خضور محمد حجازي خطيبًا. يلزم قيد عام يؤرخ التكليف ويضبط الاسم الكامل إذا استُخدم للمقارنة مع فروع الحجازي.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -4954,7 +5982,20 @@
       "text": "يذكر خضر خضور ربيع شمو خطيبًا في مسجد الإخلاص بالتل. تضاف الإشارة إلى ورود الاسم في جدول الأسر. لا يحدد البحث تاريخ توليه الخطابة أو درجته في سلسلة فرع معتوق.",
       "refs": [
         "tal-khaddour"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "tal-khaddour",
+            "type": "text",
+            "locator": "قسم التل، فقرات المساجد والأئمة والتفاوض، مع الإحالات ٢٦–٣٠"
+          }
+        ],
+        "gap": "الخطابة في مسجد الإخلاص مذكورة في البحث. يلزم قرار أو خبر محلي مؤرخ لبداية الخدمة، وشاهد مستقل لتعيين انتسابه إلى فرع معتوق.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -5017,7 +6058,25 @@
       "refs": [
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "المعجم شاهد نشاط حسن طالب في الزراعة وبيع الخضار. يُطلب قيد مؤرخ يوضح الفترة والاسم الكامل قبل جمعه بأسماء الصناعيين.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "branches",
@@ -5162,7 +6221,20 @@
       "refs": [
         "green-district"
       ],
-      "profile": "dallah"
+      "profile": "dallah",
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "green-district",
+            "type": "text",
+            "locator": "حديث هاني دله، اختيار المواقع ثم العناية والمرحلة الثانية"
+          }
+        ],
+        "gap": "خبر التشجير يعيّن وظيفة هاني في المشروع. يحتاج ربطه بفروع دلة الأقدم إلى شاهد آخر يضبط القرابة ورسم الاسم.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "branches",
@@ -5271,7 +6343,20 @@
       "refs": [
         "kafo"
       ],
-      "profile": "bashir"
+      "profile": "bashir",
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "kafo",
+            "type": "text",
+            "locator": "وصف التل وحرنه وأعمال الإنارة والجداريات وكلمة المسؤول عن المبادرة"
+          }
+        ],
+        "gap": "تعيّن تغطية كفو مشاركة سامي بشير في سياق التطوع. يُطلب توثيق محلي مؤرخ لأدوار أخرى إذا أريد توسيع سيرته.",
+        "question": "family-public-roles"
+      }
     }
   ],
   "family-297": [
@@ -5335,7 +6420,20 @@
       "text": "يسمي المدوّن عبد الله بلقب أبي عدنان ويذكر له تولي محافظة دمشق. لم نجد في المراجع المفحوصة قرارًا يؤرخ هذه المهمة. نحفظ الاسم والصفة بلفظ الرواية.",
       "refs": [
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "صفة محافظ دمشق من المعجم واسم عبد الله معروف بالكنية فيه. يلزم مرسوم تعيين أو خبر رسمي مؤرخ قبل تثبيت المنصب.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "history",
@@ -5726,7 +6824,20 @@
       "text": "يذكر المعجم أسماء عمار ونذير وعمر هلال في آخر المدخل، دون أعمال مؤرخة يمكن استكمالها من الشاهد نفسه. وتخص رواية الأرض عبد الله في سياق مختلف.",
       "refs": [
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "المعجم يورد أسماء عمار ونذير وعمر. تُطلب لكل اسم مادة مستقلة تعيّن عمله وزمنه قبل ربطه بعبد الله هلال.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "origins",
@@ -6063,7 +7174,25 @@
       "refs": [
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "لقب اللواء في الرواية المحلية. يلزم قرار ترقية مؤرخ أو مادة مؤسسية مستقلة لتثبيت الرتبة ومدة الخدمة.",
+        "question": "family-public-roles"
+      }
     }
   ],
   "family-149": [
@@ -6072,7 +7201,20 @@
       "text": "يضع المعجم أحمد كريز في المحاماة ويذكرها في سياق تعريف الأسرة وعلاقتها المروية بمصمص واسميطة. لا يعين الفترة أو جهة التسجيل المهني.",
       "refs": [
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "المحاماة في رواية المعجم عن أحمد كريز. يُطلب سجل للنقابة أو خبر مهني مؤرخ يعين صاحب الاسم والفترة.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "branches",
@@ -6145,7 +7287,25 @@
       "refs": [
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "تتكرر روايتا الهندسة والأستاذية في مصدرين متقاربين. يُطلب سجل العمل أو خبر مؤسسي مؤرخ لكل من منذر وعبد اللطيف.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "branches",
@@ -6208,7 +7368,25 @@
       "refs": [
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "صيغة أخوّة فاضل وفؤاد من الرواية المحلية. يحتاج توثيق الصلة إلى قيد يصرّح بها، وتحتاج مهنة فاضل إلى ذكر مؤسسي.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-138": [
@@ -6714,7 +7892,25 @@
       "refs": [
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "الصفة الهندسية لإحسان من نص معجمي منقول. يلزم قيد مهني يوضح مكان عمله، ويُتبع خبر حي الميدان في سجل القدوم.",
+        "question": "family-public-roles"
+      }
     }
   ],
   "family-049": [
@@ -6744,7 +7940,25 @@
       "refs": [
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "العضوية النيابية والطب في خبر المعجم. يلزم مرسوم بدورة موفق حسن الحبشي، وسجل مهني منفصل لمنير.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -7599,7 +8813,30 @@
         "family-dictionary",
         "family-blog",
         "family-index"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-index",
+            "type": "text",
+            "locator": "الفهرس الهجائي، البحث برسم «البج» وبالرسوم الواردة في القراءة"
+          }
+        ],
+        "gap": "ينسب المعجم الهندسة لمنذر وياسين. تُطلب شواهد تؤرخ دراستهما أو عملهما، ويفتح ضبط نج والبج في سؤال الاسم مستقلاً.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "branches",
@@ -8297,7 +9534,30 @@
         "family-dictionary",
         "family-blog",
         "erth-may"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "erth-may",
+            "type": "contextual",
+            "locator": "وصف الناشر المفهرس، قائمة الأسر وأنواع الأسانيد المذكورة"
+          }
+        ],
+        "gap": "اسم سليمان صراميجو في المعجم، ووصف الحلقة موضع للاسم العائلي. يحتاج إلحاق موضوع الحلقة بسيرته إلى قول يعيّن الشخص.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "history",
@@ -8802,7 +10062,20 @@
       "text": "يرد سالم قداح في خانة أسماء الأسرة بصيغة الأستاذ. لا يحدد المعجم اسم مدرسة أو تاريخًا لعمله.",
       "refs": [
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-2",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "صفة الأستاذ في معجم قداح. تُطلب وثيقة تذكر اسم مدرسة وسنة أو صفًا درّس فيه سالم.",
+        "question": "family-public-roles"
+      }
     }
   ],
   "family-147": [
@@ -8832,7 +10105,25 @@
       "refs": [
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "وصف الريادة في رواية النحت يحتاج أثرًا مؤرخًا. تُبحث كنيتا أبي علي وأبي سليمان في قيد يربطهما باسم مهني كامل.",
+        "question": "family-public-roles"
+      }
     }
   ],
   "family-160": [
@@ -8862,7 +10153,25 @@
       "refs": [
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "يحدد المعجم زمن الوحدة على وجه العموم. يلزم قرار يحمل اسم محمد لايقة وصفته ويؤرخ بدء المهمة في وزارة الزراعة.",
+        "question": "family-public-roles"
+      }
     }
   ],
   "family-169": [
@@ -9000,7 +10309,25 @@
       "refs": [
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "الدكتور عبد اللطيف في القائمتين المحليتين. يُطلب قيد مهني مستقل يحدد تخصصه وموقع العمل، وتُبحث رواية جبل العرب على مستوى الأسرة.",
+        "question": "family-public-roles"
+      }
     }
   ],
   "family-180": [
@@ -9385,7 +10712,30 @@
         "family-dictionary",
         "jarrah-archive",
         "jarrah-obituary"
-      ]
+      ],
+      "id": "legacy-2",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "jarrah-archive",
+            "type": "text",
+            "locator": "التعليق الذي يسميه أمينًا عامًا لشؤون الشرطة والأمن العام"
+          },
+          {
+            "source": "jarrah-obituary",
+            "type": "text",
+            "locator": "الفقرة التي تؤرخ الوفاة في التل في ١٣ آذار وتذكر وزارة الداخلية"
+          }
+        ],
+        "gap": "بطاقة الأرشيف والنعي يسميان منصبين مختلفين. تُطلب القرارات الرسمية لتحديد بدء كل منهما وتسلسل الخدمة العامة.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -9989,7 +11339,20 @@
       "text": "يسمي عمار الصالحاني نفسه في كلمة حفظتها الذاكرة السورية ويقدمها باسم عائلات حرنة في مناسبة مواساة في رنكوس. يثبت ذلك استعمال اللقب في تمثيل اجتماعي عند المناسبة.",
       "refs": [
         "salhani-speech"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "salhani-speech",
+            "type": "oral",
+            "locator": "عنوان البطاقة والنص المضاف إلى الرابط قبل المعلومات الأساسية"
+          }
+        ],
+        "gap": "تعيّن الكلمة مناسبة الخطاب وصفتها الاجتماعية بحسب قوله. يبقى تاريخ تفويضه أو مدى تمثيله خارج المناسبة بحاجة إلى شاهد آخر.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "places",
@@ -10244,7 +11607,20 @@
       "text": "يظهر فؤاد برمو وأولاده في واجهة إعلان لألبسة جاهزة وبياضات في التل. يثبت عنوان الدليل حضور الاسم في التجارة المحلية في تاريخ الإعلان، ويحتاج ربط أصحاب المحل بصاحب الإفادة في المعجم إلى نص مستقل.",
       "refs": [
         "barmo-business"
-      ]
+      ],
+      "id": "legacy-3",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "barmo-business",
+            "type": "text",
+            "locator": "عنوان الإعلان ووسم الموقع دون بيانات الاتصال"
+          }
+        ],
+        "gap": "يذكر الدليل فؤاد برمو في إعلان أعمال محلي. تلزم صفحة مؤرخة أو قيد تجاري لتحديد زمنه، وشاهد يربطه بصاحب الإفادة عن شاهرلي.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "branches",
@@ -10395,7 +11771,25 @@
         "badawi-memory",
         "badawi-sana"
       ],
-      "profile": "anas-badawi"
+      "profile": "anas-badawi",
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "badawi-memory",
+            "type": "text",
+            "locator": "المولد المحلي ثم التكليف الإداري المؤرخ في مطلع البطاقة"
+          },
+          {
+            "source": "badawi-sana",
+            "type": "text",
+            "locator": "الفقرة التي تبدأ بإدارة الخدمات المشتركة وتذكر التنمية الإدارية"
+          }
+        ],
+        "gap": "بطاقة الذاكرة تعيّن موضع الولادة، وسانا تنقل تاريخ الإعلان عن التكليف. ربط الشخص بفرع عائلي معين يحتاج إلى قيد مستقل.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "branches",
@@ -11886,7 +13280,25 @@
         "family-dictionary",
         "family-blog"
       ],
-      "profile": "barghala"
+      "profile": "barghala",
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+          }
+        ],
+        "gap": "النحت لعبد النبي في الرواية المتكررة في القائمتين. يؤرخ عمل موقّع أو سجل ورشة هذه المهنة ويمنع نسبة مبان إليه بالتشابه.",
+        "question": "family-public-roles"
+      }
     },
     {
       "section": "branches",

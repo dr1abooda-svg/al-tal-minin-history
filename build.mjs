@@ -695,10 +695,13 @@ const familyReviewEditions = [
 const additionalFamilyReviews = releases.filter(release => release.familyReviewed > 0);
 const lastFamilyReviewEdition = additionalFamilyReviews.at(-1)?.edition ?? 34;
 const familyReviewDescription = "حصيلة مراجعة عوائل التل وحرنة، ومواضع الشواهد وفجوات التحقيق.";
+const familyReviewGrades = [...Object.entries(familyGrades), ["unresolved", "قيد التحقيق"]];
+const familyGradeCounts = Object.groupBy(assessedFamilyNotes, note => note.assessment.grade);
 page("families-review.html", "حصيلة توثيق عائلات التل وحرنة", familyReviewDescription, `
   ${heading("حصيلة توثيق عائلات التل وحرنة", "الإصدارات ٢٥–" + number(lastFamilyReviewEdition))}
   <article class="reading">
     <p>تضم المراجعة ${number(families.length)} صفحة و${number(familyReviewNotes.length)} قراءة مرتبطة بـ${number(familyReadingSources.size)} بطاقة مصدر. وتظهر درجة التوثيق أو حالة التحقيق بجوار ${number(assessedFamilyNotes.length)} قراءة. ${assessedFamilyNotes.length < familyReviewNotes.length ? `تبقّت ${number(familyReviewNotes.length - assessedFamilyNotes.length)} قراءة لإضافة درجتها وشواهدها. ` : ""}يمكن لبطاقتين أن تحيلا إلى أصل واحد، وقد تظهر صلة الفرع في صفحتي طرفيها.</p>
+    <ul class="citations" aria-label="عدد القراءات بحسب درجة التوثيق">${familyReviewGrades.map(([grade,label]) => `<li>${label} · ${number(familyGradeCounts[grade]?.length ?? 0)}</li>`).join("")}</ul>
     <p><a href="families.html">تصفح فهرس العائلات</a> · <a href="method.html#family-documentation">اقرأ درجات التوثيق</a></p>
     <section id="review-editions"><h2>الدفعات</h2>
       <ul>${familyReviewEditions.map(([edition,title,count])=>`<li><a href="releases.html#edition-${edition}">${number(edition)} · ${title}</a>${count ? ` · ${number(count)} صفحة في الدفعة الأساسية` : ""}</li>`).join("")}
@@ -709,6 +712,8 @@ page("families-review.html", "حصيلة توثيق عائلات التل وحر
         <li>تحدد النقول السجل ٥ والوثيقة ٢٥٦، والسجل ٦٣ والوثيقة ٢٠٢، وموضع خبر دار البخاش في عرض الكتاب. وصلنا إلى فهارس الحفظ في دمشق وإسام. صور الحجج وأرقام الأوراق الدقيقة قيد التحقيق. <a href="question-court-originals.html">حجج المحاكم</a> · <a href="document-isam-damascus-registers.html">مجموعة سجلات دمشق</a></li>
         <li>قورنت صفوف جدول الأهالي ونقل تقسيم المشاع بفهرس المسح العقاري وأرقام الجرد. يفيد البند ٤٤٨ في البحث عن أسماء قرى القسمة، و٤٥١ في تتبّع حساب المساحات، و٤٥٥ في تتبّع رسوم الحدود على مستوى القضاء. ما زال أصل دفتر التل وصورة غلافه قيد البحث. <a href="question-commons-original.html">أصل الدفتر</a> · <a href="document-duraffourd-cadastre.html">جرد المسح العقاري</a></li>
         <li>عُوينت صورة ص ١٠ من دليل التقسيمات الإدارية لسنة ١٩٥٢، وصورة ص ١٥ من الجزء الثاني من معجم المؤلفين. تضبط الأولى مواضع التل وحرنة ومنين في زمنها، وتضبط الثانية ترجمة أحمد المنيني في طبعة ١٩٥٧. <a href="document-syria-admin-1952.html">الدليل الإداري</a> · <a href="document-kahlala-minini-1957.html">الترجمة المصوّرة</a></li>
+        <li>روايات القدوم والقرابة متفاوتة في الدقة. تعيّن بعضها إقليمًا كاملًا أو تذكر صلة عامة، فتحتاج إلى اسم شخص مؤرخ من موطن الانطلاق أو إلى وثيقة تُسمّي نوع القرابة. <a href="question-family-migration-routes.html">مسارات الهجرة</a> · <a href="question-family-branch-records.html">وثائق الفروع</a> · <a href="question-kinship-type.html">نوع القرابة</a></li>
+        <li>تؤرّخ التراجم والمقابلات والبلاغات حضور أشخاص ومهنًا في مناسباتها. تبقى قرارات التعيين والسجلات المهنية والأعمال الموقّعة مطلوبة حيث يغيب تاريخ الوظيفة أو اسم صاحب العمل الكامل. <a href="question-family-public-roles.html">المهن والوظائف العامة</a></li>
       </ul>
     </section>
   </article>`);
