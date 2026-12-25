@@ -10,6 +10,8 @@ const { articles, sources, questions, periods } = data;
 const places = JSON.parse(readFileSync(resolve(root, "places.json"), "utf8"));
 const events = JSON.parse(readFileSync(resolve(root, "events.json"), "utf8"));
 const entities = JSON.parse(readFileSync(resolve(root, "entities.json"), "utf8"));
+const documents = JSON.parse(readFileSync(resolve(root, "documents.json"), "utf8"));
+const comparisons = JSON.parse(readFileSync(resolve(root, "comparisons.json"), "utf8"));
 const siteUrl = "https://dr1abooda-svg.github.io/al-tal-minin-history/";
 const siteName = "أرشيف التل وتل منين";
 const sectionNames = {
@@ -18,6 +20,7 @@ const sectionNames = {
   questions: "قيد التحقيق",
   explore: "الخريطة والزمن",
   people: "الأعلام والعائلات",
+  library: "مكتبة الوثائق",
   method: "عن الأرشيف",
 };
 
@@ -28,6 +31,7 @@ const sourcePath = id => `source-${id}.html`;
 const questionPath = id => `question-${id}.html`;
 const placePath = id => `place-${id}.html`;
 const entityPath = id => `profile-${id}.html`;
+const documentPath = id => `document-${id}.html`;
 const periodsById = new Map(periods.map(period => [period.id, period]));
 const sourcesById = new Map(sources.map(source => [source.id, source]));
 
@@ -80,6 +84,17 @@ function validateContent() {
       assert.ok(sourcesById.has(relation.source), relation.source);
     }
   }
+  assert.equal(new Set(documents.map(entry => entry.source)).size, documents.length, "Duplicate document");
+  const documentIds = new Set(documents.map(entry => entry.source));
+  for (const document of documents) {
+    assert.ok(sourcesById.has(document.source) && document.reading, document.source);
+    if (document.columns) assert.ok(document.rows?.every(row => row.length === document.columns.length), document.source);
+    if (document.image) assert.ok(existsSync(resolve(root, document.image.path)), document.image.path);
+  }
+  for (const comparison of comparisons) {
+    assert.ok(documentIds.has(comparison.left.source) && documentIds.has(comparison.right.source), comparison.id);
+    if (comparison.followup) assert.ok(questions.some(q => q.id === comparison.followup), comparison.id);
+  }
 }
 
 function validateReferences(record) {
@@ -100,9 +115,9 @@ const privacy = `<div class="privacy" id="analytics-privacy" hidden>
   </details>
 </div>`;
 
-function page(path, title, description, body, { search = false, atlas = false } = {}) {
+function page(path, title, description, body, { search = false, atlas = false, library = false } = {}) {
   const prefix = path.includes("/") ? "../" : "./";
-  const current = path.startsWith("profile-") ? "people" : path.startsWith("place-") ? "explore" : path.startsWith("article-") ? "articles" :
+  const current = path.startsWith("document-") ? "library" : path.startsWith("profile-") ? "people" : path.startsWith("place-") ? "explore" : path.startsWith("article-") ? "articles" :
     path.startsWith("source-") ? "sources" : path.startsWith("question-") ? "questions" : path.replace(".html", "");
   const nav = Object.entries(sectionNames).map(([id, name]) =>
     `<a href="${prefix}${id}.html"${current === id ? ' aria-current="true"' : ""}>${name}</a>`).join("");
@@ -123,6 +138,7 @@ function page(path, title, description, body, { search = false, atlas = false } 
   ${search ? `<script defer src="${prefix}search.js"></script>` : ""}
   <script defer src="${prefix}metrics.js" data-ga-id="G-ZJ2BZHRVQS" data-cloudflare-token="0b0995cf94fd4c479b79a5e76665ea95"></script>
   ${atlas ? '<script defer src="leaflet.js"></script><script defer src="explore.js"></script>' : ""}
+  ${library ? '<script defer src="library.js"></script>' : ""}
 </head>
 <body>
   <a class="skip" href="#main">انتقل إلى المحتوى</a>
@@ -166,6 +182,73 @@ function sourceUsage(sourceId) {
 validateContent();
 
 const orderedEvents = [...events].sort((a, b) => a.sort - b.sort || a.id.localeCompare(b.id));
+
+function citationLine(source) {
+  return `${source.by}، «${source.title}»، ${source.year}، ${source.locator}. ${source.url}`;
+}
+
+function copyCitation(source) {
+  return `<div class="citation-tool">
+    <label for="citation-${source.id}">الإحالة العلمية</label>
+    <textarea id="citation-${source.id}" readonly rows="4">${html(citationLine(source))}</textarea>
+    <button type="button" class="map-event" data-copy="citation-${source.id}" hidden>انسخ الإحالة</button>
+    <p class="copy-status" role="status"></p>
+  </div>`;
+}
+
+function documentImage(image) {
+  return `<figure class="historical-image">
+    <a href="${html(image.path)}"><img src="${html(image.path)}" alt="${html(image.alt)}" width="${image.width}" height="${image.height}" loading="lazy"></a>
+    <figcaption>${html(image.credit)} <a href="${html(image.creditUrl)}">المجموعة الرقمية</a> · <a href="${html(image.licenseUrl)}">شروط الإتاحة</a></figcaption>
+  </figure>`;
+}
+
+function compareColumn(entry) {
+  const source = sourcesById.get(entry.source);
+  return `<div class="compare-col"><h3><a href="${documentPath(source.id)}">${html(source.title)}</a></h3>
+    <p class="record-meta">${html(source.year)} · ${html(source.type)}</p>
+    <p>${html(entry.finding)}</p><p class="record-meta">${html(source.locator)}</p>
+    <p><a href="${sourcePath(source.id)}">بطاقة المصدر وحدود الشاهد</a></p></div>`;
+}
+
+page("library.html", "مكتبة الوثائق", "الوثائق والخرائط والجداول، مع مقارنة مصادر التاريخ المحلي وإحالات قابلة للنسخ.", `
+  ${heading("مكتبة الوثائق", "اطّلع على مادة الشاهد وموضعه، وقارن ما تسجّله الوثائق عن المكان والاسم والحدث.")}
+  <section><div class="section-heading"><h2>الوثائق المتاحة</h2></div>
+    ${list(documents.map(document => ({ ...sourcesById.get(document.source),
+      type: `${document.collection} · ${document.access}`, summary: document.reading,
+    })), documentPath)}
+  </section>
+  <section class="period"><div class="section-heading"><h2>مقارنات المصادر</h2></div>
+    ${comparisons.map(comparison => `<article class="comparison" id="${comparison.id}">
+      <h3>${html(comparison.title)}</h3><p>${html(comparison.question)}</p>
+      <div class="compare-grid">${compareColumn(comparison.left)}${compareColumn(comparison.right)}</div>
+      <p class="synthesis">${html(comparison.synthesis)}</p>
+      ${comparison.followup ? `<p><a href="${questionPath(comparison.followup)}">السؤال المرتبط في «قيد التحقيق»</a></p>` : ""}
+      <p><a href="#${comparison.id}">رابط هذه المقارنة</a></p>
+    </article>`).join("")}
+  </section>`);
+
+for (const document of documents) {
+  const source = sourcesById.get(document.source);
+  const related = comparisons.filter(comparison => [comparison.left.source, comparison.right.source].includes(source.id));
+  page(documentPath(source.id), source.title, document.reading, `
+    <div class="breadcrumbs"><a href="library.html">مكتبة الوثائق</a><span>${html(document.collection)}</span></div>
+    ${heading(source.title, `${source.year} · ${document.access}`)}
+    <article class="reading">
+      <h2>قراءة الشاهد</h2><p>${html(document.reading)}</p>
+      ${document.image ? documentImage(document.image) : ""}
+      ${document.columns ? `<div class="table-wrap"><table>
+        <caption>القيم في موضع الاستشهاد</caption>
+        <thead><tr>${document.columns.map(column => `<th scope="col">${html(column)}</th>`).join("")}</tr></thead>
+        <tbody>${document.rows.map(row => `<tr><th scope="row">${html(row[0])}</th>${row.slice(1).map(cell => `<td>${html(cell)}</td>`).join("")}</tr>`).join("")}</tbody>
+      </table></div>` : ""}
+      <h2>البطاقة والإحالة</h2>
+      <p><a href="${sourcePath(source.id)}">فحص بطاقة المصدر</a> · <a href="${html(source.url)}" rel="noreferrer">افتح النسخة لدى الجهة الناشرة</a></p>
+      ${copyCitation(source)}
+      ${related.length ? `<h2>قارن مع مصادر أخرى</h2><ul class="citations">${related.map(comparison =>
+        `<li><a href="library.html#${comparison.id}">${html(comparison.title)}</a></li>`).join("")}</ul>` : ""}
+    </article>`, { library: true });
+}
 
 function entityLinks(items) {
   return items.length ? `<ul class="citations">${items.map(item =>
@@ -301,7 +384,7 @@ page("articles.html", "الموسوعة", "مقالات أرشيف التل بح
     <div><input type="search" id="archive-search" name="q" placeholder="ابحث عن التل أو تل منين"><button>بحث</button></div>
   </form>
   <div id="search-filters" class="timeline-filters" hidden>
-    <label>نوع المادة<select id="search-kind"><option value="">كل المواد</option>${["المقالات","الأماكن","الأحداث","الأعلام","العائلات","المصادر","قيد التحقيق"].map(name => `<option>${name}</option>`).join("")}</select></label>
+    <label>نوع المادة<select id="search-kind"><option value="">كل المواد</option>${["المقالات","الأماكن","الأحداث","الأعلام","العائلات","المصادر","الوثائق","قيد التحقيق"].map(name => `<option>${name}</option>`).join("")}</select></label>
     <label>الفترة<select id="search-period"><option value="">كل الفترات</option>${periods.map(period => `<option value="${period.id}">${html(period.name)}</option>`).join("")}</select></label>
     <label>المكان<select id="search-place"><option value="">جميع الأماكن</option>${places.map(place => `<option value="${place.id}">${html(place.name)}</option>`).join("")}</select></label>
     <button id="clear-search" class="map-event" type="button">امسح البحث والمرشّحات</button>
@@ -351,6 +434,8 @@ for (const source of sources) {
         <div><dt>ما أمكن التحقق منه</dt><dd>${html(source.note)}</dd></div>
       </dl>
       <p><a class="primary-link" href="${html(source.url)}" rel="noreferrer">افتح المصدر لدى الجهة الناشرة</a></p>
+      ${documents.some(doc => doc.source === source.id) ? `<p><a href="${documentPath(source.id)}">قراءة الشاهد ومقارناته في مكتبة الوثائق</a></p>` : ""}
+      ${copyCitation(source)}
       <h2>مواضع الإحالة إلى المصدر</h2>
       <ul class="citations">${sourceUsage(source.id).map(({ article, section, index }) =>
         `<li id="use-${article.id}-${index + 1}"><a href="${articlePath(article.id)}#section-${index + 1}">${html(article.title)} · ${html(section.title)}</a></li>`).join("")}
@@ -358,7 +443,7 @@ for (const source of sources) {
           `<li><a href="${questionPath(question.id)}">${html(question.title)}</a></li>`).join("")}
       </ul>
       ${entities.some(entity => entity.refs.includes(source.id)) ? `<h2>أعلام وعائلات في الفهرس</h2>${entityLinks(entities.filter(entity => entity.refs.includes(source.id)))}` : ""}
-    </div>`);
+    </div>`, { library: true });
 }
 
 for (const question of questions) {
@@ -388,6 +473,14 @@ const searchRecords = [
     keywords: entry.aliases.join(" ") })),
   ...events.map(entry => ({ path: `explore.html#event-${entry.id}`, title: entry.title, text: entry.description,
     group: "الأحداث", periods: [entry.period], places: entry.places, keywords: `${entry.date} ${entry.topic} ${entry.where}` })),
+  ...documents.map(entry => {
+    const related = articles.filter(article => article.sections.some(section => section.refs.includes(entry.source)));
+    const source = sourcesById.get(entry.source);
+    return { path: documentPath(entry.source), title: source.title, text: entry.reading, group: "الوثائق",
+      periods: [...new Set(related.map(article => article.period))],
+      places: places.filter(place => place.sources.includes(entry.source) || place.articles.some(id => related.some(article => article.id === id))).map(place => place.id),
+      keywords: `${entry.collection} ${source.year} ${source.locator}` };
+  }),
 ];
 files.set("search-index.json", JSON.stringify(searchRecords));
 files.set("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>

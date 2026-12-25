@@ -97,6 +97,23 @@ nav a[aria-current] { border-block-end: .14rem solid var(--teal); font-weight: b
 .event { padding: 1rem 1.15rem; border-block-end: 1px solid var(--rule); }
 .event h3 { margin-block: .1rem .4rem; font-size: 1.2rem; }
 .event-date { color: var(--teal); font-weight: bold; margin-block-end: .28rem; }
+.comparison { margin-block: 1.7rem; padding-block: .75rem 1rem; border-block-end: 1px solid var(--rule); }
+.compare-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.compare-col { background: var(--surface); border-block-start: .17rem solid var(--teal); padding: 1rem; }
+.compare-col h3 { margin-block: .12rem .4rem; }
+.synthesis { margin-block-start: .8rem; max-inline-size: 76ch; }
+.table-wrap { overflow-x: auto; margin-block: 1rem 1.5rem; }
+.table-wrap table { width: 100%; border-collapse: collapse; background: var(--surface); }
+.table-wrap caption { text-align: start; font-weight: bold; padding-block-end: .3rem; }
+.table-wrap th, .table-wrap td { text-align: start; padding: .56rem .76rem; border-block-end: 1px solid var(--rule); }
+.table-wrap thead { background: var(--dark); color: #fff; }
+.citation-tool { margin-block: 1rem 1.5rem; }
+.citation-tool label { display: block; font-weight: bold; }
+.citation-tool textarea { display: block; font: inherit; width: 100%; resize: vertical; border: 1px solid #839c8c; padding: .5rem; margin-block: .3rem; color: var(--ink); }
+.copy-status { font-size: .92rem; margin-block-start: .35rem; }
+.historical-image { margin: 1.2rem 0; background: var(--surface); }
+.historical-image img { display: block; inline-size: 100%; block-size: auto; border: 1px solid var(--rule); }
+.historical-image figcaption { padding: .5rem .7rem; color: var(--muted); font-size: .9rem; }
 .site-footer { margin-block-start: 3.4rem; padding-block: 1rem 1.65rem; font-size: .89rem; border-block-start: 1px solid var(--rule); }
 .footer-row { justify-content: flex-start; }
 .privacy { margin-block-start: 1rem; }
@@ -106,7 +123,7 @@ summary { cursor: pointer; }
 @media (max-width: 47rem) {
   .shell { width: calc(100% - 2rem); }
   .header-row { gap: .35rem; }
-  .hero, .home-sections { grid-template-columns: 1fr; }
+  .hero, .home-sections, .compare-grid { grid-template-columns: 1fr; }
   .hero h1 br { display: none; }
   .hero-index { max-inline-size: 32rem; }
 }
