@@ -539,7 +539,7 @@ page("families.html","فهرس عائلات التل وحرنة","الأسماء
     <p>تتقارب مادتا المعجم المحلي ويوميات التل، كما تتكرر إحالات دراسة العلاوي في أكثر من موقع. يرجع القارئ إلى بطاقة الشاهد لمعرفة إن كان نصًا أو نقلًا أو مقتطفًا مفهرسًا. لا تضم القائمة قيودًا مدنية خاصة، ولا تغطي بالضرورة كل أسر المدينة.</p>
     <p>${[...new Set(families.flatMap(f=>f.evidence.map(e=>e.source)))].map(id=>`<a href="${sourcePath(id)}">${html(sourcesById.get(id).title)}</a>`).join(" · ")}</p>
   </details>
-  <p>قراءات مختارة · <a href="article-yusuf-faraj.html">فرج في حرنة</a> · <a href="article-jamous-digital.html">شجرة آل جاموس</a> · <a href="article-erth-series.html">لقاءات إرث</a> · <a href="article-asaad-branches.html">أسعد والشلبي واللاذقاني</a></p>
+  <p>قراءات مختارة · <a href="article-yusuf-faraj.html">فرج في حرنة</a> · <a href="article-jamous-digital.html">شجرة آل جاموس</a> · <a href="article-erth-series.html">لقاءات إرث</a> · <a href="article-asaad-branches.html">أسعد والشلبي واللاذقاني</a> · <a href="institution-family-council.html">مجلس عائلات التل</a></p>
   <div id="family-tools" hidden>
     <div class="family-fields"><label>الاسم أو الموطن أو تاريخ الذكر<input id="f-name" type="search" maxlength="100" autocomplete="off" placeholder="جرّب السوادي أو حلبون"></label>
     <label>نوع الشاهد<select id="f-kind"><option value="">كلّ الشواهد</option>${Object.entries(filtersFamily).map(([id,v])=>`<option value="${id}">${v}</option>`).join("")}</select></label>
