@@ -72,6 +72,35 @@ nav a[aria-current] { border-block-end: .14rem solid var(--teal); font-weight: b
 .reading section:target { border-inline-start: .2rem solid var(--teal); padding-inline-start: .8rem; }
 .citations { font-size: .94rem; padding-inline-start: 1.15rem; margin-block-end: .5rem; }
 .citations li:target { background: #e5eee6; }
+.axis-bar { display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.5rem;border-bottom:1px solid var(--rule);padding-block:1rem }
+.axis-bar a:first-child {font-weight:bold}
+.axis-bar a:last-child {margin-inline-start:auto}
+.axis-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,27rem),1fr));gap:1rem 3rem}
+.axis-grid section {border-top:2px solid var(--teal);padding:1rem 0}
+.axis-grid small {color:var(--muted);font-size:1rem;margin-inline-start:.5rem}
+.axis-grid li,.study aside li {padding-block:.3rem}
+.study-heading h1 {font-size:clamp(1.8rem,4vw,3rem);max-width:32em}
+.study-heading p {font-size:1.15rem;max-width:49rem}
+.study {display:grid;grid-template-columns:minmax(14rem,1fr) minmax(0,2.65fr);gap:clamp(2rem,6vw,5rem);align-items:start}
+.study aside {border-top:.22rem solid var(--gold);padding-block:1rem}
+.study aside h2 {font-size:1.15rem;margin-top:.6rem}
+.study aside ol {padding-inline-start:1.5rem}
+.place-ref {display:inline-block;margin-inline-end:.6rem;font-size:.9rem}
+.proof {display:flex;align-items:baseline;gap:1rem;font-size:.88rem;color:var(--muted)}
+.proof .citations {list-style:none;display:flex;flex-wrap:wrap;gap:.35rem 1rem;padding:0}
+.return-note {display:none}
+.citations li:target .return-note {display:block;padding:.5rem 0}
+.citations li:target,.research-link,.axis-grid section:target {padding:.8rem;background:#e5eee6}
+.study section,.citations li {scroll-margin-top:1.25rem}
+.study .reading {overflow-wrap:anywhere}
+@media(max-width:48rem) {
+  .study {display:block}
+  .study aside {border-bottom:1px solid var(--rule);margin-bottom:1.25rem}
+  .study aside ol {margin-block:.6rem}
+  .study aside li {padding-block:.2rem}
+  .study-heading p,.study .reading {font-size:1.02rem}
+  .axis-bar a:last-child {margin:0}
+}
 .source-facts div { padding-block: .7rem; border-block-end: 1px solid var(--rule); }
 .source-facts dt { color: var(--teal); font-weight: bold; }
 .source-facts dd { margin: .25rem 0; }
@@ -137,6 +166,7 @@ summary { cursor: pointer; }
 }
 @media (max-width: 32rem) {
   .header-row { align-items: flex-start; flex-direction: column; }
-  nav { width: 100%; justify-content: space-between; gap: .2rem; font-size: .89rem; }
+  nav { width: 100%; justify-content: flex-start; gap: .2rem .9rem; font-size: .89rem; }
+  .masthead nav a { min-block-size: 2.6rem; }
   h1 { overflow-wrap: anywhere; }
 }

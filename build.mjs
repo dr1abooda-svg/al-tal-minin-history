@@ -6,7 +6,10 @@ import assert from "node:assert/strict";
 const root = dirname(fileURLToPath(import.meta.url));
 const files = new Map();
 const data = JSON.parse(readFileSync(resolve(root, "content.json"), "utf8"));
-const { articles, sources, questions, periods } = data;
+const { articles, sources, questions, periods, axes, releases } = data;
+const byArticle = new Map(articles.map(a => [a.id, a]));
+const byAxis = new Map(axes.map(a => [a.id, a]));
+const number = n => n.toLocaleString("ar-EG");
 const places = JSON.parse(readFileSync(resolve(root, "places.json"), "utf8"));
 const events = JSON.parse(readFileSync(resolve(root, "events.json"), "utf8"));
 const entities = JSON.parse(readFileSync(resolve(root, "entities.json"), "utf8"));
@@ -38,17 +41,32 @@ const periodsById = new Map(periods.map(period => [period.id, period]));
 const sourcesById = new Map(sources.map(source => [source.id, source]));
 
 function validateContent() {
-  for (const group of [articles, sources, questions, periods, places, events, entities, memory.visuals, memory.testimonies]) {
+  for (const group of [axes, articles, sources, questions, periods, places, events, entities, memory.visuals, memory.testimonies]) {
     assert.equal(new Set(group.map(entry => entry.id)).size, group.length, "Duplicate record ID");
     for (const entry of group) {
       assert.match(entry.id, /^[a-z][a-z0-9-]*$/);
       assert.ok(entry.title || entry.name, `Missing title for ${entry.id}`);
     }
   }
+  assert.equal(new Set(articles.map(a => a.title)).size, articles.length);
+  assert.equal(axes.reduce((sum, a) => sum + a.target, 0), 250);
+  assert.equal(releases.at(-1).edition, Number(data.version.split(".")[0]));
+  for (const release of releases) {
+    assert.equal(articles.filter(a => a.edition === release.edition).length, release.count);
+  }
   for (const article of articles) {
     assert.ok(periodsById.has(article.period), article.id);
-    assert.ok(article.sections.length > 0, article.id);
-    for (const section of article.sections) validateReferences(section);
+    assert.ok(byAxis.has(article.axis) && article.scope && article.summary && article.focus, article.id);
+    assert.ok(releases.some(r => r.edition === article.edition), article.id);
+    assert.ok(!article.question || questions.some(q => q.id === article.question), article.id);
+    assert.ok(article.related.length && article.related.every(id => id !== article.id && byArticle.has(id)), article.id);
+    assert.ok(article.sections.length >= 3, article.id);
+    assert.equal(new Set(article.sections.map(s => s.id)).size, article.sections.length, article.id);
+    for (const section of article.sections) {
+      assert.match(section.id, /^[a-z0-9]+(-[a-z0-9]+)*$/);
+      assert.ok(section.title && section.text, article.id);
+      validateReferences(section);
+    }
   }
   for (const question of questions) {
     assert.ok(periodsById.has(question.period), question.id);
@@ -158,7 +176,7 @@ function page(path, title, description, body, { search = false, atlas = false, l
   </header>
   <main class="shell" id="main">${body}</main>
   <footer class="shell site-footer">
-    <div class="footer-row"><a href="${prefix}method.html">منهج الأرشيف</a><a href="https://github.com/dr1abooda-svg/al-tal-minin-history">سجلّ المشروع على GitHub</a><span>الإصدار <bdi>${data.version}</bdi></span></div>
+    <div class="footer-row"><a href="${prefix}method.html">منهج الأرشيف</a><a href="https://github.com/dr1abooda-svg/al-tal-minin-history">سجلّ المشروع على GitHub</a><a href="${prefix}releases.html">سجل الإصدارات</a></div>
     ${privacy}
   </footer>
 </body>
@@ -183,8 +201,8 @@ function citations(refs, fragment) {
 }
 
 function sourceUsage(sourceId) {
-  return articles.flatMap(article => article.sections.flatMap((section, index) =>
-    section.refs.includes(sourceId) ? [{ article, index, section }] : []));
+  return articles.flatMap(article => article.sections.flatMap(section =>
+    section.refs.includes(sourceId) ? [{ article, section }] : []));
 }
 
 validateContent();
@@ -418,6 +436,7 @@ page("index.html", siteName, "موسوعة تاريخية موثّقة عن مد
       <a class="hero-source" href="${sourcePath("telephone-341")}">بطاقة المصدر · القرار ٣٤١</a>
     </aside>
   </section>
+  <div class="axis-bar"><a href="topics.html">تصفّح المحاور العشرة</a><span>${number(articles.length)} ملفات موسوعية</span><a href="releases.html">الإصدار <bdi>${data.version}</bdi></a></div>
   <div class="home-sections">
     <section><div class="section-heading"><h2>مواد من الموسوعة</h2><a href="articles.html">كل المقالات</a></div>
       ${list(articles.slice(0, 3), articlePath)}
@@ -450,6 +469,7 @@ page("articles.html", "الموسوعة", "مقالات أرشيف التل بح
   <noscript><p>يمكن تصفّح المقالات حسب الحقبة أدناه. يتطلب البحث النصي تشغيل JavaScript.</p></noscript>
   <div id="search-results" hidden><p id="search-status" role="status"></p><div id="search-groups"></div></div>
   <div id="article-directory">
+    <p><a class="primary-link" href="topics.html">تصفّح الملفات بحسب المحور</a></p>
     ${periods.map(period => `<section class="period" id="${period.id}"><div class="section-heading"><h2>${html(period.name)}</h2></div>
       <p>${html(period.note)}</p>${list(articles.filter(article => article.period === period.id), articlePath)}</section>`).join("")}
   </div>`, { search: true });
@@ -472,14 +492,42 @@ page("method.html", "عن الأرشيف", "منهج البحث والتوثيق
     <section><h2>تطوّر الأرشيف</h2><p>توسعت الموسوعة لتضمّ <a href="explore.html">الخريطة والخط الزمني</a> و<a href="people.html">الأعلام والعائلات</a> و<a href="library.html">مكتبة الوثائق</a> و<a href="memory.html">ذاكرة المدينة</a>. تزداد التغطية عبر الإصدارات مع فحص مصادر جديدة.</p></section>
   </article>`);
 
+page("topics.html", "محاور الموسوعة", "دليل موضوعي لملفات المدينة وجوارها.", `
+  ${heading("محاور الموسوعة", "تُدرج كل دراسة في محور رئيسي واحد. يمكنك الانتقال إلى موضوعاتها المتصلة من أسفل الدراسة.")}
+  <div class="axis-grid">${axes.map(axis => {
+    const items = articles.filter(a => a.axis === axis.id);
+    return `<section id="${axis.id}"><h2>${html(axis.title)} <small>${number(items.length)}</small></h2>
+      ${items.length ? `<ul>${items.map(a => `<li><a href="${articlePath(a.id)}">${html(a.title)}</a></li>`).join("")}</ul>` : "<p>البحث جارٍ في هذا المحور.</p>"}</section>`;
+  }).join("")}</div>`);
+
+page("releases.html", "سجل الإصدارات", "تغييرات الموسوعة منذ بدء التوسّع.", `
+  ${heading("سجل الإصدارات", "بدأ التوسع الموسوعي من الإصدار السادس. تحسب الدراسة مرة واحدة عند اكتمالها، وتُفهرس بطاقات المصادر والأماكن على حدة.")}
+  <article class="reading">${[...releases].reverse().map(r => `<section id="edition-${r.edition}">
+    <h2>الإصدار ${number(r.edition)}</h2><p>${html(r.notes)}</p>
+    <p>الملفات المكتملة في الدفعة · ${number(r.count)}</p>
+    <ul>${articles.filter(a => a.edition === r.edition).map(a => `<li><a href="${articlePath(a.id)}">${html(a.title)}</a></li>`).join("")}</ul>
+    </section>`).join("")}</article>`);
+
 for (const article of articles) {
+  const axis = byAxis.get(article.axis);
+  const question = questions.find(q => q.id === article.question);
+  const localPlaces = places.filter(p => p.articles.includes(article.id));
   page(articlePath(article.id), article.title, article.summary, `
-    <div class="breadcrumbs"><a href="articles.html">الموسوعة</a><span>${html(periodsById.get(article.period).name)}</span></div>
-    ${heading(article.title, article.summary)}
-    <article class="reading">${article.sections.map((section, index) =>
-      `<section id="section-${index + 1}"><h2>${html(section.title)}</h2><p>${html(section.text)}</p>
-        ${citations(section.refs, `${article.id}-${index + 1}`)}</section>`).join("")}
-    ${entities.some(entity => entity.articles.includes(article.id)) ? `<h2>أعلام وعائلات</h2>${entityLinks(entities.filter(entity => entity.articles.includes(article.id)))}` : ""}</article>`);
+    <div class="breadcrumbs"><a href="articles.html">الموسوعة</a><a href="topics.html#${axis.id}">${html(axis.title)}</a><span>${html(periodsById.get(article.period).name)}</span></div>
+    <header class="page-heading study-heading"><h1>${html(article.title)}</h1><p><strong>الخلاصة</strong> · ${html(article.summary)}</p></header>
+    <div class="study">
+      <aside><span class="record-meta">${html(article.scope)}</span><h2>${html(article.focus)}</h2>
+        <nav aria-label="فقرات الدراسة"><ol>${article.sections.map(s => `<li><a href="#section-${s.id}">${html(s.title)}</a></li>`).join("")}</ol></nav>
+        ${localPlaces.map(p => `<a class="place-ref" href="${placePath(p.id)}">${html(p.name)}</a>`).join(" ")}
+      </aside>
+      <article class="reading" aria-label="الدراسة والشواهد">${article.sections.map(section =>
+        `<section id="section-${section.id}"><h2>${html(section.title)}</h2><p>${html(section.text)}</p>
+          <div class="proof"><span>الشواهد</span>${citations(section.refs, `${article.id}-${section.id}`)}</div></section>`).join("")}
+        ${question ? `<p class="research-link">قيد التحقيق · <a href="${questionPath(question.id)}">${html(question.title)}</a></p>` : ""}
+        ${entities.some(entity => entity.articles.includes(article.id)) ? `<h2>أعلام وعائلات</h2>${entityLinks(entities.filter(entity => entity.articles.includes(article.id)))}` : ""}
+        <h2>ملفات متصلة</h2>${list(article.related.map(id => byArticle.get(id)), articlePath)}
+      </article>
+    </div>`);
 }
 
 for (const source of sources) {
@@ -496,8 +544,9 @@ for (const source of sources) {
       ${documents.some(doc => doc.source === source.id) ? `<p><a href="${documentPath(source.id)}">قراءة الشاهد ومقارناته في مكتبة الوثائق</a></p>` : ""}
       ${copyCitation(source)}
       <h2>مواضع الإحالة إلى المصدر</h2>
-      <ul class="citations">${sourceUsage(source.id).map(({ article, section, index }) =>
-        `<li id="use-${article.id}-${index + 1}"><a href="${articlePath(article.id)}#section-${index + 1}">${html(article.title)} · ${html(section.title)}</a></li>`).join("")}
+      <ul class="citations">${sourceUsage(source.id).map(({ article, section }) =>
+        `<li id="use-${article.id}-${section.id}"><a href="${articlePath(article.id)}#section-${section.id}">${html(article.title)} · ${html(section.title)}</a>
+          <div class="return-note">موضع الشاهد · ${html(source.locator)} <a href="${html(source.url)}" rel="noreferrer">افتح الأصل المنشور</a></div></li>`).join("")}
         ${questions.filter(question => question.refs.includes(source.id)).map(question =>
           `<li><a href="${questionPath(question.id)}">${html(question.title)}</a></li>`).join("")}
       </ul>
