@@ -1,0 +1,266 @@
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
+import { resolve, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import assert from "node:assert/strict";
+
+const root = dirname(fileURLToPath(import.meta.url));
+const files = new Map();
+const data = JSON.parse(readFileSync(resolve(root, "content.json"), "utf8"));
+const { articles, sources, questions, periods } = data;
+const siteUrl = "https://dr1abooda-svg.github.io/al-tal-minin-history/";
+const siteName = "أرشيف التل وتل منين";
+const sectionNames = {
+  articles: "الموسوعة",
+  sources: "المصادر",
+  questions: "قيد التحقيق",
+  method: "عن الأرشيف",
+};
+
+const html = value => String(value).replace(/[&<>"']/g, character =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[character]);
+const articlePath = id => `article-${id}.html`;
+const sourcePath = id => `source-${id}.html`;
+const questionPath = id => `question-${id}.html`;
+const periodsById = new Map(periods.map(period => [period.id, period]));
+const sourcesById = new Map(sources.map(source => [source.id, source]));
+
+function validateContent() {
+  for (const group of [articles, sources, questions, periods]) {
+    assert.equal(new Set(group.map(entry => entry.id)).size, group.length, "Duplicate record ID");
+    for (const entry of group) {
+      assert.match(entry.id, /^[a-z][a-z0-9-]*$/);
+      assert.ok(entry.title || entry.name, `Missing title for ${entry.id}`);
+    }
+  }
+  for (const article of articles) {
+    assert.ok(periodsById.has(article.period), article.id);
+    assert.ok(article.sections.length > 0, article.id);
+    for (const section of article.sections) validateReferences(section);
+  }
+  for (const question of questions) {
+    assert.ok(periodsById.has(question.period), question.id);
+    validateReferences(question);
+  }
+  for (const source of sources) {
+    assert.equal(new URL(source.url).protocol, "https:", source.id);
+    assert.ok(source.locator && source.note, source.id);
+  }
+}
+
+function validateReferences(record) {
+  assert.ok(record.refs.length > 0, "Every historical section or question needs a source");
+  for (const id of record.refs) assert.ok(sourcesById.has(id), `Missing source: ${id}`);
+}
+
+const privacy = `<div class="privacy" id="analytics-privacy" hidden>
+  <p id="cloudflare-notice" hidden>يستخدم الموقع Cloudflare Web Analytics لإحصاءات الزيارات المجمّعة.</p>
+  <details id="analytics-settings" hidden>
+    <summary>خيارات التحليلات</summary>
+    <p>بموافقتك، يستخدم الموقع Google Analytics لقياس مشاهدات الصفحات. يمكنك رفض القياس أو تغيير اختيارك هنا في أي وقت.</p>
+    <div class="actions">
+      <button type="button" id="allow-analytics">السماح بالقياس</button>
+      <button type="button" id="deny-analytics">عدم السماح</button>
+    </div>
+    <p id="analytics-status" role="status"></p>
+  </details>
+</div>`;
+
+function page(path, title, description, body, { search = false } = {}) {
+  const prefix = path.includes("/") ? "../" : "./";
+  const current = path.startsWith("article-") ? "articles" :
+    path.startsWith("source-") ? "sources" : path.startsWith("question-") ? "questions" : path.replace(".html", "");
+  const nav = Object.entries(sectionNames).map(([id, name]) =>
+    `<a href="${prefix}${id}.html"${current === id ? ' aria-current="true"' : ""}>${name}</a>`).join("");
+  const canonical = path === "index.html" ? siteUrl : siteUrl + path;
+
+  files.set(path, `<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="${html(description)}">
+  ${path === "index.html" ? '<meta name="google-site-verification" content="D7kgadDrrdnB3zpKI3mFbXgS_pk0qoxIMCq4gVQQ17U">' : ""}
+  <link rel="canonical" href="${canonical}">
+  <link rel="icon" href="data:,">
+  <title>${html(title === siteName ? title : `${title} | ${siteName}`)}</title>
+  <link rel="stylesheet" href="${prefix}archive.css">
+  <script defer src="${prefix}metrics.js" data-ga-id="G-ZJ2BZHRVQS" data-cloudflare-token="0b0995cf94fd4c479b79a5e76665ea95"></script>
+  ${search ? `<script defer src="${prefix}search.js"></script>` : ""}
+</head>
+<body>
+  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+  <header class="masthead">
+    <div class="shell header-row">
+      <a class="brand" href="${prefix}" aria-label="أرشيف التل وتل منين، الرئيسية"><span class="brand-mark" aria-hidden="true">تل</span>أرشيف التل</a>
+      <nav aria-label="أقسام الأرشيف">${nav}</nav>
+    </div>
+  </header>
+  <main class="shell" id="main">${body}</main>
+  <footer class="shell site-footer">
+    <div class="footer-row"><a href="${prefix}method.html">منهج الأرشيف</a><a href="https://github.com/dr1abooda-svg/al-tal-minin-history">سجلّ المشروع على GitHub</a><span>الإصدار <bdi>${data.version}</bdi></span></div>
+    ${privacy}
+  </footer>
+</body>
+</html>\n`.replace(/[ \t]+$/gm, ""));
+}
+
+function list(items, path) {
+  return `<ul class="record-list">${items.map(item => `<li>
+    <div class="record-meta">${html(item.topic ?? item.type ?? item.status)}</div>
+    <a class="record-title" href="${path(item.id)}">${html(item.title)}</a>
+    <p>${html(item.summary ?? `${item.by}، ${item.year}`)}</p>
+  </li>`).join("")}</ul>`;
+}
+
+function heading(title, description) {
+  return `<div class="page-heading"><h1>${html(title)}</h1><p>${html(description)}</p></div>`;
+}
+
+function citations(refs, fragment) {
+  return `<ul class="citations" aria-label="شواهد هذه الفقرة">${refs.map(id =>
+    `<li><a href="${sourcePath(id)}${fragment ? `#use-${fragment}` : ""}">${html(sourcesById.get(id).title)}</a></li>`).join("")}</ul>`;
+}
+
+function sourceUsage(sourceId) {
+  return articles.flatMap(article => article.sections.flatMap((section, index) =>
+    section.refs.includes(sourceId) ? [{ article, index, section }] : []));
+}
+
+validateContent();
+
+page("index.html", siteName, "موسوعة تاريخية موثّقة عن مدينة التل في ريف دمشق وجوارها.", `
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="place-label">ريف دمشق، سوريا</p>
+      <h1>أرشيف التل <br>وتل منين</h1>
+      <p class="intro">موسوعة لتاريخ المدينة عبر العصور. اقرأ عن التل وجوارها، وتتبع الوثائق والشواهد التي تحمل أسماءها وأخبارها.</p>
+      <form class="search-box" role="search" action="articles.html" method="get">
+        <label for="home-search">ابحث في الأرشيف</label>
+        <div><input type="search" name="q" id="home-search" placeholder="اسم مكان، وثيقة، موضوع"><button>بحث</button></div>
+      </form>
+    </div>
+    <aside class="hero-index" aria-label="من الوثيقة إلى المدينة">
+      <p>من الوثيقة إلى المدينة</p>
+      <span class="hero-date">١٩٥١</span>
+      <div class="hero-line"></div>
+      <h2><a href="${articlePath("telephone-1951")}">التل ومنين في قرار مراكز الهاتف</a></h2>
+      <p>صفّان في قرار إداري يساعدان على قراءة تاريخ خدمات الاتصال.</p>
+      <a class="hero-source" href="${sourcePath("telephone-341")}">بطاقة المصدر · القرار ٣٤١</a>
+    </aside>
+  </section>
+  <div class="home-sections">
+    <section><div class="section-heading"><h2>مواد من الموسوعة</h2><a href="articles.html">كل المقالات</a></div>
+      ${list(articles.slice(0, 3), articlePath)}
+    </section>
+    <section><div class="section-heading"><h2>قيد التحقيق</h2><a href="questions.html">الأسئلة المفتوحة</a></div>
+      ${list(questions.slice(0, 2), questionPath)}
+    </section>
+  </div>`, { search: true });
+
+page("articles.html", "الموسوعة", "مقالات أرشيف التل بحسب الحقبة والموضوع مع إحالات إلى مصادرها.", `
+  ${heading("الموسوعة", "اقرأ عن المدينة وابحث في المقالات وبطاقات المصادر والأسئلة المفتوحة.")}
+  <form class="search-box directory-search" role="search" action="articles.html" method="get">
+    <label for="archive-search">ابحث بالاسم أو الموضوع</label>
+    <div><input type="search" id="archive-search" name="q" placeholder="ابحث عن التل أو تل منين"><button>بحث</button></div>
+  </form>
+  <noscript><p>يمكن تصفّح المقالات حسب الحقبة أدناه. يتطلب البحث النصي تشغيل JavaScript.</p></noscript>
+  <div id="search-results" hidden><p id="search-status" role="status"></p><div id="search-groups"></div></div>
+  <div id="article-directory">
+    ${periods.map(period => `<section class="period" id="${period.id}"><div class="section-heading"><h2>${html(period.name)}</h2></div>
+      <p>${html(period.note)}</p>${list(articles.filter(article => article.period === period.id), articlePath)}</section>`).join("")}
+  </div>`, { search: true });
+
+page("sources.html", "المصادر", "سجل المراجع والوثائق التي تسند مواد أرشيف التل.", `
+  ${heading("المصادر", "لكل مصدر بطاقة تُبيّن الجهة والموضع الذي عوين وحدود ما يشهد به.")}
+  ${list(sources, sourcePath)}`);
+
+page("questions.html", "قيد التحقيق", "أسئلة تاريخية في أرشيف التل تنتظر شاهدًا يحسمها.", `
+  ${heading("قيد التحقيق", "هنا تُعرض الأسئلة التي لها إحالات قابلة للفحص. لكل سؤال بطاقة توضّح ما نعرفه والدليل الذي نبحث عنه.")}
+  ${list(questions, questionPath)}`);
+
+page("method.html", "عن الأرشيف", "منهج البحث والتوثيق والخصوصية في أرشيف التل.", `
+  ${heading("عن الأرشيف", "موسوعة عربية عن مدينة التل في ريف دمشق، من أقدم العصور إلى اليوم.")}
+  <article class="reading">
+    <section><h2>كيف نقرأ الشاهد؟</h2><p>يشير كل مقال إلى موضع محدّد في وثيقة أو كتاب أو جدول منشور. نميّز النص الذي عوين أمامنا من النقل عن طبعة أو ملخّص، ونوثّق تاريخ المصدر وتاريخ الواقعة كلًّا على حدة. تُراجَع التهجئات بحسب الجغرافيا والسياق الإداري والزمني.</p></section>
+    <section><h2>نطاق المدينة والجوار</h2><p>تُقرأ الأسماء بحسب استعمالها في كل مصدر. «التل» قد تدل على المدينة أو ناحية أو منطقة. تُذكر منين وغيرها من المواضع المجاورة حين توضّح الشواهد صلتها بتاريخ المدينة. صيغة «تل منين» مدرجة للبحث ولها سؤال مخصص في قسم التحقيق.</p></section>
+    <section><h2>الحقوق وخصوصية الأفراد</h2><p>نعرض المواد التي تسمح شروطها بالعرض ونحيل إلى الجهة الحافظة عندما يكون الأصل مقيّدًا. تُراجع الروايات والأسماء بعناية، وتُميّز الإشارات المحتملة من العلاقات الموثقة.</p></section>
+    <section><h2>دفعة الإطلاق</h2><p>تشمل الدفعة الأولى مقالات عن أسماء المواضع والتعداد والخدمات وذكر منين في كتب البلدان ومراسلات الإغاثة. يستمر البحث في الحقب والمصادر التي تظهر في <a href="questions.html">قيد التحقيق</a>.</p></section>
+  </article>`);
+
+for (const article of articles) {
+  page(articlePath(article.id), article.title, article.summary, `
+    <div class="breadcrumbs"><a href="articles.html">الموسوعة</a><span>${html(periodsById.get(article.period).name)}</span></div>
+    ${heading(article.title, article.summary)}
+    <article class="reading">${article.sections.map((section, index) =>
+      `<section id="section-${index + 1}"><h2>${html(section.title)}</h2><p>${html(section.text)}</p>
+        ${citations(section.refs, `${article.id}-${index + 1}`)}</section>`).join("")}</article>`);
+}
+
+for (const source of sources) {
+  page(sourcePath(source.id), source.title, source.note, `
+    <div class="breadcrumbs"><a href="sources.html">المصادر</a><span>${html(source.type)}</span></div>
+    ${heading(source.title, source.by)}
+    <div class="reading">
+      <dl class="source-facts">
+        <div><dt>التاريخ</dt><dd>${html(source.year)}</dd></div>
+        <div><dt>موضع الشاهد</dt><dd>${html(source.locator)}</dd></div>
+        <div><dt>ما أمكن التحقق منه</dt><dd>${html(source.note)}</dd></div>
+      </dl>
+      <p><a class="primary-link" href="${html(source.url)}" rel="noreferrer">افتح المصدر لدى الجهة الناشرة</a></p>
+      <h2>مواضع الإحالة إلى المصدر</h2>
+      <ul class="citations">${sourceUsage(source.id).map(({ article, section, index }) =>
+        `<li id="use-${article.id}-${index + 1}"><a href="${articlePath(article.id)}#section-${index + 1}">${html(article.title)} · ${html(section.title)}</a></li>`).join("")}
+        ${questions.filter(question => question.refs.includes(source.id)).map(question =>
+          `<li><a href="${questionPath(question.id)}">${html(question.title)}</a></li>`).join("")}
+      </ul>
+    </div>`);
+}
+
+for (const question of questions) {
+  page(questionPath(question.id), question.title, question.summary, `
+    <div class="breadcrumbs"><a href="questions.html">قيد التحقيق</a><span>${html(question.status)}</span></div>
+    ${heading(question.title, question.summary)}
+    <article class="reading"><section><h2>ما الذي يحسم السؤال؟</h2><p>${html(question.next)}</p></section>
+    <section><h2>إحالات للفحص</h2>${citations(question.refs)}</section></article>`);
+}
+
+const searchRecords = [
+  ...articles.map(entry => ({ path: articlePath(entry.id), title: entry.title, text: entry.summary, group: "المقالات",
+    keywords: `${entry.topic} ${periodsById.get(entry.period).name} ${entry.sections.map(s => s.text).join(" ")}` })),
+  ...sources.map(entry => ({ path: sourcePath(entry.id), title: entry.title, text: entry.note, group: "المصادر",
+    keywords: `${entry.by} ${entry.year} ${entry.locator}` })),
+  ...questions.map(entry => ({ path: questionPath(entry.id), title: entry.title, text: entry.summary, group: "قيد التحقيق",
+    keywords: entry.next })),
+];
+files.set("search-index.json", JSON.stringify(searchRecords));
+files.set("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${[...files.keys()].filter(path => path.endsWith(".html")).map(path =>
+  `  <url><loc>${siteUrl}${path === "index.html" ? "" : path}</loc></url>`).join("\n")}
+</urlset>`);
+files.set(".nojekyll", "");
+
+const verify = process.argv.includes("--check");
+for (const [path, content] of files) {
+  if (path.endsWith(".html")) {
+    for (const [, link] of content.matchAll(/(?:href|src)="([^"]+)"/g)) {
+      if (link.startsWith("https://") || link === "data:,") continue;
+      const url = new URL(link, siteUrl + path);
+      assert.ok(url.href.startsWith(siteUrl), `Link outside archive from ${path}: ${link}`);
+      const relativePath = url.pathname.slice(new URL(siteUrl).pathname.length) || "index.html";
+      assert.ok(files.has(relativePath) || existsSync(resolve(root, relativePath)), `Broken link from ${path}: ${link}`);
+      if (url.hash) {
+        assert.ok(files.get(relativePath)?.includes(`id="${url.hash.slice(1)}"`), `Missing anchor from ${path}: ${link}`);
+      }
+    }
+  }
+  const target = resolve(root, path);
+  if (verify) {
+    assert.ok(existsSync(target), `Missing generated file: ${path}`);
+    assert.equal(readFileSync(target, "utf8").replace(/\r\n/g, "\n"), content, `Stale generated file: ${path}`);
+  } else {
+    mkdirSync(dirname(target), { recursive: true });
+    writeFileSync(target, content);
+  }
+}
+console.log(`${verify ? "Verified" : "Generated"} ${files.size} files from ${articles.length} articles, ${sources.length} sources and ${questions.length} open questions`);
