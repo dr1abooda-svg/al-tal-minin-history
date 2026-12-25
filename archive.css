@@ -263,6 +263,22 @@ summary { cursor: pointer; }
 .family-body p{margin-block:.6rem 0}
 .f-label{display:block;font-weight:bold;color:var(--teal)}
 .f-source{display:block;font-size:.91rem;color:var(--muted)}
+.family-heading{border-block-end:1px solid var(--rule);padding-block-end:.85rem;margin-block-end:1.8rem}
+.family-layout{display:grid;grid-template-columns:minmax(12rem,1fr) minmax(0,3fr);gap:2rem;align-items:start}
+.family-layout aside{position:sticky;top:1rem;background:var(--surface);border-block-start:4px solid var(--teal);padding:1rem}
+.family-layout aside ul{list-style:none;padding:0;margin:0 0 1rem}
+.family-layout aside li a{display:block;padding:.32rem 0}
+.family-study section{scroll-margin-top:2rem}
+.family-study .proof{margin:.4rem 0 1.25rem}
+.family-study .family-gap{color:var(--muted)}
+.family-proof{list-style:none;padding:0}
+.family-proof li{border-block-end:1px solid var(--rule);padding:.65rem 0}
+.family-proof strong{display:block;color:var(--teal);font-size:.92rem}
+@media(max-width:760px){
+  .family-layout{grid-template-columns:minmax(0,1fr);gap:1rem}
+  .family-layout aside{position:static}
+  .family-layout aside ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.1rem .8rem}
+}
 @media(max-width:680px){
   .family-fields,.family-intro{grid-template-columns:minmax(0,1fr)}
   .family-row summary span{display:block;margin-inline-start:1.15rem}

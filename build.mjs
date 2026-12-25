@@ -45,9 +45,28 @@ const sourcesById = new Map(sources.map(source => [source.id, source]));
 const precisionNames = {day:"يوم محدد",month:"شهر",year:"سنة",range:"فترة",approx:"تقدير",disputed:"تاريخ مختلف عليه"};
 const families=JSON.parse(readFileSync(resolve(root, "families.json"),"utf8"));
 const byFamily=new Map(families.map(f=>[f.id,f]));
+const familyResearch = JSON.parse(readFileSync(resolve(root, "family-research.json"), "utf8"));
+const familySections = {
+  history: "التاريخ وأقدم الشواهد",
+  origins: "الأصول وروايات القدوم",
+  branches: "الفروع والقرابة",
+  people: "الأعلام والشخصيات",
+  places: "مواطن الحضور والانتشار",
+};
+const evidenceSections = {
+  history: ["historic","harna","margin","past","roll","commons","oral","index","alpha","blog","note"],
+  origins: ["journey","route"],
+  branches: ["branch","parent","kin"],
+};
+const familyGaps = {
+  origins: "تاريخ القدوم والأصل بانتظار شاهد يسمّيهما صراحة.",
+  branches: "الفروع بانتظار نص يربطها بالأسرة أو بأحد أجيالها.",
+  people: "لم يظهر في شواهد هذا المدخل اسم علم يمكن تعيين صلته بالأسرة.",
+  places: "تحتاج مواطن الانتشار خارج نطاق الفهرس إلى شواهد خاصة بالأسرة.",
+};
 const surname = name => name.replace(/^ال/,"").replace(/[أإآ]/g,"ا");
 families.sort((a,b)=>surname(a.name).localeCompare(surname(b.name),"ar"));
-const familyPath=id=>"families.html#"+id;
+const familyPath = id => id + ".html";
 const familyLink=id=>`<a href="${familyPath(id)}">${html(byFamily.get(id).name)}</a>`;
 const familyLabels={
   index:"فهرس أحيكو المعاصر",alpha:"فهرس المعجم المحلي",blog:"مدخل في يوميات التل",roll:"جدول الأسر المنقول عن المشاع",
@@ -95,7 +114,7 @@ function familyCard(f){
     data-words="${html([...names,...f.evidence.flatMap(e=>[e.kind==="roll"?"مشاع ١٩٤٠":e.info,e.kind==="roll"?"":e.detail])].join(" "))}">
     <summary><strong>${html(f.name)}</strong><span>${html(f.evidence.find(e=>e.kind==="journey")?.info || familyLabels[f.evidence.find(e=>["historic","harna","margin","note","parent","roll"].includes(e.kind))?.kind||f.evidence[0].kind])}</span></summary>
     <div class="family-body">
-      <a href="${familyPath(f.id)}">رابط هذا المدخل</a>
+      <a class="primary-link" href="${familyPath(f.id)}">اقرأ صفحة ${html(f.name)}</a>
       ${f.variants.length?`<p>صيغ للبحث · ${f.variants.map(html).join("، ")}</p>`:""}
       <ul>${rows}</ul>
       ${f.see.length?`<p>قارن دون افتراض القرابة · ${f.see.map(familyLink).join("، ")}</p>`:""}
@@ -108,13 +127,21 @@ const familyRecords=families.map(f=>{
   if(tags.includes("roll")||tags.includes("commons"))periods.add("modern");
   if(tags.includes("historic")||f.evidence.some(e=>e.kind==="harna"))periods.add("ottoman");
   if(tags.includes("index")||tags.includes("oral")||tags.includes("blog")||tags.includes("alpha"))periods.add("recent");
-  const head=f.evidence.find(e=>e.kind==="note")||f.evidence.find(e=>e.kind==="journey")||f.evidence[0];
-  return {path:familyPath(f.id),title:f.name,text:familyText(head),group:"العائلات",periods:[...periods],places:tags.includes("harna")?["harna","al-tal"]:["al-tal"],
-    keywords:[...f.variants,"آل "+f.name,"عائلة "+f.name,"أسرة "+f.name,...f.evidence.map(e=>familyText(e))].join("\n")};
+  const head=familyResearch[f.id]?.find(note=>note.section==="history") || f.evidence.find(e=>e.kind==="note")||f.evidence.find(e=>e.kind==="journey")||f.evidence[0];
+  return {path:familyPath(f.id),title:f.name,text:head.text || familyText(head),group:"العائلات",periods:[...periods],places:tags.includes("harna")?["harna","al-tal"]:["al-tal"],
+    keywords:[...f.variants,"آل "+f.name,"عائلة "+f.name,"أسرة "+f.name,...f.evidence.map(e=>familyText(e)),...(familyResearch[f.id]||[]).map(note=>note.text)].join("\n")};
 });
 
 function validateContent() {
   assert.equal(byFamily.size,families.length);
+  for(const [id,notes] of Object.entries(familyResearch)) {
+    assert.ok(byFamily.has(id) && notes.length, id);
+    for(const note of notes){
+      assert.ok(Object.hasOwn(familySections,note.section) && note.text, id);
+      validateReferences(note);
+      if(note.profile) assert.ok(entities.some(entity=>entity.id===note.profile),id);
+    }
+  }
   const roll=families.flatMap(f=>f.evidence.filter(e=>e.kind==="roll")).sort((a,b)=>Number(a.info)-Number(b.info));
   assert.deepEqual(roll.map(e=>Number(e.info)),Array.from({length:180},(_,i)=>i+1));
   assert.equal(roll.reduce((sum,e)=>sum+Number(e.detail),0),4974);
@@ -254,7 +281,7 @@ const privacy = `<div class="privacy" id="analytics-privacy" hidden>
 
 function page(path, title, description, body, { search = false, atlas = false, library = false } = {}) {
   const prefix = path.includes("/") ? "../" : "./";
-  const current = path.startsWith("document-") ? "library" : (path.startsWith("profile-") || path==="families.html") ? "people" : path.startsWith("place-") ? "explore" : path.startsWith("article-") ? "articles" :
+  const current = path.startsWith("document-") ? "library" : (path.startsWith("profile-") || path.startsWith("family-") || path==="families.html") ? "people" : path.startsWith("place-") ? "explore" : path.startsWith("article-") ? "articles" :
     path.startsWith("source-") ? "sources" : path.startsWith("question-") ? "questions" : path.replace(".html", "");
   const nav = Object.entries(sectionNames).map(([id, name]) =>
     `<a href="${prefix}${id}.html"${current === id ? ' aria-current="true"' : ""}>${name}</a>`).join("");
@@ -523,6 +550,74 @@ page("families.html","فهرس عائلات التل وحرنة","الأسماء
   <section id="families" aria-label="أسماء العائلات">${families.map(familyCard).join("")}</section>
   <p><a href="families.html">العودة إلى بداية الفهرس</a></p>`);
 
+function familyPageEvidence(family, section) {
+  const items = family.evidence.filter(evidence => evidenceSections[section]?.includes(evidence.kind));
+  if(!items.length)return "";
+  return `<ul class="family-proof">${items.map(evidence => {
+    const source = sourcesById.get(evidence.source);
+    const value = evidence.target ? familyLink(evidence.target) : html(familyText(evidence));
+    const title = evidence.kind === "note" ? "" : `<strong>${html(familyLabels[evidence.kind])}</strong> `;
+    return `<li>${title}${evidence.kind === "index" || evidence.kind === "alpha" || evidence.kind === "blog" ? "" : value}
+      <a class="f-source" href="${sourcePath(source.id)}">${html(source.title)}</a></li>`;
+  }).join("")}</ul>`;
+}
+
+function familyPlaceEvidence(family) {
+  const harna = family.evidence.find(e => e.kind === "harna" || e.kind === "margin");
+  const tal = family.evidence.find(e => ["roll","commons","historic","index","alpha"].includes(e.kind));
+  const items = [];
+  if(tal)items.push({place:"al-tal",source:tal.source,
+    text:tal.kind==="roll"?"ورد الاسم في جدول الأسر المنسوب إلى مشاع التل.":"أدرجه المصدر ضمن أسماء التل."});
+  if(harna)items.push({place:"harna",source:harna.source,
+    text:harna.kind==="margin"?"ورد الاسم في هامش خاص بأسماء حرنة.":"أدرجه عرض الدراسة ضمن أسماء حرنة."});
+  return items.map(item => {
+    const place = places.find(entry=>entry.id===item.place);
+    return `<p><a href="${placePath(item.place)}">${html(place.name)}</a> · ${item.text}
+      <a class="f-source" href="${sourcePath(item.source)}">${html(sourcesById.get(item.source).title)}</a></p>`;
+  }).join("");
+}
+function renderFamilySection(family, id, title) {
+  const notes = (familyResearch[family.id] || []).filter(note => note.section === id);
+  const evidence = id === "places" ? familyPlaceEvidence(family) : familyPageEvidence(family, id);
+  const references = notes.map(note => `<div class="family-reading"><p>${html(note.text)}
+    ${note.profile ? ` <a href="${entityPath(note.profile)}">بطاقة الشخصية</a>` : ""}</p>
+    <div class="proof">${citations(note.refs)}</div></div>`).join("");
+  return `<section id="${id}"><h2>${title}</h2>${references}${evidence}
+    ${!references && (!evidence || id === "places") && familyGaps[id] ? `<p class="family-gap">${familyGaps[id]}</p>` : ""}</section>`;
+}
+for (const family of families) {
+  const recorded = (familyResearch[family.id] || []).length;
+  const description = familyRecords.find(record => record.path === familyPath(family.id)).text;
+  const indexLink = "families.html#" + family.id;
+  const refs = [...new Set([...family.evidence.map(e => e.source), ...(familyResearch[family.id] || []).flatMap(n => n.refs)])];
+  const periodNote = recorded || family.evidence.some(e => !["index","alpha","blog"].includes(e.kind))
+    ? "قراءة في الشواهد المنشورة عن الاسم وما اتصل به."
+    : "مدخل مبني على ورود الاسم في الأدلة المتاحة.";
+  page(familyPath(family.id), family.name + " · عائلات التل وحرنة", description, `
+    <div class="breadcrumbs"><a href="families.html">عائلات التل وحرنة</a><span>${html(family.name)}</span></div>
+    <header class="page-heading family-heading">
+      <p class="place-label">عائلات التل وحرنة</p>
+      <h1>${html(family.name)}</h1><p>${periodNote}</p>
+      ${family.variants.length ? `<p>صيغ وردت في المراجع · ${family.variants.map(html).join("، ")}</p>` : ""}
+    </header>
+    <div class="study-layout family-layout">
+      <aside aria-label="دليل الصفحة">
+        <nav aria-label="أقسام الصفحة"><ul>
+          ${Object.entries(familySections).map(([section,title])=>`<li><a href="#${section}">${title}</a></li>`).join("")}
+          <li><a href="#family-refs">المراجع</a></li></ul>
+        </nav>
+        <a href="${indexLink}">موضع الاسم في الفهرس</a>
+      </aside>
+      <article class="reading family-study" aria-label="مواد الصفحة وشواهدها">
+        ${Object.entries(familySections).map(([id,title])=>renderFamilySection(family,id,title)).join("")}
+        <section id="family-refs"><h2>المراجع</h2>${citations(refs)}
+          ${family.see.length ? `<p>أسماء للمقارنة · ${family.see.map(familyLink).join("، ")}</p>` : ""}
+          ${family.articles.length ? `<h3>دراسات ذات صلة</h3><ul class="citations">${family.articles.map(id => `<li><a href="${articlePath(id)}">${html(byArticle.get(id).title)}</a></li>`).join("")}</ul>` : ""}
+        </section>
+      </article>
+    </div>`);
+}
+
 page("people.html", "الأعلام والعائلات", "بطاقات لأعلام وجماعات وردت لها شواهد في مواد أرشيف التل.", `
   ${heading("الأعلام والعائلات", "استكشف بطاقات الأسماء وعلاقاتها الموثّقة بالأماكن والأحداث والمصادر.")}
   <section class="f-feature"><h2><a href="families.html">فهرس عائلات التل وحرنة</a></h2>
@@ -754,7 +849,7 @@ page("releases.html", "سجل الإصدارات", "تغييرات الموسو�
   ${heading("سجل الإصدارات", "بدأ التوسع الموسوعي من الإصدار السادس. تحسب الدراسة مرة واحدة عند اكتمالها، وتُفهرس بطاقات المصادر والأماكن على حدة.")}
   <article class="reading">${[...releases].reverse().map(r => `<section id="edition-${r.edition}">
     <h2>الإصدار ${number(r.edition)}</h2><p>${html(r.notes)}</p>
-    <p>الملفات المكتملة في الدفعة · ${number(r.count)}</p>
+    ${r.count ? `<p>الملفات المكتملة في الدفعة · ${number(r.count)}</p>` : `<p><a href="families.html">تصفح صفحات العائلات</a></p>`}
     ${r.edition === 15 ? `<p>راجع <a href="topics.html">حصيلة المحاور العشرة</a> و<a href="families.html">فهرس الأسر وفروعها</a>. لم نحتج إلى نقل حصة من محور إلى آخر عند إقفال الجولة.</p>
     <p>فصّلنا <a href="article-shalabi-cyprus.html#section-years">سنوات عمل زهير الشلبي</a> من بطاقة الكاتب، وأضفنا رواية الجدّين إلى <a href="article-jamous-memory.html#section-brothers">ملف جاموس</a>. وقارنّا <a href="article-counting-shares.html#section-sum">حساب المشاع</a> بجدول الأسر بعدما ظهر اختلاف المجاميع. أضفنا سؤالًا عن أقدم ذكر للتل بعدما تقدّمت إحالات الوقف على تاريخ الرحلة المتداول.</p>` : ""}
     ${r.edition === 14 ? `<h3>مراجعة المواد السابقة</h3>
@@ -797,7 +892,7 @@ for (const source of sources) {
   page(sourcePath(source.id), source.title, source.note, `
     <div class="breadcrumbs"><a href="sources.html">المصادر</a><span>${html(source.type)}</span></div>
     ${heading(source.title, source.by)}
-    ${families.some(f=>f.evidence.some(e=>e.source===source.id))?`<details class="family-help"><summary>الأسماء المرتبطة بهذا الشاهد في فهرس العائلات</summary><p>${families.filter(f=>f.evidence.some(e=>e.source===source.id)).map(f=>familyLink(f.id)).join(" · ")}</p></details>`:""}
+    ${families.some(f=>(f.evidence.some(e=>e.source===source.id)||familyResearch[f.id]?.some(n=>n.refs.includes(source.id))))?`<details class="family-help"><summary>الأسماء المرتبطة بهذا الشاهد في فهرس العائلات</summary><p>${families.filter(f=>f.evidence.some(e=>e.source===source.id)||familyResearch[f.id]?.some(n=>n.refs.includes(source.id))).map(f=>familyLink(f.id)).join(" · ")}</p></details>`:""}
     <div class="reading">
       <dl class="source-facts">
         <div><dt>التاريخ</dt><dd>${html(source.year)}</dd></div>
@@ -880,7 +975,7 @@ for (const article of articles) {
 for (const record of searchRecords) {
   const linked = [...institutions.filter(o=>record.path===institutionPath(o.id)), ...places.filter(p => record.path === placePath(p.id)), ...entities.filter(e => record.path === entityPath(e.id))];
   const axes = new Set(relatedAxes.get(record.path));
-  if(record.path.startsWith("families.html#"))axes.add("people");
+  if(record.path.startsWith("family-"))axes.add("people");
   for (const id of linked.flatMap(x => x.articles)) axes.add(byArticle.get(id).axis);
   const event = events.find(e => record.path === `explore.html#event-${e.id}`);
   const memoryItem = [...memory.visuals, ...memory.testimonies].find(m => record.path === `memory.html#${m.id}`);
