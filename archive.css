@@ -75,6 +75,27 @@ nav a[aria-current] { border-block-end: .14rem solid var(--teal); font-weight: b
 .source-facts div { padding-block: .7rem; border-block-end: 1px solid var(--rule); }
 .source-facts dt { color: var(--teal); font-weight: bold; }
 .source-facts dd { margin: .25rem 0; }
+.map-choices, .place-strip, .timeline-filters { display: flex; flex-wrap: wrap; gap: .7rem; margin-block: 1rem; }
+.explore-map > p, .timeline > p { margin-block-start: .7rem; }
+.map-choices button, .map-event, .place-chip button, .popup-button {
+  border: 1px solid var(--teal); border-radius: .25rem; background: var(--surface); color: var(--teal);
+  padding: .36rem .68rem; font-weight: bold;
+}
+#archive-map { block-size: clamp(21rem, 50vw, 34rem); background: #e8eee7; border: 1px solid var(--rule); z-index: 0; }
+#archive-map .archive-map-pin { background: var(--teal); border: .16rem solid #fff; border-radius: 50%; box-shadow: 0 0 0 .08rem #11332d; }
+#archive-map .selected-pin { background: #994719; box-shadow: 0 0 0 .17rem #173a34; }
+#archive-map .leaflet-popup-content { line-height: 1.8; font-family: Tahoma, Arial, sans-serif; }
+.place-chip { display: flex; flex-direction: column; gap: .25rem; padding: .55rem .8rem; border: 1px solid var(--rule); min-inline-size: 8rem; }
+.place-chip > a { font-weight: bold; }
+.place-chip > span { font-size: .84rem; color: var(--muted); }
+.place-chip.selected { border-color: var(--teal); background: #e5eee6; }
+.timeline { margin-block-start: 2rem; }
+.timeline-filters label { display: grid; gap: .27rem; font-weight: bold; flex: 1 1 11rem; }
+.timeline-filters select { font: inherit; background: var(--surface); color: var(--ink); padding: .4rem; border: 1px solid #839c8c; border-radius: .25rem; min-inline-size: 0; width: 100%; }
+.event-stream { max-inline-size: 48rem; border-inline-start: 1px solid var(--rule); }
+.event { padding: 1rem 1.15rem; border-block-end: 1px solid var(--rule); }
+.event h3 { margin-block: .1rem .4rem; font-size: 1.2rem; }
+.event-date { color: var(--teal); font-weight: bold; margin-block-end: .28rem; }
 .site-footer { margin-block-start: 3.4rem; padding-block: 1rem 1.65rem; font-size: .89rem; border-block-start: 1px solid var(--rule); }
 .footer-row { justify-content: flex-start; }
 .privacy { margin-block-start: 1rem; }

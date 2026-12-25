@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="استكشف مواضع التل وجوارها، واربط الأحداث والمصادر بالمكان والزمن.">
+
+  <link rel="canonical" href="https://dr1abooda-svg.github.io/al-tal-minin-history/explore.html">
+  <link rel="icon" href="data:,">
+  <title>الخريطة والخط الزمني | أرشيف التل وتل منين</title>
+  <link rel="stylesheet" href="./archive.css">
+  <link rel="stylesheet" href="leaflet.css">
+  <script defer src="./metrics.js" data-ga-id="G-ZJ2BZHRVQS" data-cloudflare-token="0b0995cf94fd4c479b79a5e76665ea95"></script>
+
+  <script defer src="leaflet.js"></script><script defer src="explore.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+  <header class="masthead">
+    <div class="shell header-row">
+      <a class="brand" href="./" aria-label="أرشيف التل وتل منين، الرئيسية"><span class="brand-mark" aria-hidden="true">تل</span>أرشيف التل</a>
+      <nav aria-label="أقسام الأرشيف"><a href="./articles.html">الموسوعة</a><a href="./sources.html">المصادر</a><a href="./questions.html">قيد التحقيق</a><a href="./explore.html" aria-current="true">الخريطة والزمن</a><a href="./method.html">عن الأرشيف</a></nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+  <div class="page-heading"><h1>الخريطة والخط الزمني</h1><p>اختر موضعًا أو فترة لقراءة أحداث التل وجوارها، وراجع شاهد كل حدث.</p></div>
+  <section class="explore-map" aria-labelledby="place-heading">
+    <div class="section-heading"><h2 id="place-heading">خريطة الأماكن</h2></div>
+    <p>تمثّل العلامات التجمعات المعاصرة. تعبّر الدائرة عن مجال تقريبي، وتظهر المواقع التاريخية بقدر ما تحددها المصادر.</p>
+    <div id="map-choices" class="map-choices" hidden>
+      <button id="show-map" type="button">افتح الخريطة التفاعلية</button>
+      <button id="fit-map" type="button" hidden>اعرض كل المواضع</button>
+    </div>
+    <p id="map-status" role="status" hidden></p>
+    <div id="archive-map" role="region" aria-label="خريطة التل وما يجاورها" tabindex="0" hidden></div>
+    <div class="place-strip" aria-label="قائمة المواضع"><div class="place-chip" data-place="al-tal"
+      data-lat="33.6086226" data-lon="36.3119984" data-radius="0" data-search="تل منين Et-Tell At Tall">
+        <a href="place-al-tal.html">التل</a>
+        <span>مدينة</span>
+        <button type="button" data-select-place="al-tal" hidden>اعرض أحداث التل</button>
+      </div><div class="place-chip" data-place="manin"
+      data-lat="33.6407928" data-lon="36.2990787" data-radius="0" data-search="مَنِين Menin Manin">
+        <a href="place-manin.html">منين</a>
+        <span>قرية</span>
+        <button type="button" data-select-place="manin" hidden>اعرض أحداث منين</button>
+      </div><div class="place-chip" data-place="maaraba"
+      data-lat="33.5759528" data-lon="36.2976262" data-radius="0" data-search="Ma‘raba Maaraba">
+        <a href="place-maaraba.html">معربا</a>
+        <span>بلدة</span>
+        <button type="button" data-select-place="maaraba" hidden>اعرض أحداث معربا</button>
+      </div><div class="place-chip" data-place="halbun"
+      data-lat="33.6632317" data-lon="36.2474975" data-radius="0" data-search="Helbûn Halbun">
+        <a href="place-halbun.html">حلبون</a>
+        <span>بلدة</span>
+        <button type="button" data-select-place="halbun" hidden>اعرض أحداث حلبون</button>
+      </div><div class="place-chip" data-place="harna"
+      data-lat="33.5944094" data-lon="36.3100371" data-radius="450" data-search="حرنة Herneh">
+        <a href="place-harna.html">حرنة الشرقية</a>
+        <span>حي · نطاق تقريبي</span>
+        <button type="button" data-select-place="harna" hidden>اعرض أحداث حرنة الشرقية</button>
+      </div></div>
+  </section>
+  <section class="timeline" aria-labelledby="timeline-heading">
+    <div class="section-heading"><h2 id="timeline-heading">الخط الزمني</h2></div>
+    <div id="timeline-filters" class="timeline-filters" hidden>
+      <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="al-tal">التل</option><option value="manin">منين</option><option value="maaraba">معربا</option><option value="halbun">حلبون</option><option value="harna">حرنة الشرقية</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
+      <label>الفترة<select id="event-period"><option value="">كل الفترات</option><option value="ancient">العصور القديمة</option><option value="medieval">العصور الإسلامية والوسيطة</option><option value="ottoman">العهد العثماني</option><option value="modern">القرن العشرون حتى ٢٠١٠</option><option value="recent">من ٢٠١١ إلى اليوم</option></select></label>
+      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>أعلام ومصادر</option><option>خرائط ووثائق</option><option>الخدمات</option><option>السكان</option><option>مراسلات وإغاثة</option></select></label>
+    </div>
+    <p id="timeline-status" role="status" hidden></p>
+    <div class="event-stream"><article class="event" id="event-manin-reader" data-places="manin"
+    data-period="medieval" data-topic="أعلام ومصادر">
+    <p class="event-date">جمادى الآخرة ٤٢٦ هـ</p>
+    <h3>وفاة المقرئ المنيني كما يؤرّخها معجم البلدان</h3><p>ينقل ياقوت تاريخ وفاة المقرئ وإمام أهل منين. يرتبط الشاهد بالقرية من خلال الترجمة. مكان الوفاة على وجه التحديد غير معيّن في هذا الشاهد.</p>
+    <p class="record-meta">منين، صلة بالترجمة · أعلام ومصادر</p>
+    <ul class="citations">
+      <li><a href="source-yaqut-manin.html">معجم البلدان، مادّة مَنِين</a></li>
+      <li><a href="article-manin-in-yakut.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-map-edition-1941" data-places=""
+    data-period="modern" data-topic="خرائط ووثائق">
+    <p class="event-date">أيار ١٩٤١</p>
+    <h3>صدور خريطة لمحيط دمشق</h3><p>يسجل فهرس المكتبة الوطنية الفرنسية إصدار الخريطة اعتمادًا على مسوحات عامي ١٩٢٨ و١٩٣٧. تعيين ما يظهر فيها من أسماء ومواضع مسألة منفصلة قيد الفحص.</p>
+    <p class="record-meta">محيط دمشق، موضع العرض غير معيّن · خرائط ووثائق</p>
+    <ul class="citations">
+      <li><a href="source-bnf-map-1941.html">Environs de Damas، خريطة محيط دمشق</a></li>
+
+      <li><a href="question-map-labels-1941.html">تابع التحقيق</a></li>
+    </ul>
+
+  </article><article class="event" id="event-phone-decision" data-places="al-tal manin"
+    data-period="modern" data-topic="الخدمات">
+    <p class="event-date">٧ كانون الأول ١٩٥١</p>
+    <h3>قرار بإحداث مركزي هاتف في التل ومنين</h3><p>يظهر المركزان في ملخّص القرار ٣٤١. العلامتان تشيران إلى التجمعين المعاصرين. موضع كل مبنى وتاريخ بدء عمله بحاجة إلى شاهد.</p>
+    <p class="record-meta">التل ومنين، موقعا المبنيين غير معيّنين · الخدمات</p>
+    <ul class="citations">
+      <li><a href="source-telephone-341.html">قرار إحداث مراكز هاتف في سورية</a></li>
+      <li><a href="article-telephone-1951.html">اقرأ المقال</a></li>
+      <li><a href="question-telephone-service.html">تابع التحقيق</a></li>
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-population-count-2004" data-places="al-tal manin"
+    data-period="modern" data-topic="السكان">
+    <p class="event-date">٢٠٠٤</p>
+    <h3>تعداد سكان التجمعات ضمن ناحية مركز التل</h3><p>يحفظ الجدول صفًا للتل وصفًا لمنين، ويميّز رقم المدينة من رقم الناحية والمنطقة.</p>
+    <p class="record-meta">ناحية مركز التل، ومنها التل ومنين · السكان</p>
+    <ul class="citations">
+      <li><a href="source-census-2004.html">جدول التجمعات السكانية في تعداد ٢٠٠٤</a></li>
+      <li><a href="article-population-2004.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-aid-letter-tall" data-places=""
+    data-period="recent" data-topic="مراسلات وإغاثة">
+    <p class="event-date">١١ شباط ٢٠١٦</p>
+    <h3>ذكر منطقة التل في مراسلات إنسانية</h3><p>تورد الرسالتان موافقتين على إيصال مساعدات إلى منطقة التل. التاريخ هنا تاريخ الرسالة، ورقمها S/2016/136، ووصول المساعدات بحاجة إلى شواهد ميدانية.</p>
+    <p class="record-meta">منطقة التل، نطاق إداري أوسع من المدينة · مراسلات وإغاثة</p>
+    <ul class="citations">
+      <li><a href="source-un-letter-2016.html">الرسالتان المؤرختان ١١ شباط ٢٠١٦</a></li>
+      <li><a href="article-aid-letter-2016.html">اقرأ المقال</a></li>
+
+    </ul>
+
+  </article></div>
+  </section></main>
+  <footer class="shell site-footer">
+    <div class="footer-row"><a href="./method.html">منهج الأرشيف</a><a href="https://github.com/dr1abooda-svg/al-tal-minin-history">سجلّ المشروع على GitHub</a><span>الإصدار <bdi>2.0.0</bdi></span></div>
+    <div class="privacy" id="analytics-privacy" hidden>
+  <p id="cloudflare-notice" hidden>يستخدم الموقع Cloudflare Web Analytics لإحصاءات الزيارات المجمّعة.</p>
+  <details id="analytics-settings" hidden>
+    <summary>خيارات التحليلات</summary>
+    <p>بموافقتك، يستخدم الموقع Google Analytics لقياس مشاهدات الصفحات. يمكنك رفض القياس أو تغيير اختيارك هنا في أي وقت.</p>
+    <div class="actions">
+      <button type="button" id="allow-analytics">السماح بالقياس</button>
+      <button type="button" id="deny-analytics">عدم السماح</button>
+    </div>
+    <p id="analytics-status" role="status"></p>
+  </details>
+</div>
+  </footer>
+</body>
+</html>

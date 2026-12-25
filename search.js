@@ -56,7 +56,7 @@
       }).filter(record => record.score > 0).sort((a, b) => b.score - a.score);
       status.textContent = matches.length ? `عدد النتائج ${countFormat.format(matches.length)}`
         : "لم تظهر نتائج. جرّب اسمًا آخر أو كلمة أقصر.";
-      for (const group of ["المقالات", "المصادر", "قيد التحقيق"]) {
+      for (const group of ["المقالات", "الأماكن", "المصادر", "قيد التحقيق"]) {
         const entries = matches.filter(record => record.group === group);
         if (!entries.length) continue;
         const section = document.createElement("section");

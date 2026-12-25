@@ -7,12 +7,15 @@ const root = dirname(fileURLToPath(import.meta.url));
 const files = new Map();
 const data = JSON.parse(readFileSync(resolve(root, "content.json"), "utf8"));
 const { articles, sources, questions, periods } = data;
+const places = JSON.parse(readFileSync(resolve(root, "places.json"), "utf8"));
+const events = JSON.parse(readFileSync(resolve(root, "events.json"), "utf8"));
 const siteUrl = "https://dr1abooda-svg.github.io/al-tal-minin-history/";
 const siteName = "أرشيف التل وتل منين";
 const sectionNames = {
   articles: "الموسوعة",
   sources: "المصادر",
   questions: "قيد التحقيق",
+  explore: "الخريطة والزمن",
   method: "عن الأرشيف",
 };
 
@@ -21,11 +24,12 @@ const html = value => String(value).replace(/[&<>"']/g, character =>
 const articlePath = id => `article-${id}.html`;
 const sourcePath = id => `source-${id}.html`;
 const questionPath = id => `question-${id}.html`;
+const placePath = id => `place-${id}.html`;
 const periodsById = new Map(periods.map(period => [period.id, period]));
 const sourcesById = new Map(sources.map(source => [source.id, source]));
 
 function validateContent() {
-  for (const group of [articles, sources, questions, periods]) {
+  for (const group of [articles, sources, questions, periods, places, events]) {
     assert.equal(new Set(group.map(entry => entry.id)).size, group.length, "Duplicate record ID");
     for (const entry of group) {
       assert.match(entry.id, /^[a-z][a-z0-9-]*$/);
@@ -44,6 +48,22 @@ function validateContent() {
   for (const source of sources) {
     assert.equal(new URL(source.url).protocol, "https:", source.id);
     assert.ok(source.locator && source.note, source.id);
+  }
+  for (const place of places) {
+    assert.ok(Number.isFinite(place.lat) && Math.abs(place.lat) <= 90, place.id);
+    assert.ok(Number.isFinite(place.lon) && Math.abs(place.lon) <= 180, place.id);
+    assert.equal(new URL(place.reference).hostname, "www.openstreetmap.org", place.id);
+    validateReferences({ ...place, refs: place.sources });
+    for (const id of place.articles) assert.ok(articles.some(item => item.id === id), id);
+    for (const id of place.questions) assert.ok(questions.some(item => item.id === id), id);
+  }
+  for (const event of events) {
+    assert.ok(Number.isFinite(event.sort) && event.date && event.where, event.id);
+    assert.ok(periodsById.has(event.period), event.id);
+    assert.ok(sourcesById.has(event.source), event.id);
+    for (const id of event.places) assert.ok(places.some(item => item.id === id), id);
+    if (event.article) assert.ok(articles.some(item => item.id === event.article), event.article);
+    if (event.question) assert.ok(questions.some(item => item.id === event.question), event.question);
   }
 }
 
@@ -65,9 +85,9 @@ const privacy = `<div class="privacy" id="analytics-privacy" hidden>
   </details>
 </div>`;
 
-function page(path, title, description, body, { search = false } = {}) {
+function page(path, title, description, body, { search = false, atlas = false } = {}) {
   const prefix = path.includes("/") ? "../" : "./";
-  const current = path.startsWith("article-") ? "articles" :
+  const current = path.startsWith("place-") ? "explore" : path.startsWith("article-") ? "articles" :
     path.startsWith("source-") ? "sources" : path.startsWith("question-") ? "questions" : path.replace(".html", "");
   const nav = Object.entries(sectionNames).map(([id, name]) =>
     `<a href="${prefix}${id}.html"${current === id ? ' aria-current="true"' : ""}>${name}</a>`).join("");
@@ -84,8 +104,10 @@ function page(path, title, description, body, { search = false } = {}) {
   <link rel="icon" href="data:,">
   <title>${html(title === siteName ? title : `${title} | ${siteName}`)}</title>
   <link rel="stylesheet" href="${prefix}archive.css">
+  ${atlas ? '<link rel="stylesheet" href="leaflet.css">' : ""}
   <script defer src="${prefix}metrics.js" data-ga-id="G-ZJ2BZHRVQS" data-cloudflare-token="0b0995cf94fd4c479b79a5e76665ea95"></script>
   ${search ? `<script defer src="${prefix}search.js"></script>` : ""}
+  ${atlas ? '<script defer src="leaflet.js"></script><script defer src="explore.js"></script>' : ""}
 </head>
 <body>
   <a class="skip" href="#main">انتقل إلى المحتوى</a>
@@ -128,12 +150,80 @@ function sourceUsage(sourceId) {
 
 validateContent();
 
+const orderedEvents = [...events].sort((a, b) => a.sort - b.sort || a.id.localeCompare(b.id));
+
+function eventCards(items) {
+  return items.map(event => `<article class="event" id="event-${event.id}" data-places="${html(event.places.join(" "))}"
+    data-period="${html(event.period)}" data-topic="${html(event.topic)}">
+    <p class="event-date">${html(event.date)}</p>
+    <h3>${html(event.title)}</h3><p>${html(event.description)}</p>
+    <p class="record-meta">${html(event.where)} · ${html(event.topic)}</p>
+    <ul class="citations">
+      <li><a href="${sourcePath(event.source)}">${html(sourcesById.get(event.source).title)}</a></li>
+      ${event.article ? `<li><a href="${articlePath(event.article)}">اقرأ المقال</a></li>` : ""}
+      ${event.question ? `<li><a href="${questionPath(event.question)}">تابع التحقيق</a></li>` : ""}
+    </ul>
+    ${event.places.length ? `<button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>` : ""}
+  </article>`).join("");
+}
+
+page("explore.html", "الخريطة والخط الزمني", "استكشف مواضع التل وجوارها، واربط الأحداث والمصادر بالمكان والزمن.", `
+  ${heading("الخريطة والخط الزمني", "اختر موضعًا أو فترة لقراءة أحداث التل وجوارها، وراجع شاهد كل حدث.")}
+  <section class="explore-map" aria-labelledby="place-heading">
+    <div class="section-heading"><h2 id="place-heading">خريطة الأماكن</h2></div>
+    <p>تمثّل العلامات التجمعات المعاصرة. تعبّر الدائرة عن مجال تقريبي، وتظهر المواقع التاريخية بقدر ما تحددها المصادر.</p>
+    <div id="map-choices" class="map-choices" hidden>
+      <button id="show-map" type="button">افتح الخريطة التفاعلية</button>
+      <button id="fit-map" type="button" hidden>اعرض كل المواضع</button>
+    </div>
+    <p id="map-status" role="status" hidden></p>
+    <div id="archive-map" role="region" aria-label="خريطة التل وما يجاورها" tabindex="0" hidden></div>
+    <div class="place-strip" aria-label="قائمة المواضع">${places.map(place => `<div class="place-chip" data-place="${place.id}"
+      data-lat="${place.lat}" data-lon="${place.lon}" data-radius="${place.radius ?? 0}" data-search="${html(place.aliases.join(" "))}">
+        <a href="${placePath(place.id)}">${html(place.name)}</a>
+        <span>${html(place.kind)}${place.radius ? " · نطاق تقريبي" : ""}</span>
+        <button type="button" data-select-place="${place.id}" hidden>اعرض أحداث ${html(place.name)}</button>
+      </div>`).join("")}</div>
+  </section>
+  <section class="timeline" aria-labelledby="timeline-heading">
+    <div class="section-heading"><h2 id="timeline-heading">الخط الزمني</h2></div>
+    <div id="timeline-filters" class="timeline-filters" hidden>
+      <label>المكان<select id="event-place"><option value="">جميع المواضع</option>${places.map(place =>
+        `<option value="${place.id}">${html(place.name)}</option>`).join("")}<option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
+      <label>الفترة<select id="event-period"><option value="">كل الفترات</option>${periods.map(period =>
+        `<option value="${period.id}">${html(period.name)}</option>`).join("")}</select></label>
+      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option>${[...new Set(events.map(e => e.topic))].map(topic =>
+        `<option>${html(topic)}</option>`).join("")}</select></label>
+    </div>
+    <p id="timeline-status" role="status" hidden></p>
+    <div class="event-stream">${eventCards(orderedEvents)}</div>
+  </section>`, { atlas: true });
+
+for (const place of places) {
+  page(placePath(place.id), place.name, place.description, `
+    <div class="breadcrumbs"><a href="explore.html">الخريطة والزمن</a><span>${html(place.kind)}</span></div>
+    ${heading(place.name, place.description)}
+    <div class="reading">
+      <p><a class="primary-link" href="explore.html#place=${place.id}">اعرض المكان وأحداثه</a></p>
+      <dl class="source-facts">
+        <div><dt>أسماء للبحث</dt><dd>${place.aliases.map(alias => `<bdi>${html(alias)}</bdi>`).join("، ")}</dd></div>
+        <div><dt>مصدر الإحداثيات المعاصرة</dt><dd><a href="${html(place.reference)}">مساهمو OpenStreetMap</a></dd></div>
+      </dl>
+      <h2>مواد مرتبطة بالمكان</h2>
+      <ul class="citations">${place.articles.map(id => `<li><a href="${articlePath(id)}">${html(articles.find(a => a.id === id).title)}</a></li>`).join("")}
+        ${place.questions.map(id => `<li><a href="${questionPath(id)}">${html(questions.find(q => q.id === id).title)}</a></li>`).join("")}
+      </ul>
+      <h2>مصادر القراءة</h2>${citations(place.sources)}
+    </div>`);
+}
+
 page("index.html", siteName, "موسوعة تاريخية موثّقة عن مدينة التل في ريف دمشق وجوارها.", `
   <section class="hero">
     <div class="hero-copy">
       <p class="place-label">ريف دمشق، سوريا</p>
       <h1>أرشيف التل <br>وتل منين</h1>
       <p class="intro">موسوعة لتاريخ المدينة عبر العصور. اقرأ عن التل وجوارها، وتتبع الوثائق والشواهد التي تحمل أسماءها وأخبارها.</p>
+      <p><a href="explore.html">استكشف الخريطة والخط الزمني</a></p>
       <form class="search-box" role="search" action="articles.html" method="get">
         <label for="home-search">ابحث في الأرشيف</label>
         <div><input type="search" name="q" id="home-search" placeholder="اسم مكان، وثيقة، موضوع"><button>بحث</button></div>
@@ -231,6 +321,8 @@ const searchRecords = [
     keywords: `${entry.by} ${entry.year} ${entry.locator}` })),
   ...questions.map(entry => ({ path: questionPath(entry.id), title: entry.title, text: entry.summary, group: "قيد التحقيق",
     keywords: entry.next })),
+  ...places.map(entry => ({ path: placePath(entry.id), title: entry.name, text: entry.description, group: "الأماكن",
+    keywords: entry.aliases.join(" ") })),
 ];
 files.set("search-index.json", JSON.stringify(searchRecords));
 files.set("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
@@ -249,7 +341,10 @@ for (const [path, content] of files) {
       assert.ok(url.href.startsWith(siteUrl), `Link outside archive from ${path}: ${link}`);
       const relativePath = url.pathname.slice(new URL(siteUrl).pathname.length) || "index.html";
       assert.ok(files.has(relativePath) || existsSync(resolve(root, relativePath)), `Broken link from ${path}: ${link}`);
-      if (url.hash) {
+      if (relativePath === "explore.html" && url.hash.startsWith("#place=")) {
+        const place = new URLSearchParams(url.hash.slice(1)).get("place");
+        assert.ok(places.some(item => item.id === place), `Unknown map place: ${link}`);
+      } else if (url.hash) {
         assert.ok(files.get(relativePath)?.includes(`id="${url.hash.slice(1)}"`), `Missing anchor from ${path}: ${link}`);
       }
     }

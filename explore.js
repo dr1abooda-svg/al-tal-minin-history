@@ -1,0 +1,168 @@
+(() => {
+  "use strict";
+
+  const byId = id => document.getElementById(id);
+  const placeFilter = byId("event-place");
+  const periodFilter = byId("event-period");
+  const topicFilter = byId("event-topic");
+  const filterControls = [placeFilter, periodFilter, topicFilter];
+  const status = byId("timeline-status");
+  const showMap = byId("show-map");
+  const fitMap = byId("fit-map");
+  const mapStatus = byId("map-status");
+  const mapElement = byId("archive-map");
+  const places = new Map([...document.querySelectorAll("[data-place]")].map(chip => {
+    const name = chip.querySelector("a").textContent;
+    return [chip.dataset.place, {
+      name, chip, point: [Number(chip.dataset.lat), Number(chip.dataset.lon)],
+      radius: Number(chip.dataset.radius),
+      link: chip.querySelector("a").getAttribute("href"),
+    }];
+  }));
+  const events = [...document.querySelectorAll(".event")];
+  const points = [...places.values()].map(place => place.point);
+  const fmt = new Intl.NumberFormat("ar");
+  let map;
+  let selectedMarkers = [];
+
+  function setSelection() {
+    const ids = new URLSearchParams();
+    for (const [name, filter] of [["place", placeFilter], ["period", periodFilter], ["topic", topicFilter]]) {
+      if (filter.value) ids.set(name, filter.value);
+    }
+    const url = new URL(location.href);
+    url.hash = ids.toString();
+    history.replaceState(null, "", url);
+  }
+
+  function filterEvents({ focus = false } = {}) {
+    let count = 0;
+    for (const event of events) {
+      const eventPlaces = event.dataset.places.split(" ").filter(Boolean);
+      const matchesPlace = !placeFilter.value || (placeFilter.value === "regional"
+        ? !eventPlaces.length : eventPlaces.includes(placeFilter.value));
+      const matches = matchesPlace && (!periodFilter.value || event.dataset.period === periodFilter.value)
+        && (!topicFilter.value || event.dataset.topic === topicFilter.value);
+      event.hidden = !matches;
+      if (matches) count++;
+    }
+    for (const [id, place] of places) {
+      const active = id === placeFilter.value;
+      const button = place.chip.querySelector("button");
+      button.setAttribute("aria-pressed", String(active));
+      place.chip.classList.toggle("selected", active);
+    }
+    status.textContent = count ? `عدد الأحداث ${fmt.format(count)}` : "لا توجد أحداث بهذه المرشّحات. جرّب توسيع المكان أو الفترة.";
+    setSelection();
+    if (map && places.has(placeFilter.value)) selectMapPlaces([placeFilter.value]);
+    if (focus) {
+      placeFilter.focus({ preventScroll: true });
+      byId("timeline-heading").scrollIntoView({ block: "start" });
+    }
+  }
+
+  function selectPlace(id, focus = false) {
+    placeFilter.value = placeFilter.value === id ? "" : id;
+    filterEvents({ focus });
+  }
+
+  function createPopup(id, place) {
+    const popup = document.createElement("div");
+    popup.dir = "rtl";
+    const heading = document.createElement("strong");
+    heading.textContent = place.name;
+    const card = document.createElement("a");
+    card.href = place.link;
+    card.textContent = "بطاقة المكان";
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "popup-button";
+    button.textContent = "اعرض الأحداث";
+    button.addEventListener("click", () => {
+      placeFilter.value = id;
+      filterEvents({ focus: true });
+    });
+    popup.append(heading, document.createElement("br"), card, document.createElement("br"), button);
+    return popup;
+  }
+
+  function initializeMap() {
+    if (map) return true;
+    if (!window.L) {
+      mapStatus.hidden = false;
+      mapStatus.textContent = "تعذّر تشغيل الخريطة. تظل بطاقات الأماكن والخط الزمني متاحة أدناه.";
+      return false;
+    }
+    const L = window.L;
+    mapElement.hidden = false;
+    fitMap.hidden = false;
+    showMap.hidden = true;
+    map = L.map(mapElement, { scrollWheelZoom: false, zoomControl: false });
+    L.control.zoom({ zoomInTitle: "تكبير الخريطة", zoomOutTitle: "تصغير الخريطة", position: "topleft" }).addTo(map);
+    const tiles = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 18, attribution: '© <a href="https://www.openstreetmap.org/copyright">مساهمو OpenStreetMap</a>',
+    }).addTo(map);
+    tiles.on("tileerror", () => {
+      mapStatus.hidden = false;
+      mapStatus.textContent = "تعذّر تحميل جزء من خريطة الأساس. يمكن اختيار علامات الأرشيف وقائمة الأماكن.";
+    });
+    for (const [id, place] of places) {
+      const icon = L.divIcon({ className: "archive-map-pin", iconSize: [24, 24], iconAnchor: [12, 12] });
+      if (place.radius) {
+        L.circle(place.point, { radius: place.radius, color: "#934a20", fillOpacity: 0.17, dashArray: "5 5", interactive: false }).addTo(map);
+      }
+      place.marker = L.marker(place.point, { icon, title: place.name, alt: place.name })
+        .addTo(map).bindTooltip(place.name, { direction: "top" }).bindPopup(createPopup(id, place));
+      place.marker.on("click", () => {
+        placeFilter.value = id;
+        filterEvents();
+      });
+    }
+    map.fitBounds(points, { padding: [35, 35] });
+    if (places.has(placeFilter.value)) selectMapPlaces([placeFilter.value]);
+    return true;
+  }
+
+  function selectMapPlaces(ids) {
+    for (const marker of selectedMarkers) marker.getElement()?.classList.remove("selected-pin");
+    const matches = ids.map(id => places.get(id)).filter(Boolean);
+    selectedMarkers = matches.map(place => place.marker);
+    for (const marker of selectedMarkers) marker.getElement()?.classList.add("selected-pin");
+    if (matches.length === 1) map.panTo(matches[0].point);
+    else if (matches.length > 1) map.fitBounds(matches.map(place => place.point), { padding: [40, 40], maxZoom: 14 });
+  }
+
+  byId("map-choices").hidden = false;
+  byId("timeline-filters").hidden = false;
+  status.hidden = false;
+  for (const [id, place] of places) {
+    const button = place.chip.querySelector("button");
+    button.hidden = false;
+    button.addEventListener("click", () => selectPlace(id, true));
+  }
+  for (const event of events) {
+    const button = event.querySelector(".map-event");
+    if (!button) continue;
+    button.hidden = false;
+    button.addEventListener("click", () => {
+      if (!initializeMap()) return;
+      selectMapPlaces(event.dataset.places.split(" "));
+      mapElement.focus({ preventScroll: true });
+      mapElement.scrollIntoView({ block: "center" });
+    });
+  }
+  for (const filter of filterControls) filter.addEventListener("change", () => filterEvents());
+  showMap.addEventListener("click", () => { if (initializeMap()) mapElement.focus(); });
+  fitMap.addEventListener("click", () => {
+    placeFilter.value = "";
+    selectMapPlaces([]);
+    map.fitBounds(points, { padding: [35, 35] });
+    filterEvents();
+  });
+
+  const params = new URLSearchParams(location.hash.slice(1));
+  for (const [name, filter] of [["place", placeFilter], ["period", periodFilter], ["topic", topicFilter]]) {
+    if ([...filter.options].some(option => option.value === params.get(name))) filter.value = params.get(name);
+  }
+  filterEvents();
+})();
