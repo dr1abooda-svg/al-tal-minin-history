@@ -20,110 +20,143 @@
   const kind = document.querySelector("#search-kind");
   const period = document.querySelector("#search-period");
   const place = document.querySelector("#search-place");
-  const controls = [kind, period, place];
-  const groupNames = [...kind.options].slice(1).map(option => option.value);
-  const countFormat = new Intl.NumberFormat("ar");
-  let records;
-  let activeSearch = 0;
-
-  function normalize(value) {
-    return value.normalize("NFKC").toLowerCase().replace(/[\u0640\u064b-\u065f\u0670]/g, "")
-      .replace(/[أإآٱ]/g, "ا").replace(/ى/g, "ي")
-      .replace(/[٠-٩۰-۹]/g, character => (character.charCodeAt(0) % 16).toString())
-      .replace(/[^\p{Letter}\p{Number}]+/gu, " ").trim();
-  }
-
-  async function find() {
-    const requestId = ++activeSearch;
-    const query = input.value.slice(0, 160);
-    const normalized = normalize(query);
-    const terms = normalized.split(/\s+/).filter(Boolean);
-    const active = Boolean(terms.length || controls.some(control => control.value));
-    const archiveName = ["التل", "تل منين", "ارشيف التل"].includes(normalized);
-    history.replaceState({ archiveSearch: { query, kind: kind.value, period: period.value, place: place.value } }, "");
-    groups.replaceChildren();
-    results.hidden = !active;
-    directory.hidden = active;
-    if (!active) return;
-    status.textContent = "جارٍ تحميل نتائج البحث…";
-
-    try {
-      if (!records) {
-        const response = await fetch("search-index.json");
-        if (!response.ok) throw new Error("Search index unavailable");
-        records = await response.json();
-      }
-      if (requestId !== activeSearch) return;
-      const matches = records.filter(record =>
-        (!kind.value || record.group === kind.value) && (!period.value || record.periods.includes(period.value))
-          && (!place.value || record.places.includes(place.value))
-      ).map(record => {
-        const title = normalize(record.title);
-        const body = normalize(`${record.text} ${record.keywords}`);
-        const all = archiveName && record.group === "المقالات" ? `${title} ${body} ارشيف التل تل منين` : `${title} ${body}`;
-        return {
-          ...record,
-          score: terms.every(term => all.includes(term))
-            ? 1 + terms.filter(term => title.includes(term)).length : 0,
-        };
-      }).filter(record => record.score > 0).sort((a, b) => b.score - a.score);
-      status.textContent = matches.length ? `عدد النتائج ${countFormat.format(matches.length)}`
-        : "لم تظهر نتائج. جرّب اسمًا آخر أو كلمة أقصر.";
-      for (const group of groupNames) {
-        const entries = matches.filter(record => record.group === group);
-        if (!entries.length) continue;
-        const section = document.createElement("section");
-        section.className = "period";
-        const heading = document.createElement("h2");
-        heading.textContent = group;
-        const list = document.createElement("ul");
-        list.className = "record-list";
-        for (const record of entries) {
-          const item = document.createElement("li");
-          const title = document.createElement("a");
-          title.className = "record-title";
-          title.href = record.path;
-          title.textContent = record.title;
-          const summary = document.createElement("p");
-          summary.textContent = record.text;
-          item.append(title, summary);
-          list.append(item);
-        }
-        section.append(heading, list);
-        groups.append(section);
-      }
-    } catch {
-      if (requestId !== activeSearch) return;
-      status.textContent = "تعذّر تحميل الفهرس. يمكنك تصفّح المقالات حسب الفترة أدناه.";
-      directory.hidden = false;
+  const axis = document.querySelector("#search-axis");
+  const mode = document.querySelector("#search-mode");
+  const controls = {kind, period, place, axis, mode};
+  const fmt = new Intl.NumberFormat("ar-EG");
+  const size = 12;
+  const normalize = value => value.normalize("NFKC").toLowerCase()
+    .replace(/[\u0640\u064b-\u065f\u0670]/g, "").replace(/[أإآٱ]/g, "ا").replace(/ى/g, "ي")
+    .replace(/[٠-٩۰-۹]/g, c => String(c.charCodeAt(0) % 16))
+    .normalize("NFD").replace(/\p{Mark}/gu, "")
+    .replace(/[^\p{Letter}\p{Number}]+/gu, " ").trim();
+  let dataset;
+  let revision = 0;
+  const get = async file => {
+    const res = await fetch(file);
+    if (!res.ok) throw Error(file);
+    return res.json();
+  };
+  async function index() {
+    const [records,names] = await Promise.all([get("search-index.json"),get("names.json")]);
+    for (const r of records) {
+      r.fields = [r.title,r.text,...r.keywords.split("\n")];
+      r.clean = r.fields.map(normalize);
     }
+    return {records,names};
   }
-
-  form.addEventListener("submit", event => {
-    event.preventDefault();
-    find();
-  });
-  filters.hidden = false;
-  for (const control of controls) control.addEventListener("change", find);
-  document.querySelector("#clear-search").addEventListener("click", () => {
-    input.value = "";
-    for (const control of controls) control.value = "";
-    find();
-    input.focus();
-  });
-  // Keep search text out of analytics and future referrers.
-  const url = new URL(location.href);
-  const hashQuery = new URLSearchParams(url.hash.slice(1)).get("q");
+  const el = (tag, value, cls) => {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (value) node.textContent = value;
+    return node;
+  };
   const saved = history.state?.archiveSearch;
-  const initial = (hashQuery ?? url.searchParams.get("q") ?? saved?.query ?? "").slice(0, 160);
-  if (hashQuery !== null || url.searchParams.has("q")) {
-    if (hashQuery !== null) url.hash = "";
+  const url = new URL(location.href);
+  const params = new URLSearchParams(url.hash.slice(1));
+  const initial = params.get("q") ?? url.searchParams.get("q");
+  if (initial !== null) {
+    url.hash = "";
     url.searchParams.delete("q");
     history.replaceState(null, "", url);
   }
-  input.value = initial;
-  if (saved) for (const [key, control] of [["kind", kind], ["period", period], ["place", place]]) {
-    if ([...control.options].some(option => option.value === saved[key])) control.value = saved[key];
+  const state = initial === null ? saved : null;
+  input.value = (initial ?? state?.query ?? "").slice(0,160);
+  for (const [name, control] of Object.entries(controls)) {
+    if ([...control.options].some(o => o.value === state?.[name])) control.value = state[name];
+    control.addEventListener("change", () => find());
   }
-  find();
+  const setState = update => history.replaceState({archiveSearch:{...history.state?.archiveSearch,...update}}, "");
+  async function find(page = 1, backTo = "") {
+    const token = ++revision;
+    const query = input.value.trim().slice(0,160);
+    const exact = mode.value === "exact";
+    const phrase = exact ? query : normalize(query);
+    const terms = phrase.split(" ").filter(Boolean);
+    const active = Boolean(query || kind.value || period.value || place.value || axis.value);
+    setState({query, page, backTo, ...Object.fromEntries(Object.entries(controls).map(([key,c])=>[key,c.value]))});
+    groups.replaceChildren();
+    directory.hidden = active;
+    results.hidden = !active;
+    if (!active) return;
+    status.textContent = "يجري تحميل الفهرس…";
+    try {
+      dataset ??= index();
+      const {records,names} = await dataset;
+      if (token !== revision) return;
+      const aliases = exact || !phrase ? [] : names.filter(n => [n.name,...n.aliases].some(x => normalize(x) === phrase));
+      const hits = [];
+      for (const r of records) {
+        if ((kind.value && r.group !== kind.value) || (place.value && !r.places.includes(place.value))
+          || (period.value && !r.periods.includes(period.value)) || (axis.value && !r.axes.includes(axis.value))) continue;
+        const text = exact ? r.fields : r.clean;
+        const field = phrase ? text.findIndex(x => x.includes(phrase)) : -1;
+        let rank, why;
+        if (!query) [rank,why] = [1,"يطابق المرشّحات"];
+        else if (field >= 0) {
+          const literal = r.fields[field].includes(query);
+          rank = (field === 0 ? 100 : field === 1 ? 85 : 75) + (literal ? 4 : 0);
+          why = (literal ? "وردت العبارة" : "صيغة إملائية مطابقة") + [" في العنوان"," في الخلاصة"," في النص أو الفهرس"][Math.min(2,field)];
+        } else if (exact || !phrase) continue;
+        else if (terms.every(term=>text.some(x=>x.includes(term)))) [rank,why] = [45,"تظهر الكلمات متفرّقة"];
+        else {
+          const alias = aliases.find(n=>r.places.includes(n.id));
+          if (!alias) continue;
+          [rank,why] = [20,"صلة بالمكان · "+alias.name];
+        }
+        hits.push({r,rank,why,field});
+      }
+      hits.sort((a,b)=>b.rank-a.rank);
+      const count = Math.max(1,Math.ceil(hits.length/size));
+      page = Math.max(1,Math.min(page,count));
+      status.textContent = hits.length ? "عدد النتائج "+fmt.format(hits.length)+" · الصفحة "+fmt.format(page)+" من "+fmt.format(count)
+        : "لم تظهر نتائج. جرّب تهجئة أخرى أو وسّع المرشّحات.";
+      if (!hits.length) return;
+      const list = el("ol","","record-list");
+      let target;
+      for(const {r,why,field} of hits.slice((page-1)*size,page*size)) {
+        const item=el("li");
+        const link=el("a",r.title,"record-title");
+        link.href=r.path;
+        link.addEventListener("click",()=>setState({backTo:r.path,page}));
+        if (r.path === backTo) target=link;
+        const excerpt=field > 1 ? r.fields[field] : r.text;
+        item.append(el("div",r.group+" · "+why,"record-meta"),link,el("p",excerpt));
+        list.append(item);
+      }
+      groups.append(list);
+      if (count > 1) {
+        const nav=el("nav","","result-pages");
+        nav.setAttribute("aria-label","صفحات نتائج البحث");
+        for(const [label,offset] of [["السابق",-1],["التالي",1]]) {
+          const button=el("button",label,"map-event");
+          button.disabled=page+offset<1 || page+offset>count;
+          button.onclick=async()=>{await find(page+offset);status.tabIndex=-1;status.focus();status.scrollIntoView({block:"start"})};
+          nav.append(button);
+        }
+        groups.append(nav);
+      }
+      if (target) requestAnimationFrame(()=>{target.focus({preventScroll:true});target.scrollIntoView({block:"center"})});
+    } catch (error) {
+      dataset = undefined;
+      if (token !== revision) return;
+      status.textContent = "تعذّر تحميل الفهرس. يمكنك تصفّح المواد حسب الفترة أدناه.";
+      directory.hidden = false;
+    }
+  }
+  form.addEventListener("submit",async event=>{
+    event.preventDefault();
+    await find();
+    if (!results.hidden && status.getBoundingClientRect().top > innerHeight * .65) {
+      input.blur();
+      status.scrollIntoView({block:"start"});
+    }
+  });
+  filters.hidden=false;
+  document.querySelector("#clear-search").onclick=()=>{
+    input.value="";
+    for(const c of Object.values(controls)) c.value="";
+    find();input.focus();
+  };
+  find(state?.page,state?.backTo);
 })();

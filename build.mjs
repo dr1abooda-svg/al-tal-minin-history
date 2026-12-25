@@ -436,10 +436,10 @@ page("index.html", siteName, "موسوعة تاريخية موثّقة عن مد
       <a class="hero-source" href="${sourcePath("telephone-341")}">بطاقة المصدر · القرار ٣٤١</a>
     </aside>
   </section>
-  <div class="axis-bar"><a href="topics.html">تصفّح المحاور العشرة</a><span>${number(articles.length)} ملفات موسوعية</span><a href="releases.html">الإصدار <bdi>${data.version}</bdi></a></div>
+  <div class="axis-bar"><a href="topics.html">تصفّح المحاور العشرة</a><span>الملفات الموسوعية · ${number(articles.length)}</span><a href="releases.html">الإصدار <bdi>${data.version}</bdi></a></div>
   <div class="home-sections">
     <section><div class="section-heading"><h2>مواد من الموسوعة</h2><a href="articles.html">كل المقالات</a></div>
-      ${list(articles.slice(0, 3), articlePath)}
+      ${list(articles.filter(a => a.edition === releases.at(-1).edition).slice(0, 3), articlePath)}
     </section>
     <section><div class="section-heading"><h2>قيد التحقيق</h2><a href="questions.html">الأسئلة المفتوحة</a></div>
       ${list(questions.slice(0, 2), questionPath)}
@@ -464,6 +464,8 @@ page("articles.html", "الموسوعة", "مقالات أرشيف التل بح
     <label>نوع المادة<select id="search-kind"><option value="">كل المواد</option>${["المقالات","الأماكن","الأحداث","الأعلام","العائلات","المصادر","الوثائق","الصور والخرائط","الشهادات","قيد التحقيق"].map(name => `<option>${name}</option>`).join("")}</select></label>
     <label>الفترة<select id="search-period"><option value="">كل الفترات</option>${periods.map(period => `<option value="${period.id}">${html(period.name)}</option>`).join("")}</select></label>
     <label>المكان<select id="search-place"><option value="">جميع الأماكن</option>${places.map(place => `<option value="${place.id}">${html(place.name)}</option>`).join("")}</select></label>
+    <label>المحور<select id="search-axis"><option value="">كل المحاور</option>${axes.map(axis => `<option value="${axis.id}">${html(axis.title)}</option>`).join("")}</select></label>
+    <label>المطابقة<select id="search-mode"><option value="">بالاسم وصِيَغه</option><option value="exact">العبارة الحرفية</option></select></label>
     <button id="clear-search" class="map-event" type="button">امسح البحث والمرشّحات</button>
   </div>
   <noscript><p>يمكن تصفّح المقالات حسب الحقبة أدناه. يتطلب البحث النصي تشغيل JavaScript.</p></noscript>
@@ -565,7 +567,7 @@ for (const question of questions) {
 const searchRecords = [
   ...articles.map(entry => ({ path: articlePath(entry.id), title: entry.title, text: entry.summary, group: "المقالات",
     periods: [entry.period], places: places.filter(place => place.articles.includes(entry.id)).map(place => place.id),
-    keywords: `${entry.topic} ${periodsById.get(entry.period).name} ${entry.sections.map(s => s.text).join(" ")}` })),
+    keywords: [entry.topic, entry.scope, entry.focus, periodsById.get(entry.period).name, ...entry.sections.flatMap(s => [s.title,s.text])].join("\n") })),
   ...sources.map(entry => ({ path: sourcePath(entry.id), title: entry.title, text: entry.note, group: "المصادر",
     periods: [...new Set([...articles.filter(a => a.sections.some(s => s.refs.includes(entry.id))), ...events.filter(e => e.source === entry.id)].map(item => item.period))],
     places: places.filter(place => place.sources.includes(entry.id)).map(place => place.id),
@@ -594,7 +596,27 @@ const searchRecords = [
   ...memory.testimonies.map(entry => ({ path: `memory.html#${entry.id}`, title: entry.title, text: entry.summary, group: "الشهادات",
     periods: ["recent"], places: [entry.place], keywords: `${entry.published} ${entry.recalled}` })),
 ];
+const relatedAxes = new Map();
+for (const article of articles) {
+  const targets = [articlePath(article.id), ...article.sections.flatMap(s => s.refs.flatMap(id => [sourcePath(id),documentPath(id)]))];
+  if (article.question) targets.push(questionPath(article.question));
+  for (const path of targets) {
+    if (!relatedAxes.has(path)) relatedAxes.set(path, new Set());
+    relatedAxes.get(path).add(article.axis);
+  }
+}
+for (const record of searchRecords) {
+  const linked = [...places.filter(p => record.path === placePath(p.id)), ...entities.filter(e => record.path === entityPath(e.id))];
+  const axes = new Set(relatedAxes.get(record.path));
+  for (const id of linked.flatMap(x => x.articles)) axes.add(byArticle.get(id).axis);
+  const event = events.find(e => record.path === `explore.html#event-${e.id}`);
+  const memoryItem = [...memory.visuals, ...memory.testimonies].find(m => record.path === `memory.html#${m.id}`);
+  const ref = event?.source || memoryItem?.source;
+  if (ref) for (const axis of relatedAxes.get(sourcePath(ref)) || []) axes.add(axis);
+  record.axes = [...axes];
+}
 files.set("search-index.json", JSON.stringify(searchRecords));
+files.set("names.json", JSON.stringify(places.map(({id,name,aliases}) => ({id,name,aliases}))));
 files.set("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${[...files.keys()].filter(path => path.endsWith(".html")).map(path =>

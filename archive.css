@@ -121,6 +121,19 @@ nav a[aria-current] { border-block-end: .14rem solid var(--teal); font-weight: b
 .timeline { margin-block-start: 2rem; }
 .timeline-filters label { display: grid; gap: .27rem; font-weight: bold; flex: 1 1 11rem; }
 .timeline-filters select { font: inherit; background: var(--surface); color: var(--ink); padding: .4rem; border: 1px solid #839c8c; border-radius: .25rem; min-inline-size: 0; width: 100%; }
+#search-status {scroll-margin-block-start:1rem;font-weight:bold}
+.result-pages {justify-content:center;gap:1rem;margin-block:1.4rem}
+.result-pages button {min-width:7rem}
+.result-pages button:disabled {opacity:.55;cursor:default}
+#search-groups .record-list {padding-inline-start:0;list-style:none}
+#search-groups .record-meta {font-size:.88rem}
+#search-groups p {overflow-wrap:anywhere}
+#search-filters label {min-width:0}
+@media(max-width:40rem) {
+  #search-filters {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));font-size:.91rem}
+  #search-filters select {height:2.8rem}
+  #clear-search {align-self:end;min-height:2.8rem;font-size:.85rem;padding-inline:.25rem}
+}
 #clear-search { align-self: end; margin-block-end: 1px; min-block-size: 2.7rem; }
 .event-stream { max-inline-size: 48rem; border-inline-start: 1px solid var(--rule); }
 .event { padding: 1rem 1.15rem; border-block-end: 1px solid var(--rule); }
