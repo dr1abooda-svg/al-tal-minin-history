@@ -20,17 +20,17 @@
   <header class="masthead">
     <div class="shell header-row">
       <a class="brand" href="./" aria-label="أرشيف التل وتل منين، الرئيسية"><span class="brand-mark" aria-hidden="true">تل</span>أرشيف التل</a>
-      <nav aria-label="أقسام الأرشيف"><a href="./articles.html" aria-current="true">الموسوعة</a><a href="./sources.html">المصادر</a><a href="./questions.html">قيد التحقيق</a><a href="./explore.html">الخريطة والزمن</a><a href="./people.html">الأعلام والعائلات</a><a href="./library.html">مكتبة الوثائق</a><a href="./method.html">عن الأرشيف</a></nav>
+      <nav aria-label="أقسام الأرشيف"><a href="./articles.html" aria-current="true">الموسوعة</a><a href="./sources.html">المصادر</a><a href="./questions.html">قيد التحقيق</a><a href="./explore.html">الخريطة والزمن</a><a href="./people.html">الأعلام والعائلات</a><a href="./library.html">مكتبة الوثائق</a><a href="./memory.html">ذاكرة المدينة</a><a href="./method.html">عن الأرشيف</a></nav>
     </div>
   </header>
   <main class="shell" id="main">
-  <div class="page-heading"><h1>الموسوعة</h1><p>اقرأ عن المدينة وابحث في المقالات وبطاقات المصادر والأسئلة المفتوحة.</p></div>
+  <div class="page-heading"><h1>الموسوعة</h1><p>اقرأ عن المدينة وابحث في المقالات والأماكن والوثائق والشهادات والأسئلة المفتوحة.</p></div>
   <form class="search-box directory-search" role="search" action="articles.html" method="get">
     <label for="archive-search">ابحث بالاسم أو الموضوع</label>
     <div><input type="search" id="archive-search" name="q" placeholder="ابحث عن التل أو تل منين"><button>بحث</button></div>
   </form>
   <div id="search-filters" class="timeline-filters" hidden>
-    <label>نوع المادة<select id="search-kind"><option value="">كل المواد</option><option>المقالات</option><option>الأماكن</option><option>الأحداث</option><option>الأعلام</option><option>العائلات</option><option>المصادر</option><option>الوثائق</option><option>قيد التحقيق</option></select></label>
+    <label>نوع المادة<select id="search-kind"><option value="">كل المواد</option><option>المقالات</option><option>الأماكن</option><option>الأحداث</option><option>الأعلام</option><option>العائلات</option><option>المصادر</option><option>الوثائق</option><option>الصور والخرائط</option><option>الشهادات</option><option>قيد التحقيق</option></select></label>
     <label>الفترة<select id="search-period"><option value="">كل الفترات</option><option value="ancient">العصور القديمة</option><option value="medieval">العصور الإسلامية والوسيطة</option><option value="ottoman">العهد العثماني</option><option value="modern">القرن العشرون حتى ٢٠١٠</option><option value="recent">من ٢٠١١ إلى اليوم</option></select></label>
     <label>المكان<select id="search-place"><option value="">جميع الأماكن</option><option value="al-tal">التل</option><option value="manin">منين</option><option value="maaraba">معربا</option><option value="halbun">حلبون</option><option value="harna">حرنة الشرقية</option></select></label>
     <button id="clear-search" class="map-event" type="button">امسح البحث والمرشّحات</button>
@@ -39,13 +39,21 @@
   <div id="search-results" hidden><p id="search-status" role="status"></p><div id="search-groups"></div></div>
   <div id="article-directory">
     <section class="period" id="ancient"><div class="section-heading"><h2>العصور القديمة</h2></div>
-      <p>يبدأ المسح من الدراسات الأثرية لحوضة دمشق. يلزم تحديد موضع الشاهد ونطاقه قبل نسبته إلى مدينة التل.</p><ul class="record-list"></ul></section><section class="period" id="medieval"><div class="section-heading"><h2>العصور الإسلامية والوسيطة</h2></div>
+      <p>تبدأ قراءة الآثار في محيط التل من وصف منشآت عين منين وتوثيقها. يحتاج تأريخ بدايات الاستيطان في مدينة التل إلى شواهد أثرية مستقلة من موضع المدينة.</p><ul class="record-list"><li>
+    <div class="record-meta">آثار الجوار</div>
+    <a class="record-title" href="article-ain-manin-antiquities.html">آثار عين منين في وصف الرحّالة والأرشيف المصوّر</a>
+    <p>مدخل إلى وصف المنشآت الصخرية في عين منين وقراءة تأريخها ضمن سياق ريف دمشق.</p>
+  </li></ul></section><section class="period" id="medieval"><div class="section-heading"><h2>العصور الإسلامية والوسيطة</h2></div>
       <p>ترد منين في معجم البلدان. تُراجع دلالة هذا الذكر على تاريخ الجوار وصيغ أسماء المواضع.</p><ul class="record-list"><li>
     <div class="record-meta">الجغرافيا والتسميات</div>
     <a class="record-title" href="article-manin-in-yakut.html">منين في معجم البلدان</a>
     <p>مدخل معجمي عن القرية وتراجم أحد أهلها في العصور الوسطى.</p>
   </li></ul></section><section class="period" id="ottoman"><div class="section-heading"><h2>العهد العثماني</h2></div>
-      <p>تحفظ أوصاف الرحّالة والدفاتر أسماءً وقرائن على الطريق والإدارة. نبحث عن نسخ يمكن مقابلة النص عليها.</p><ul class="record-list"></ul></section><section class="period" id="modern"><div class="section-heading"><h2>القرن العشرون حتى ٢٠١٠</h2></div>
+      <p>تحفظ أوصاف الرحّالة والدفاتر أسماءً وقرائن على الطريق والإدارة. نبحث عن نسخ يمكن مقابلة النص عليها.</p><ul class="record-list"><li>
+    <div class="record-meta">الرحلات وآثار الجوار</div>
+    <a class="record-title" href="article-porter-tall-manin.html">التل ومنين في رحلة بورتر المنشورة سنة ١٨٥٥</a>
+    <p>يفرّق وصف الرحّالة بين قرية يكتبها Tell ووادي منين، ويسجّل ملاحظات عن عين منين وآثارها.</p>
+  </li></ul></section><section class="period" id="modern"><div class="section-heading"><h2>القرن العشرون حتى ٢٠١٠</h2></div>
       <p>تشمل الدفعة الأولى شواهد عن الإدارة وخدمات الاتصال والسكان.</p><ul class="record-list"><li>
     <div class="record-meta">الجغرافيا والتسميات</div>
     <a class="record-title" href="article-reading-names.html">التل ومنين في سجلات المكان</a>
@@ -64,13 +72,21 @@
     <p>قراءة لأسماء منين وحلبون ومعربا في خريطة مطبوعة لمحيط دمشق.</p>
   </li></ul></section><section class="period" id="recent"><div class="section-heading"><h2>من ٢٠١١ إلى اليوم</h2></div>
       <p>تبدأ التغطية بالوثائق المؤرخة المتاحة. يُميّز وصف ما ورد فيها عن إثبات وقوعه ميدانيًا.</p><ul class="record-list"><li>
+    <div class="record-meta">الذاكرة والعمل</div>
+    <a class="record-title" href="article-craftsman-in-al-tal.html">ورشة مفروشات في التل بعد النزوح من سقبا</a>
+    <p>شهادة صحفية منشورة عام ٢٠٢٥ عن استمرار حرفة المفروشات في ورشة بمدينة التل.</p>
+  </li><li>
+    <div class="record-meta">الخدمات</div>
+    <a class="record-title" href="article-citizen-services-2026.html">إعلان خدمة عقود الإيجار في التل سنة ٢٠٢٦</a>
+    <p>خبر مؤرّخ عن توسيع الخدمة في مركز خدمة المواطن في مدينة التل.</p>
+  </li><li>
     <div class="record-meta">المجتمع</div>
     <a class="record-title" href="article-aid-letter-2016.html">منطقة التل في مراسلات الإغاثة سنة ٢٠١٦</a>
     <p>سجلّ لما أفادت به رسالة مؤرخة ومودعة لدى الأمم المتحدة عن السماح بإيصال مساعدات.</p>
   </li></ul></section>
   </div></main>
   <footer class="shell site-footer">
-    <div class="footer-row"><a href="./method.html">منهج الأرشيف</a><a href="https://github.com/dr1abooda-svg/al-tal-minin-history">سجلّ المشروع على GitHub</a><span>الإصدار <bdi>4.0.0</bdi></span></div>
+    <div class="footer-row"><a href="./method.html">منهج الأرشيف</a><a href="https://github.com/dr1abooda-svg/al-tal-minin-history">سجلّ المشروع على GitHub</a><span>الإصدار <bdi>5.0.0</bdi></span></div>
     <div class="privacy" id="analytics-privacy" hidden>
   <p id="cloudflare-notice" hidden>يستخدم الموقع Cloudflare Web Analytics لإحصاءات الزيارات المجمّعة.</p>
   <details id="analytics-settings" hidden>

@@ -114,6 +114,14 @@ nav a[aria-current] { border-block-end: .14rem solid var(--teal); font-weight: b
 .historical-image { margin: 1.2rem 0; background: var(--surface); }
 .historical-image img { display: block; inline-size: 100%; block-size: auto; border: 1px solid var(--rule); }
 .historical-image figcaption { padding: .5rem .7rem; color: var(--muted); font-size: .9rem; }
+.visual-entry { border-block-start: .17rem solid var(--teal); background: var(--surface); padding: 1rem; }
+.visual-entry h3 { margin-block: .12rem .4rem; }
+.memory-photos { max-inline-size: 43rem; }
+.memory-note { margin-block: .75rem 1rem; max-inline-size: 80ch; }
+.memory-links { margin-block: 1rem; }
+.memory-home .compare-grid { margin-block-start: .9rem; align-items: center; }
+.memory-home img { display: block; inline-size: 100%; max-inline-size: 32rem; block-size: auto; }
+.testimony { margin-block-start: 1rem; }
 .site-footer { margin-block-start: 3.4rem; padding-block: 1rem 1.65rem; font-size: .89rem; border-block-start: 1px solid var(--rule); }
 .footer-row { justify-content: flex-start; }
 .privacy { margin-block-start: 1rem; }

@@ -42,3 +42,13 @@ node build.mjs --check
 خريطة دمشق ومحيطها لعام ١٩١٩ من Maps ETC التابع لمركز Florida Center for Instructional Technology في جامعة جنوب فلوريدا، من مجموعة Roy Winkelman. تُستخدم لأغراض تعليمية غير تجارية وفق شروط المجموعة.
 
 [Maps ETC](https://etc.usf.edu/maps) · [شروط الاستخدام](https://etc.usf.edu/maps/license/license.htm)
+
+## الإصدار 5.0.0
+
+تجمع «ذاكرة المدينة» مقارنة خرائط، وصورة مرخّصة من عين منين، وقراءة لمقابلة صحفية عن حرفي يعمل في التل. لكل مادة سياقها وإحالتها وتاريخ الإتاحة المعروف وحقوق عرضها. أضيفت مصادر عن رحلة بورتر المنشورة سنة ١٨٥٥ وخدمات المدينة في سنة ٢٠٢٦.
+
+- `map-al-tal-district.png` رسم Mazenms من ويكيميديا كومنز بترخيص CC BY-SA 3.0.
+- `ain-manin-sedra.jpg` صورة sedra من Panoramio عبر ويكيميديا كومنز بترخيص CC BY 3.0.
+- `ain-manin-heiske.png` صورة Peter Heiske من أرشيف التراث السوري بترخيص CC BY-NC-ND. تُعرض الصورة دون تعديل.
+
+[خريطة المنطقة](https://commons.wikimedia.org/wiki/File:Al-Tall_District.png) · [صورة عين منين](https://commons.wikimedia.org/wiki/File:%D8%B9%D9%8A%D9%86_%D9%85%D9%86%D9%8A%D9%86_-_panoramio.jpg) · [صورة الدرج الصخري](https://syrian-heritage.org/ain-manin-treppe-und-eingang-in-zwei-hallen-eines-romischen-religiosen-gebaudekomplexes/)

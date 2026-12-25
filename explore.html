@@ -20,7 +20,7 @@
   <header class="masthead">
     <div class="shell header-row">
       <a class="brand" href="./" aria-label="أرشيف التل وتل منين، الرئيسية"><span class="brand-mark" aria-hidden="true">تل</span>أرشيف التل</a>
-      <nav aria-label="أقسام الأرشيف"><a href="./articles.html">الموسوعة</a><a href="./sources.html">المصادر</a><a href="./questions.html">قيد التحقيق</a><a href="./explore.html" aria-current="true">الخريطة والزمن</a><a href="./people.html">الأعلام والعائلات</a><a href="./library.html">مكتبة الوثائق</a><a href="./method.html">عن الأرشيف</a></nav>
+      <nav aria-label="أقسام الأرشيف"><a href="./articles.html">الموسوعة</a><a href="./sources.html">المصادر</a><a href="./questions.html">قيد التحقيق</a><a href="./explore.html" aria-current="true">الخريطة والزمن</a><a href="./people.html">الأعلام والعائلات</a><a href="./library.html">مكتبة الوثائق</a><a href="./memory.html">ذاكرة المدينة</a><a href="./method.html">عن الأرشيف</a></nav>
     </div>
   </header>
   <main class="shell" id="main">
@@ -66,7 +66,7 @@
     <div id="timeline-filters" class="timeline-filters" hidden>
       <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="al-tal">التل</option><option value="manin">منين</option><option value="maaraba">معربا</option><option value="halbun">حلبون</option><option value="harna">حرنة الشرقية</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
       <label>الفترة<select id="event-period"><option value="">كل الفترات</option><option value="ancient">العصور القديمة</option><option value="medieval">العصور الإسلامية والوسيطة</option><option value="ottoman">العهد العثماني</option><option value="modern">القرن العشرون حتى ٢٠١٠</option><option value="recent">من ٢٠١١ إلى اليوم</option></select></label>
-      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>أعلام ومصادر</option><option>خرائط ووثائق</option><option>الخدمات</option><option>السكان</option><option>مراسلات وإغاثة</option></select></label>
+      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>أعلام ومصادر</option><option>الرحلات</option><option>خرائط ووثائق</option><option>الخدمات</option><option>السكان</option><option>مراسلات وإغاثة</option><option>الشهادات والعمل</option></select></label>
     </div>
     <p id="timeline-status" role="status" hidden></p>
     <div class="event-stream"><article class="event" id="event-manin-reader" data-places="manin"
@@ -77,6 +77,17 @@
     <ul class="citations">
       <li><a href="source-yaqut-manin.html">معجم البلدان، مادّة مَنِين</a></li>
       <li><a href="article-manin-in-yakut.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-porter-publication" data-places="al-tal manin"
+    data-period="ottoman" data-topic="الرحلات">
+    <p class="event-date">١٨٥٥، سنة صدور الكتاب</p>
+    <h3>التل ومنين في وصف رحلة بورتر</h3><p>يسجّل الرحّالة أسماء قرية التل ووادي منين في وصفه لطريق صيدنايا، ويتناول قرية منين وعينها في فصل آخر.</p>
+    <p class="record-meta">مدينة التل ووادي منين، مواضع عامة · الرحلات</p>
+    <ul class="citations">
+      <li><a href="source-porter-1855.html">خمسة أعوام في دمشق، المجلّد الأول</a></li>
+      <li><a href="article-porter-tall-manin.html">اقرأ المقال</a></li>
 
     </ul>
     <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
@@ -124,10 +135,32 @@
 
     </ul>
 
+  </article><article class="event" id="event-artisanal-memory" data-places="al-tal"
+    data-period="recent" data-topic="الشهادات والعمل">
+    <p class="event-date">٢٠٢٥، سنة نشر المقابلة</p>
+    <h3>نشر شهادة حرفيّ من سقبا يعمل في التل</h3><p>تتتبّع مقابلة مع حرفي المفروشات انتقاله إلى التل عام ٢٠١٣ وإعادة تأسيس عمله. التاريخ المذكور في الخط الزمني هو تاريخ نشر الشهادة.</p>
+    <p class="record-meta">التل، عنوان الورشة غير معروض · الشهادات والعمل</p>
+    <ul class="citations">
+      <li><a href="source-sy24-craftsman.html">أبو جمال… ذاكرة المهنة التي قاومت الحرب والنسيان</a></li>
+      <li><a href="article-craftsman-in-al-tal.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-lease-contracts-2026" data-places="al-tal"
+    data-period="recent" data-topic="الخدمات">
+    <p class="event-date">٥ حزيران ٢٠٢٦</p>
+    <h3>إعلان إتاحة معاملات عقود الإيجار في التل</h3><p>نقلت «سانا» إعلان محافظة ريف دمشق بدء خدمة معاملات الإيجار ضمن مركز خدمة المواطن في المدينة.</p>
+    <p class="record-meta">مدينة التل، موضع المركز غير معيّن · الخدمات</p>
+    <ul class="citations">
+      <li><a href="source-sana-services-2026.html">إعلان عن خدمة عقود الإيجار في التل</a></li>
+      <li><a href="article-citizen-services-2026.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
   </article></div>
   </section></main>
   <footer class="shell site-footer">
-    <div class="footer-row"><a href="./method.html">منهج الأرشيف</a><a href="https://github.com/dr1abooda-svg/al-tal-minin-history">سجلّ المشروع على GitHub</a><span>الإصدار <bdi>4.0.0</bdi></span></div>
+    <div class="footer-row"><a href="./method.html">منهج الأرشيف</a><a href="https://github.com/dr1abooda-svg/al-tal-minin-history">سجلّ المشروع على GitHub</a><span>الإصدار <bdi>5.0.0</bdi></span></div>
     <div class="privacy" id="analytics-privacy" hidden>
   <p id="cloudflare-notice" hidden>يستخدم الموقع Cloudflare Web Analytics لإحصاءات الزيارات المجمّعة.</p>
   <details id="analytics-settings" hidden>

@@ -12,6 +12,7 @@ const events = JSON.parse(readFileSync(resolve(root, "events.json"), "utf8"));
 const entities = JSON.parse(readFileSync(resolve(root, "entities.json"), "utf8"));
 const documents = JSON.parse(readFileSync(resolve(root, "documents.json"), "utf8"));
 const comparisons = JSON.parse(readFileSync(resolve(root, "comparisons.json"), "utf8"));
+const memory = JSON.parse(readFileSync(resolve(root, "memory.json"), "utf8"));
 const siteUrl = "https://dr1abooda-svg.github.io/al-tal-minin-history/";
 const siteName = "أرشيف التل وتل منين";
 const sectionNames = {
@@ -21,6 +22,7 @@ const sectionNames = {
   explore: "الخريطة والزمن",
   people: "الأعلام والعائلات",
   library: "مكتبة الوثائق",
+  memory: "ذاكرة المدينة",
   method: "عن الأرشيف",
 };
 
@@ -36,7 +38,7 @@ const periodsById = new Map(periods.map(period => [period.id, period]));
 const sourcesById = new Map(sources.map(source => [source.id, source]));
 
 function validateContent() {
-  for (const group of [articles, sources, questions, periods, places, events, entities]) {
+  for (const group of [articles, sources, questions, periods, places, events, entities, memory.visuals, memory.testimonies]) {
     assert.equal(new Set(group.map(entry => entry.id)).size, group.length, "Duplicate record ID");
     for (const entry of group) {
       assert.match(entry.id, /^[a-z][a-z0-9-]*$/);
@@ -94,6 +96,12 @@ function validateContent() {
   for (const comparison of comparisons) {
     assert.ok(documentIds.has(comparison.left.source) && documentIds.has(comparison.right.source), comparison.id);
     if (comparison.followup) assert.ok(questions.some(q => q.id === comparison.followup), comparison.id);
+  }
+  for (const entry of [...memory.visuals, ...memory.testimonies]) {
+    assert.ok(sourcesById.has(entry.source), entry.source);
+    assert.ok(places.some(place => place.id === entry.place), entry.place);
+    if (entry.image) assert.ok(existsSync(resolve(root, entry.image.path)), entry.image.path);
+    if (entry.article) assert.ok(articles.some(article => article.id === entry.article), entry.article);
   }
 }
 
@@ -202,6 +210,45 @@ function documentImage(image) {
     <figcaption>${html(image.credit)} <a href="${html(image.creditUrl)}">المجموعة الرقمية</a> · <a href="${html(image.licenseUrl)}">شروط الإتاحة</a></figcaption>
   </figure>`;
 }
+
+function memoryCard(entry) {
+  return `<article class="visual-entry" id="${entry.id}">
+    <h3>${html(entry.title)}</h3>
+    <p class="record-meta">${html(entry.kind)} · ${html(entry.date)}</p>
+    ${documentImage(entry.image)}
+    <p>${html(entry.note)}</p>
+    <p><a href="${sourcePath(entry.source)}">بطاقة المصدر</a> · <a href="${placePath(entry.place)}">بطاقة المكان</a></p>
+  </article>`;
+}
+
+page("memory.html", "ذاكرة المدينة", "خرائط وصور مرخّصة وشهادات منشورة عن التل ومنين وجوارهما.", `
+  ${heading("ذاكرة المدينة", "تصفّح صور الأماكن والخرائط والشهادات، مع تاريخ كل مادة وموضعها وحقوق عرضها.")}
+  <nav class="memory-links" aria-label="داخل ذاكرة المدينة">
+    <a href="#map-compare">الخرائط عبر الزمن</a><a href="#photographs">الصور</a><a href="#oral-history">الشهادات</a>
+  </nav>
+  <section class="period" id="map-compare">
+    <div class="section-heading"><h2>الخرائط عبر الزمن</h2><a href="explore.html">افتح الخريطة التفاعلية</a></div>
+    <p class="memory-note">يعرض رسم ١٩١٩ مواضع في محيط دمشق، بينما يبرز رسم ٢٠١٣ نطاق منطقة التل إداريًا. تختلف زاوية العرض والمقياس في الرسمين. تساعد المقارنة على قراءة ما اختار كل رسّام إظهاره.</p>
+    <div class="compare-grid">${memory.visuals.filter(entry => entry.kind.includes("خريطة")).map(memoryCard).join("")}</div>
+  </section>
+  <section class="period" id="photographs">
+    <div class="section-heading"><h2>الصور</h2></div>
+    <div class="memory-photos">${memory.visuals.filter(entry => entry.kind === "صورة فوتوغرافية").map(memoryCard).join("")}</div>
+  </section>
+  <section class="period" id="oral-history">
+    <div class="section-heading"><h2>الشهادات</h2></div>
+    ${memory.testimonies.map(entry => `<article class="reading testimony" id="${entry.id}">
+      <h3>${html(entry.title)}</h3><p>${html(entry.summary)}</p>
+      <dl class="source-facts"><div><dt>تاريخ نشر الشهادة</dt><dd>${html(entry.published)}</dd></div>
+      <div><dt>زمن الواقعة كما ترويها الشهادة</dt><dd>${html(entry.recalled)}</dd></div></dl>
+      <p>${html(entry.access)}</p>
+      <ul class="citations">
+        <li><a href="${sourcePath(entry.source)}">بطاقة الشهادة وكيفية الرجوع إليها</a></li>
+        <li><a href="${articlePath(entry.article)}">قراءة مادة الشهادة</a></li>
+        <li><a href="${placePath(entry.place)}">المكان المرتبط</a></li>
+      </ul>
+    </article>`).join("")}
+  </section>`);
 
 function compareColumn(entry) {
   const source = sourcesById.get(entry.source);
@@ -344,6 +391,9 @@ for (const place of places) {
       ${entities.some(entity => entity.places.includes(place.id))
         ? `<h2>أعلام وعائلات</h2>${entityLinks(entities.filter(entity => entity.places.includes(place.id)))}` : ""}
       <h2>مصادر القراءة</h2>${citations(place.sources)}
+      ${[...memory.visuals, ...memory.testimonies].some(entry => entry.place === place.id) ? `<h2>ذاكرة المكان</h2>
+        <ul class="citations">${[...memory.visuals, ...memory.testimonies].filter(entry => entry.place === place.id).map(entry =>
+          `<li><a href="memory.html#${entry.id}">${html(entry.title)}</a></li>`).join("")}</ul>` : ""}
     </div>`);
 }
 
@@ -375,16 +425,24 @@ page("index.html", siteName, "موسوعة تاريخية موثّقة عن مد
     <section><div class="section-heading"><h2>قيد التحقيق</h2><a href="questions.html">الأسئلة المفتوحة</a></div>
       ${list(questions.slice(0, 2), questionPath)}
     </section>
-  </div>`, { search: true });
+  </div>
+  <section class="period memory-home"><div class="section-heading"><h2>ذاكرة المدينة</h2><a href="memory.html">الصور والخرائط والشهادات</a></div>
+    <div class="compare-grid">${memory.visuals.filter(entry => entry.id === "ain-manin-photo").map(entry =>
+      `<figure class="historical-image"><a href="memory.html#${entry.id}" aria-label="${html(entry.title)}"><img loading="lazy" width="${entry.image.width}" height="${entry.image.height}" src="${entry.image.path}" alt="${html(entry.image.alt)}"></a>
+      <figcaption>${html(entry.image.credit)} <a href="${html(entry.image.licenseUrl)}">الترخيص</a></figcaption></figure>`).join("")}
+      <div><h3><a href="memory.html#ain-manin-photo">مشهد من عين منين</a></h3>
+      <p>صورة من الجوار، مرفقة ببطاقة المصدر وتاريخ الإتاحة، مع خرائط وقراءات تساعد على فهم تاريخ المكان.</p></div>
+    </div>
+  </section>`, { search: true });
 
 page("articles.html", "الموسوعة", "مقالات أرشيف التل بحسب الحقبة والموضوع مع إحالات إلى مصادرها.", `
-  ${heading("الموسوعة", "اقرأ عن المدينة وابحث في المقالات وبطاقات المصادر والأسئلة المفتوحة.")}
+  ${heading("الموسوعة", "اقرأ عن المدينة وابحث في المقالات والأماكن والوثائق والشهادات والأسئلة المفتوحة.")}
   <form class="search-box directory-search" role="search" action="articles.html" method="get">
     <label for="archive-search">ابحث بالاسم أو الموضوع</label>
     <div><input type="search" id="archive-search" name="q" placeholder="ابحث عن التل أو تل منين"><button>بحث</button></div>
   </form>
   <div id="search-filters" class="timeline-filters" hidden>
-    <label>نوع المادة<select id="search-kind"><option value="">كل المواد</option>${["المقالات","الأماكن","الأحداث","الأعلام","العائلات","المصادر","الوثائق","قيد التحقيق"].map(name => `<option>${name}</option>`).join("")}</select></label>
+    <label>نوع المادة<select id="search-kind"><option value="">كل المواد</option>${["المقالات","الأماكن","الأحداث","الأعلام","العائلات","المصادر","الوثائق","الصور والخرائط","الشهادات","قيد التحقيق"].map(name => `<option>${name}</option>`).join("")}</select></label>
     <label>الفترة<select id="search-period"><option value="">كل الفترات</option>${periods.map(period => `<option value="${period.id}">${html(period.name)}</option>`).join("")}</select></label>
     <label>المكان<select id="search-place"><option value="">جميع الأماكن</option>${places.map(place => `<option value="${place.id}">${html(place.name)}</option>`).join("")}</select></label>
     <button id="clear-search" class="map-event" type="button">امسح البحث والمرشّحات</button>
@@ -411,6 +469,7 @@ page("method.html", "عن الأرشيف", "منهج البحث والتوثيق
     <section><h2>نطاق المدينة والجوار</h2><p>تُقرأ الأسماء بحسب استعمالها في كل مصدر. «التل» قد تدل على المدينة أو ناحية أو منطقة. تُذكر منين وغيرها من المواضع المجاورة حين توضّح الشواهد صلتها بتاريخ المدينة. صيغة «تل منين» مدرجة للبحث ولها سؤال مخصص في قسم التحقيق.</p></section>
     <section><h2>الحقوق وخصوصية الأفراد</h2><p>نعرض المواد التي تسمح شروطها بالعرض ونحيل إلى الجهة الحافظة عندما يكون الأصل مقيّدًا. تُراجع الروايات والأسماء بعناية، وتُميّز الإشارات المحتملة من العلاقات الموثقة.</p></section>
     <section><h2>دفعة الإطلاق</h2><p>تشمل الدفعة الأولى مقالات عن أسماء المواضع والتعداد والخدمات وذكر منين في كتب البلدان ومراسلات الإغاثة. يستمر البحث في الحقب والمصادر التي تظهر في <a href="questions.html">قيد التحقيق</a>.</p></section>
+    <section><h2>تطوّر الأرشيف</h2><p>توسعت الموسوعة لتضمّ <a href="explore.html">الخريطة والخط الزمني</a> و<a href="people.html">الأعلام والعائلات</a> و<a href="library.html">مكتبة الوثائق</a> و<a href="memory.html">ذاكرة المدينة</a>. تزداد التغطية عبر الإصدارات مع فحص مصادر جديدة.</p></section>
   </article>`);
 
 for (const article of articles) {
@@ -481,6 +540,10 @@ const searchRecords = [
       places: places.filter(place => place.sources.includes(entry.source) || place.articles.some(id => related.some(article => article.id === id))).map(place => place.id),
       keywords: `${entry.collection} ${source.year} ${source.locator}` };
   }),
+  ...memory.visuals.map(entry => ({ path: `memory.html#${entry.id}`, title: entry.title, text: entry.note, group: "الصور والخرائط",
+    periods: [entry.id === "district-2013" ? "recent" : "modern"], places: [entry.place], keywords: `${entry.kind} ${entry.date}` })),
+  ...memory.testimonies.map(entry => ({ path: `memory.html#${entry.id}`, title: entry.title, text: entry.summary, group: "الشهادات",
+    periods: ["recent"], places: [entry.place], keywords: `${entry.published} ${entry.recalled}` })),
 ];
 files.set("search-index.json", JSON.stringify(searchRecords));
 files.set("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>

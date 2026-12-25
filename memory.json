@@ -1,0 +1,37 @@
+{
+  "visuals": [
+    {
+      "id":"damascus-1919","title":"دمشق ومحيطها في طبعة ١٩١٩","date":"١٩١٩، تاريخ النشر",
+      "source":"damascus-map-1919","place":"manin","kind":"خريطة تاريخية",
+      "note":"تظهر منين وحلبون ومعربا في الجانب الشمالي من الخريطة. يساعد المقياس المطبوع على فهم نطاقها الإقليمي.",
+      "image":{"path":"map-damascus-1919.gif","alt":"خريطة مطبوعة بالأبيض والأسود لدمشق وجوارها، تظهر منين وحلبون ومعربا شمال المدينة","width":900,"height":673,"credit":"مركز Florida Center for Instructional Technology، جامعة جنوب فلوريدا. الصورة من مجموعة Roy Winkelman.","creditUrl":"https://etc.usf.edu/maps","licenseUrl":"https://etc.usf.edu/maps/license/license.htm"}
+    },
+    {
+      "id":"district-2013","title":"منطقة التل على خريطة ريف دمشق","date":"٢٠١٣، تاريخ رفع الرسم إلى ويكيميديا",
+      "source":"district-map-commons","place":"al-tal","kind":"خريطة إدارية",
+      "note":"يبرز اللون الأصفر نطاق منطقة التل داخل محافظة ريف دمشق كما رسمه المؤلف. يُقرأ الرسم على مستوى المنطقة، وتحتاج معرفة حدود المدينة أو تغيّرها إلى خرائط أخرى.",
+      "image":{"path":"map-al-tal-district.png","alt":"رسم لمحافظة ريف دمشق باللون الأخضر وتظهر منطقة التل باللون الأصفر","width":970,"height":556,"credit":"Mazenms، Al-Tall District.png، ويكيميديا كومنز، CC BY-SA 3.0. النسخة المعروضة مطابقة للملف الأصلي.","creditUrl":"https://commons.wikimedia.org/wiki/File:Al-Tall_District.png","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"}
+    },
+    {
+      "id":"ain-manin-architecture","title":"الدرج الصخري في عين منين","date":"١٩٩٩، بحسب فهرسة الصورة",
+      "source":"sha-ain-manin","place":"manin","kind":"صورة فوتوغرافية",
+      "note":"تظهر درجات حجرية ومدخل منحوت تعلوه زخارف. تضع بطاقة الأرشيف المشهد ضمن مجمّع ديني من الفترة الرومانية.",
+      "image":{"path":"ain-manin-heiske.png","alt":"درج صخري ومدخل منحوت تعلوه زخارف في عين منين","width":2000,"height":1334,"credit":"© Peter Heiske، أرشيف التراث السوري، CC-BY-NC-ND. الصورة معروضة دون تعديل.","creditUrl":"https://syrian-heritage.org/ain-manin-treppe-und-eingang-in-zwei-hallen-eines-romischen-religiosen-gebaudekomplexes/","licenseUrl":"https://syrian-heritage.org/ain-manin-treppe-und-eingang-in-zwei-hallen-eines-romischen-religiosen-gebaudekomplexes/"}
+    },
+    {
+      "id":"ain-manin-photo","title":"مشهد من عين منين","date":"١٨ تموز ٢٠٠٩، تاريخ الرفع الأصلي",
+      "source":"ain-manin-commons","place":"manin","kind":"صورة فوتوغرافية",
+      "note":"تظهر في الصورة أبنية وغطاء نباتي وسفح صخري. يحمل الملف عنوان «عين منين». تاريخ الالتقاط غير محدد في البطاقة.",
+      "image":{"path":"ain-manin-sedra.jpg","alt":"أبنية وراء أشجار خضراء أسفل سفح صخري في عين منين","width":640,"height":480,"credit":"sedra، عين منين، Panoramio عبر ويكيميديا كومنز، CC BY 3.0. النسخة المعروضة مطابقة للملف الأصلي.","creditUrl":"https://commons.wikimedia.org/wiki/File:%D8%B9%D9%8A%D9%86_%D9%85%D9%86%D9%8A%D9%86_-_panoramio.jpg","licenseUrl":"https://creativecommons.org/licenses/by/3.0/"}
+    }
+  ],
+  "testimonies": [
+    {
+      "id":"upholstery-in-al-tal","title":"حرفة المفروشات تنتقل من سقبا إلى التل",
+      "source":"sy24-craftsman","article":"craftsman-in-al-tal","place":"al-tal","published":"٢٠٢٥، تاريخ نشر المقابلة الصحفية",
+      "recalled":"٢٠١٣، سنة انتقال الحرفي إلى التل كما وردت في الشهادة",
+      "summary":"يروي حرفي عُرف بأبي جمال انتقاله من سقبا إلى التل، واستمراره في صناعة المفروشات وترميمها. توثّق الشهادة خبرة فردية مع النزوح والعمل وإعادة تأسيس الورشة.",
+      "access":"ملخّص محرر لمقابلة صحفية منشورة. يمكن قراءة المقابلة عند الجهة الناشرة."
+    }
+  ]
+}
