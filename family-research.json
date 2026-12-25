@@ -449,6 +449,26 @@
         "gap": "الهامش هو موضع التصريح بالأخوة. يلزم سجل أو ترجمة مستقلة تعيد ذكرها لتأييد العلاقة، وتحتاج صلات فروع اللقب الأخرى إلى شواهد خاصة.",
         "question": "faraj-harna-records"
       }
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يُفرد الاسم في هامش غياب الأسماء عن الوثائق التي راجعها المؤلف.",
+      "refs": [
+        "alawi-review"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، هامش أسماء حرنة"
+          }
+        ],
+        "gap": "تثبت التراجم مواضع لشخصيات من القرن العشرين. يُبحث في سجلات التعليم والأوقاف عن أقدم موضع مؤرّخ للاسم مع حرنة.",
+        "question": "faraj-harna-records"
+      }
     }
   ],
   "family-035": [
@@ -1207,6 +1227,32 @@
         "family-dictionary",
         "family-blog"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "تضع القائمة درويش بعد الخولي وقبل دكو.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "يحتاج ربط فرع درويش المعاصر بحامل اسم في الحجة إلى لقب كامل وقرينة موطن، لأن درويش يأتي اسمًا ولقبًا في المصادر.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-310": [
@@ -1663,6 +1709,32 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يرد معتوق في الذيل، بين مصطفى ومعنية.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "تتكرر معتوق في قوائم التل والمشاع. يُطلب اسم الفرد الكامل والموضع المحدد في الحجة قبل ربط معتوق حرنة برأس مجموعة أو بفرع من التل.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-104": [
@@ -1806,6 +1878,32 @@
         "alawi-review",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يختم النجار نفاحة قائمة الأسماء.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "تحفظ الصيغة المركبة كوحدة في البحث. صورة الحجة قد توضح إذا كان النجار حرفة أو لقبًا وكيف يرتبط بلفظ نفاحة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-101": [
@@ -1839,6 +1937,32 @@
         "family-dictionary",
         "commons-1940"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "تظهر حمودة بعد الحقولي في صدر القائمة.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "صيغة حمودة قد تكون اسمًا للفرد. يُطلب اسم الأب وعبارة النسبة إلى حرنة لتمييزه من ورود اللفظ في أخبار التل الأخرى.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-157": [
@@ -2930,6 +3054,32 @@
         "khouli-misraba",
         "representation-1994"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يأتي الخولي بعد الخوجا وقبل درويش.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "تحفظ المقابلة موضع الاسم مستقلًا عن الخوجا. تُبحث حجة باسم شخص ونسبته إلى القرية وموضع الانتقال إن وجد.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-300": [
@@ -3111,6 +3261,46 @@
         "alawi-review",
         "salhani-speech"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يذكر الهامش الصالحاني ضمن أسماء لم يعثر عليها المؤلف في الوثائق التي راجعها.",
+      "refs": [
+        "alawi-review"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، هامش أسماء حرنة"
+          }
+        ],
+        "gap": "توثق بطاقة معاصرة ورود الصالحاني مع حرنة. وتتطلب أقدم صلة بالبلدة وثيقة مستقلة مؤرخة تسبق الشاهد المعاصر.",
+        "question": "harna-family-registers"
+      }
+    },
+    {
+      "section": "places",
+      "id": "salhani-harna-testimony",
+      "text": "تفهرس الذاكرة السورية كلمة أُلقيت باسم عائلات حرنة في مناسبة تخص رنكوس، وتعين اسم المتحدث عمار الصالحاني.",
+      "refs": [
+        "salhani-speech"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "salhani-speech",
+            "type": "catalogue",
+            "locator": "عنوان بطاقة الكلمة وفهرستها"
+          }
+        ],
+        "gap": "تدل البطاقة على تداول الاسم في صلة بحرنة. تبقى التواريخ الفردية ورسم الفروع والعلاقة بأي اسم عثماني موضوع بحث.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-264": [
@@ -3121,6 +3311,26 @@
         "alawi-review",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يضع الهامش شلة بين قوسين إلى جوار مسعود.",
+      "refs": [
+        "alawi-review"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، هامش أسماء حرنة"
+          }
+        ],
+        "gap": "الاقتران بين الرسمين من صياغة الهامش. تُبحث وثيقة تعرف هل يدل شلة على كنية أو فرع وتربطه صراحة باسم مسعود في حرنة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-265": [
@@ -3131,6 +3341,26 @@
         "alawi-review",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يختم الهادي الأسماء الأربعة الواردة في الهامش.",
+      "refs": [
+        "alawi-review"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، هامش أسماء حرنة"
+          }
+        ],
+        "gap": "يُطلب شاهد مؤرخ يحمل لقب الأسرة وموضعها، لأن الهادي يستعمل اسمًا أو نسبة في مصادر مختلفة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-017": [
@@ -3496,6 +3726,32 @@
         "alawi-review",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "تذكر القائمة عبلة بين عبد الغني وعلوطة.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "تُقابل الصيغة من نص القرية قبل مقارنتها بالاسم الشخصي عبلة في التراجم. وتُبحث قرينة أخرى على توقيت استعماله لقبًا في حرنة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-249": [
@@ -3506,6 +3762,32 @@
         "alawi-review",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "تسجل القائمة الصيفي بعد صخنة وقبل عبد الغني.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "يفيد تاريخ الحجة واسم الأب في معرفة أقدم حضور. وإذا ظهر لقب مماثل في التل أو موضع آخر، تُتبع قرينة الفرع والموطن.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-256": [
@@ -3516,6 +3798,32 @@
         "alawi-review",
         "commons-1940"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يأتي المجر بعد قشم وقبل المحروق.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "يلزم نص يميّز الموضع المسمى في أوصاف الأرض من ورود المجر اسمًا عائليًا في قائمة حرنة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-103": [
@@ -6131,6 +6439,32 @@
         "town-families",
         "damascus-archive-directory"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يفتتح أبو حسن الأسماء المنقولة لقائمة حرنة.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "يفيد موضع الكنية في صلب الحجة في التمييز بين كنية فرد وشهرة عائلة. تُبحث صيغة أبي حسن أيضًا عند المقابلة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-239": [
@@ -6142,6 +6476,32 @@
         "town-families",
         "damascus-court-guide"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "ترد البعنة بعد أبي حسن وقبل التر.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "يُحفظ ضبط الرسم المنقول. وأي صلة بموضع جغرافي مشابه تحتاج إلى وثيقة تصف قدوم صاحب الاسم إلى حرنة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-240": [
@@ -6153,6 +6513,32 @@
         "town-families",
         "damascus-court-guide"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يرد التر بعد البعنة وقبل الحقولي.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "لقصر الرسم، تبدأ المقابلة من صورة السطر مع الأسماء المحيطة به، ثم يُبحث عن قراءة تتفق مع لقب أو كنية في حرنة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-241": [
@@ -6164,6 +6550,32 @@
         "town-families",
         "damascus-court-guide"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "ترد الحقولي بين التر وحمودة.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "تُفحص صورة الاسم بالمصدر واللقب الكامل لتعيين رسم الحاء والنسبة وتاريخ أول استعمال في قرية حرنة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-242": [
@@ -6175,6 +6587,32 @@
         "town-families",
         "damascus-court-guide"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يأتي الخوجا قبل الخولي في قائمة حرنة.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "التمييز بين الرسمين يتطلب صورة الحجة. ويُقرأ السياق لمعرفة استعمال الخوجا شهرة أو صفة للشخص.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-244": [
@@ -6186,6 +6624,32 @@
         "town-families",
         "damascus-court-guide"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يضع العرض دكو بين درويش والسمرا.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "توضح صفحة الكتاب رسم الدال والكاف واسم صاحب الاسم. تحتاج رواية الفروع أو الضبط الصوتي إلى قرينة محلية أخرى.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-245": [
@@ -6197,6 +6661,32 @@
         "town-families",
         "damascus-court-guide"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "ترد السمرا بعد دكو وقبل سيف الدين.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "يبدأ البحث بالرسم كما نُقل، مع اختبار السمراء في مصادر حرنة التي تعين الشخص والموطن. صورة قيد مؤرخ قد تحسم رسم الألف والهمزة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-246": [
@@ -6208,6 +6698,32 @@
         "town-families",
         "damascus-court-guide"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يرد تركيب سيف الدين بين السمرا وشاكر.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "يُقرأ موقع التركيب في الاسم الكامل لتمييز اسم الفرد من اللقب العائلي. تُطلب الوثيقة التي سمّى المؤلف فيها حامل الاسم.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-247": [
@@ -6219,6 +6735,32 @@
         "town-families",
         "commons-1940"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يضع العرض شاكر بين سيف الدين وصخنة.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "يظهر شاكر أيضًا في أسماء أفراد المشاع، ويختلف عنه تركيب أبو شاكر. يحتاج الربط إلى نص يصرح بأن الاسم نفسه لأسرة في حرنة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-248": [
@@ -6230,6 +6772,32 @@
         "town-families",
         "damascus-court-guide"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "ترد صخنة بالصاد بين شاكر والصيفي.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "يحفظ الفهرس الرسم المنقول. لاختيار قراءة سخنة أو صخنة يُرجع إلى أصل الصورة ويُفحص وصف المكان في الحجة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-250": [
@@ -6241,6 +6809,32 @@
         "town-families",
         "commons-1940"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يقع تركيب عبد الغني بين الصيفي وعبلة.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "يأتي عبد الغني اسمًا في قوائم المشاع أيضًا. يحتاج تعيينه لقب أسرة إلى نص في سجل حرنة حيث ترد الصيغة الكاملة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-252": [
@@ -6252,6 +6846,32 @@
         "town-families",
         "damascus-court-guide"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يأتي علوطة بين عبلة وعلي.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "صورة المصدر تحدد رسم النهاية وموضع الذكر. وتحتاج أي رواية عن موطن أسبق إلى قيد يربطه بحرنة صراحة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-253": [
@@ -6263,6 +6883,32 @@
         "town-families",
         "commons-1940"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "تورد القائمة علي بين علوطة والفقيه.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "كثرة علي في أسماء الأشخاص تجعل الحجة الكاملة مطلوبة لتعيين الاسم العائلي. وجود اسم علي في سلسلة نسب أخرى قرينة غير كافية.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-254": [
@@ -6274,6 +6920,32 @@
         "town-families",
         "damascus-court-guide"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "تضع القائمة الفقيه قبل قشم.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "تعيّن صياغة الحجة ما إذا كان الفقيه لقبًا متوارثًا أو وصفًا لصاحب وظيفة. يُبحث عن تكرار موثّق في جيلين لتمييزهما.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-255": [
@@ -6285,6 +6957,32 @@
         "town-families",
         "damascus-court-guide"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يظهر قشم بين الفقيه والمجر.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "الحروف المتقاربة في الكتابة تحتاج إلى أصل مقروء. ووجود موضع جغرافي باسم مطابق لا يثبت موطن الأسرة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-257": [
@@ -6296,6 +6994,32 @@
         "town-families",
         "damascus-court-guide"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "تضع القائمة المحروق بين المجر ومروة.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "اللفظ قد يظهر في سياق وصف مكان أو شخص. يفيد اسم القرية وصيغة اللقب في استبعاد الشواهد غير المتصلة.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-258": [
@@ -6307,6 +7031,32 @@
         "town-families",
         "damascus-court-guide"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يَرِد رسم مروة قبل مصطفى في القائمة.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "يُبحث عن استعماله في تعريف الشخص والأسرة في قرية حرنة. الاسم الشخصي المتشابه في مصادر أخرى يحتاج شاهدًا يربطه بالموضع.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-259": [
@@ -6318,6 +7068,32 @@
         "town-families",
         "commons-1940"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "تضع القائمة مصطفى بين مروة ومعتوق.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "يكثر الاسم في السلاسل الشخصية. وتحتاج دلالته لقبًا للأسرة في حرنة إلى ترتيب الاسم في أصل الحجة وقرينة تتصل بالمكان.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-260": [
@@ -6329,6 +7105,32 @@
         "town-families",
         "damascus-court-guide"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يأتي معنية بعد معتوق وقبل الموناوي.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "تحتاج الحروف وضبط الياء إلى مقابلة الصفحة الأصلية قبل وصل الرسم بنسبة عائلية في إقليم آخر.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-261": [
@@ -6340,6 +7142,32 @@
         "town-families",
         "damascus-court-guide"
       ]
+    },
+    {
+      "section": "history",
+      "id": "harna-name",
+      "text": "يرد الموناوي قبل آخر القائمة.",
+      "refs": [
+        "alawi-review",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "فصل العائلات، القائمة الأساسية لحرنة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "فقرة حرنة، القائمة المعاد نقلها عن دراسة العلاوي"
+          }
+        ],
+        "gap": "يبدأ البحث من الواو والألف في الرسم المنقول. وإذا ظهرت كتابة أخرى يُطلب شاهد يعرف المكان وتاريخ استعمالها.",
+        "question": "harna-family-registers"
+      }
     }
   ],
   "family-269": [
