@@ -5,7 +5,9 @@
   const placeFilter = byId("event-place");
   const periodFilter = byId("event-period");
   const topicFilter = byId("event-topic");
-  const filterControls = [placeFilter, periodFilter, topicFilter];
+  const axisFilter = byId("event-axis"), precisionFilter = byId("event-precision");
+  const filterPairs = [["place", placeFilter], ["period", periodFilter], ["topic", topicFilter], ["axis",axisFilter], ["precision",precisionFilter]];
+  const filterControls = filterPairs.map(([,field])=>field);
   const status = byId("timeline-status");
   const showMap = byId("show-map");
   const fitMap = byId("fit-map");
@@ -33,7 +35,7 @@
 
   function setSelection() {
     const ids = new URLSearchParams();
-    for (const [name, filter] of [["place", placeFilter], ["period", periodFilter], ["topic", topicFilter]]) {
+    for (const [name, filter] of filterPairs) {
       if (filter.value) ids.set(name, filter.value);
     }
     const url = new URL(location.href);
@@ -49,7 +51,9 @@
       const eventPlaces = event.dataset.places.split(" ").filter(Boolean);
       const matchesPlace = !placeFilter.value || (placeFilter.value === "regional"
         ? !eventPlaces.length : eventPlaces.includes(placeFilter.value));
-      const matches = matchesPlace && (!periodFilter.value || event.dataset.period === periodFilter.value)
+      const matches = matchesPlace && (!periodFilter.value || event.dataset.periods.split(" ").includes(periodFilter.value))
+        && (!axisFilter.value || event.dataset.axis === axisFilter.value)
+        && (!precisionFilter.value || event.dataset.precision === precisionFilter.value)
         && (!topicFilter.value || event.dataset.topic === topicFilter.value);
       event.hidden = !matches;
       if (matches) count++;
@@ -92,6 +96,7 @@
       placeFilter.value = id;
       filterEvents({ focus: true });
     });
+    button.hidden=!events.some(e=>e.dataset.places.split(" ").includes(id));
     popup.append(heading, document.createElement("br"), card, document.createElement("br"), button);
     return popup;
   }
@@ -154,6 +159,15 @@
   byId("map-choices").hidden = false;
   byId("timeline-filters").hidden = false;
   status.hidden = false;
+  const reset = byId("reset-timeline");
+  reset.hidden = false;
+  reset.onclick = () => {
+    for (const f of filterControls) f.value="";
+    history.replaceState(history.state,"",location.pathname+location.search);
+    map?.closePopup();
+    if (map) map.setView(home,14,{animate:false});
+    filterEvents({focus:true});
+  };
   for (const [id, place] of places) {
     const locate = place.chip.querySelector(".locate");
     if (locate) {
@@ -212,7 +226,7 @@
   input.oninput = area.onchange = filterDirectory;
 
   const params = new URLSearchParams(location.hash.slice(1));
-  for (const [name, filter] of [["place", placeFilter], ["period", periodFilter], ["topic", topicFilter]]) {
+  for (const [name, filter] of filterPairs) {
     if ([...filter.options].some(option => option.value === params.get(name))) filter.value = params.get(name);
   }
   input.value=initial?.text||"";

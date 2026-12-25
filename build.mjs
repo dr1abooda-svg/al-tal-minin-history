@@ -40,6 +40,7 @@ const documentPath = id => `document-${id}.html`;
 const periodsById = new Map(periods.map(period => [period.id, period]));
 const sourcesById = new Map(sources.map(source => [source.id, source]));
 
+const precisionNames = {day:"يوم محدد",month:"شهر",year:"سنة",range:"فترة",approx:"تقدير",disputed:"تاريخ مختلف عليه"};
 function validateContent() {
   for (const group of [axes, articles, sources, questions, periods, places, events, entities, memory.visuals, memory.testimonies]) {
     assert.equal(new Set(group.map(entry => entry.id)).size, group.length, "Duplicate record ID");
@@ -91,7 +92,9 @@ function validateContent() {
   }
   for (const event of events) {
     assert.ok(Number.isFinite(event.sort) && event.date && event.where, event.id);
-    assert.ok(periodsById.has(event.period), event.id);
+    assert.ok(periodsById.has(event.period) && byAxis.has(event.axis) && Object.hasOwn(precisionNames,event.precision),event.id);
+    assert.ok(event.precision !== "range" || Number.isInteger(event.until) && event.until >= Math.floor(event.sort), event.id);
+    assert.ok(event.precision !== "day" || /^\d{4}-\d{2}-\d{2}$/.test(event.iso) && new Date(event.iso).toISOString().startsWith(event.iso),event.id);
     assert.ok(sourcesById.has(event.source), event.id);
     for (const id of event.places) assert.ok(places.some(item => item.id === id), id);
     if (event.article) assert.ok(articles.some(item => item.id === event.article), event.article);
@@ -360,16 +363,17 @@ for (const entity of entities) {
 
 function eventCards(items) {
   return items.map(event => `<article class="event" id="event-${event.id}" data-places="${html(event.places.join(" "))}"
-    data-period="${html(event.period)}" data-topic="${html(event.topic)}">
-    <p class="event-date">${html(event.date)}</p>
+    data-periods="${(event.periods||[event.period]).join(" ")}" data-axis="${event.axis}" data-precision="${event.precision}" data-period="${html(event.period)}" data-topic="${html(event.topic)}">
+    <p class="event-date">${event.iso ? `<time datetime="${event.iso}">${html(event.date)}</time>` : html(event.date)} · ${precisionNames[event.precision]}</p>
+    <span>${html(byAxis.get(event.axis).title)}</span>
     <h3>${html(event.title)}</h3><p>${html(event.description)}</p>
     <p class="record-meta">${html(event.where)} · ${html(event.topic)}</p>
     <ul class="citations">
-      <li><a href="${sourcePath(event.source)}">${html(sourcesById.get(event.source).title)}</a></li>
+      <li>تاريخ الشاهد · ${html(sourcesById.get(event.source).year)}<br><a href="${sourcePath(event.source)}">${html(sourcesById.get(event.source).title)}</a></li>
       ${event.article ? `<li><a href="${articlePath(event.article)}">اقرأ المقال</a></li>` : ""}
       ${event.question ? `<li><a href="${questionPath(event.question)}">تابع التحقيق</a></li>` : ""}
     </ul>
-    ${event.places.length ? `<button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>` : ""}
+    ${event.places.some(id=>places.find(p=>p.id===id)?.lat != null) ? `<button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>` : ""}
   </article>`).join("");
 }
 
@@ -401,11 +405,15 @@ page("explore.html", "الخريطة والخط الزمني", "استكشف م�
   </section>
   <section class="timeline" aria-labelledby="timeline-heading">
     <div class="section-heading"><h2 id="timeline-heading">الخط الزمني</h2></div>
+    <p>تُرتّب الفترات بحسب بدايتها والتقديرات في موضعها التقريبي. راجع تاريخ الشاهد أسفل كل واقعة. اختر مرشّحًا أو اجمع بين أكثر من واحد.</p>
+    <button type="button" id="reset-timeline" class="map-event" hidden>أظهر كل الأحداث</button>
     <div id="timeline-filters" class="timeline-filters" hidden>
       <label>المكان<select id="event-place"><option value="">جميع المواضع</option>${places.map(place =>
         `<option value="${place.id}">${html(place.name)}</option>`).join("")}<option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
       <label>الفترة<select id="event-period"><option value="">كل الفترات</option>${periods.map(period =>
         `<option value="${period.id}">${html(period.name)}</option>`).join("")}</select></label>
+      <label>المحور<select id="event-axis"><option value="">كل المحاور</option>${axes.filter(a=>events.some(e=>e.axis===a.id)).map(a=>`<option value="${a.id}">${html(a.title)}</option>`).join("")}</select></label>
+      <label>دقّة التاريخ<select id="event-precision"><option value="">كل التواريخ</option>${Object.entries(precisionNames).map(([id,v])=>`<option value="${id}">${v}</option>`).join("")}</select></label>
       <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option>${[...new Set(events.map(e => e.topic))].map(topic =>
         `<option>${html(topic)}</option>`).join("")}</select></label>
     </div>
@@ -564,6 +572,7 @@ for (const article of articles) {
           <div class="proof"><span>الشواهد</span>${citations(section.refs, `${article.id}-${section.id}`)}</div></section>`).join("")}
         ${question ? `<p class="research-link">قيد التحقيق · <a href="${questionPath(question.id)}">${html(question.title)}</a></p>` : ""}
         ${entities.some(entity => entity.articles.includes(article.id)) ? `<h2>أعلام وعائلات</h2>${entityLinks(entities.filter(entity => entity.articles.includes(article.id)))}` : ""}
+        ${events.some(e=>e.article===article.id) ? `<h2>في الخط الزمني</h2><ul>${orderedEvents.filter(e=>e.article===article.id).map(e=>`<li><a href="explore.html#event-${e.id}">${html(e.date)} · ${html(e.title)}</a></li>`).join("")}</ul>` : ""}
         <h2>ملفات متصلة</h2>${list(article.related.map(id => byArticle.get(id)), articlePath)}
       </article>
     </div>`);
@@ -621,7 +630,7 @@ const searchRecords = [
     group: entry.type === "شخص" ? "الأعلام" : "العائلات", periods: [entry.period], places: entry.places,
     keywords: entry.aliases.join(" ") })),
   ...events.map(entry => ({ path: `explore.html#event-${entry.id}`, title: entry.title, text: entry.description,
-    group: "الأحداث", periods: [entry.period], places: entry.places, keywords: `${entry.date} ${entry.topic} ${entry.where}` })),
+    group: "الأحداث", periods: entry.periods || [entry.period], places: entry.places, keywords: `${entry.date} ${entry.topic} ${entry.where} ${sourcesById.get(entry.source).year} ${precisionNames[entry.precision]}` })),
   ...documents.map(entry => {
     const related = articles.filter(article => article.sections.some(section => section.refs.includes(entry.source)));
     const source = sourcesById.get(entry.source);
@@ -650,7 +659,8 @@ for (const record of searchRecords) {
   for (const id of linked.flatMap(x => x.articles)) axes.add(byArticle.get(id).axis);
   const event = events.find(e => record.path === `explore.html#event-${e.id}`);
   const memoryItem = [...memory.visuals, ...memory.testimonies].find(m => record.path === `memory.html#${m.id}`);
-  const ref = event?.source || memoryItem?.source;
+  if (event) axes.add(event.axis);
+  const ref = memoryItem?.source;
   if (ref) for (const axis of relatedAxes.get(sourcePath(ref)) || []) axes.add(axis);
   record.axes = [...axes];
 }
