@@ -531,7 +531,7 @@ page("families.html","فهرس عائلات التل وحرنة","الأسماء
     <a href="question-family-links.html">ما الذي يثبت اتصال فرعين؟</a></section>
     <section><h2>من دفاتر المشاع إلى الذاكرة</h2>
       <p>يبدأ العدّ من صف سنجاب وينتهي بقداح. تختلف مجاميع الجدول المنسوب إلى ١٩٤٠. أوردنا أرقام الصفوف لتسهيل المراجعة، ولا تمثّل عدد أفراد الأسر اليوم.</p>
-      <a href="document-town-families.html">راجع فروق الحساب</a> · <a href="article-household-counts.html">أثر الزواج في العدّ</a>
+      <a href="document-town-families.html">راجع فروق الحساب</a> · <a href="article-household-counts.html">أثر الزواج في العدّ</a> · <a href="document-commons-1940.html">كيف حُسبت حصص الأرباع؟</a> · <a href="question-court-originals.html">البحث عن أصول الحجج</a>
     </section>
   </div>
   <details class="family-help"><summary>المصادر وحدود التغطية</summary>
