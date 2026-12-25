@@ -592,7 +592,7 @@ for (const family of families) {
   const indexLink = "families.html#" + family.id;
   const refs = [...new Set([...family.evidence.map(e => e.source), ...(familyResearch[family.id] || []).flatMap(n => n.refs)])];
   const periodNote = recorded
-    ? "قراءات موثّقة من المراجع التي تتناول هذا الاسم."
+    ? "قراءات للشواهد المتاحة وما يلزم للتحقق من تاريخ الاسم وفروعه وأماكن وروده."
     : "مواضع ورود الاسم في القوائم والشواهد المتاحة.";
   page(familyPath(family.id), family.name + " · عائلات التل وحرنة", description, `
     <div class="breadcrumbs"><a href="families.html">عائلات التل وحرنة</a><span>${html(family.name)}</span></div>
