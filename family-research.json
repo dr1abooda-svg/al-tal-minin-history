@@ -1160,6 +1160,27 @@
         "brighash-memo",
         "breighish-house"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-138",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين بريغش والغالي.",
+      "relatedFamily": "family-138",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل بريغش، فقرة القرابة"
+          }
+        ],
+        "gap": "تكرر صياغة القرابة في قوائم متقاربة. ووجود تراجم لبريغش يساعد على تعيين أجيال بعينها، لكن توسيع السلسلة إلى الغالي يتطلب سندًا عائليًا مستقلاً.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-100": [
@@ -1356,6 +1377,90 @@
         "family-blog"
       ],
       "profile": "imam-khatib"
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-001",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين اسميطة والخطيب.",
+      "relatedFamily": "family-001",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الخطيب، فقرة القرابة"
+          }
+        ],
+        "gap": "يضم مدخل الخطيب اسميطة إلى أسماء عدة. يلزم تعيين الجد المشترك أولًا، ثم ضبط فرق الرسم بين اسميطة وسميطة في الوثائق الفردية.",
+        "question": "kinship-type"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-149",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين الخطيب وكريز.",
+      "relatedFamily": "family-149",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الخطيب، فقرة القرابة"
+          }
+        ],
+        "gap": "يسجل مدخل كريز صلات إضافية بمصمص واسميطة. تُفحص كل علاقة في قيد منفرد لتعيين الجد أو موطن الفرع، ولا تنتقل الصلة تلقائيًا عبر طرف ثالث.",
+        "question": "kinship-type"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-166",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين الخطيب ومصمص.",
+      "relatedFamily": "family-166",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الخطيب، فقرة القرابة"
+          }
+        ],
+        "gap": "ينسب مدخل الخطيب عمومة مع مصمص، فيما يذكر مدخل كريز عمومة مع مصمص أيضًا. لا تعيّن الصياغتان جدًّا واحدًا للعلاقات.",
+        "question": "kinship-type"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-185",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين الخطيب ووفا.",
+      "relatedFamily": "family-185",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الخطيب، فقرة القرابة"
+          }
+        ],
+        "gap": "يحفظ المعجم الرسم وفا في قائمته. وقبل جمعه مع وفاء أو لقب مشابه يُطلب شاهد يذكر صاحبه وصيغة القرابة في التل.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-020": [
@@ -2046,6 +2151,81 @@
         "erth-saleh",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-061",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين دخان وصالح.",
+      "relatedFamily": "family-061",
+      "refs": [
+        "family-dictionary",
+        "erth-saleh"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل صالح، فقرة القرابة"
+          },
+          {
+            "source": "erth-saleh",
+            "type": "contextual",
+            "locator": "اللقاء الثاني، ٧:٣٩–٨:٤١؛ سياق حكاية صالح ودخان"
+          }
+        ],
+        "gap": "يذكر اللقاء صلة دخان بصالح مع الشيخ صالح العداس. ويحتاج التحقق إلى الاسم الكامل للشيخ في حجة وذِكر ابن أو حفيد يصل الجيلين.",
+        "question": "kinship-type"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-067",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين دعبول وصالح.",
+      "relatedFamily": "family-067",
+      "refs": [
+        "family-dictionary",
+        "erth-saleh"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل صالح، فقرة القرابة"
+          },
+          {
+            "source": "erth-saleh",
+            "type": "contextual",
+            "locator": "اللقاء الثاني، ٧:٣٩–٨:٤١؛ سياق حكاية صالح ودعبول"
+          }
+        ],
+        "gap": "يربط اللقاء دعبول بصالح ودخان في سرد محلي. يلزم أن يحمل سجل مؤرخ لقب دعبول مع صيغة الأب والجد قبل رسم السلسلة.",
+        "question": "kinship-type"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-158",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين صالح ولولو.",
+      "relatedFamily": "family-158",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل صالح، فقرة القرابة"
+          }
+        ],
+        "gap": "يدرج المعجم لولو مع دعبول ودخان. يحتاج كل مدخل شاهدًا خاصًا، فالحديث عن بعض أقارب صالح لا يحسم صلة بقية الأسماء.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-048": [
@@ -2533,6 +2713,27 @@
         "gap": "رأس مجموعة المشاع يحمل محمد شمو معتوق. هذا موضع لاجتماع الرسمين، ويحتاج إثبات صلة الفرع إلى سند يربطه بوالده أو بأحد الأجيال.",
         "question": "family-branch-records"
       }
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-309",
+      "text": "يذكر تاريخ العائلات والسكان قرابة عامة بين معتوق والزيبق.",
+      "relatedFamily": "family-309",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "فقرة الهجرة من التل، التعليق على القرابات"
+          }
+        ],
+        "gap": "يربط نص السكان الزيبق بمعتوق بصيغة عامة. يظل نوع القرابة والوجهة وتاريخ الانتقال قيد البحث، ويحتاج وصل أي زيـبق في بلد آخر إلى دليل باسم الفرع وموطنه.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-104": [
@@ -2685,6 +2886,27 @@
         "alawi-review",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-130",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين دلة وعاشور.",
+      "relatedFamily": "family-130",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل دلة، فقرة القرابة"
+          }
+        ],
+        "gap": "يذكر وصف إرث الاسمين بين موضوعات منفصلة. يظل الخبر المحدد عن العمومة صادرًا من المعجم، ويحتاج إلى قيد يعرف الجد المشترك.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-016": [
@@ -2980,6 +3202,27 @@
         "gap": "المعجم يصرح بالفرع، بينما يذكر نص السكان خبر خروج من التل. يلزم شاهد يعيّن الجيل والقرابة، ويحتاج تحديد الهجرة إلى تاريخ ووجهة.",
         "question": "kawais-branch"
       }
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-031",
+      "text": "يذكر معجم عائلات التل قرابة عامة بين التارة وهلال.",
+      "relatedFamily": "family-031",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل هلال، فقرة القرابة"
+          }
+        ],
+        "gap": "يستعمل المعجم لفظ القرابة دون تعيين عمومة أو مصاهرة. تُبحث وثيقة تُحدد طبيعة هذه الصلة قبل تعيين الجيل أو ربطها بخبر القدوم من الشوف.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-031": [
@@ -2991,6 +3234,27 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-184",
+      "text": "يذكر معجم عائلات التل قرابة عامة بين التارة وهلال.",
+      "relatedFamily": "family-184",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل هلال، فقرة القرابة"
+          }
+        ],
+        "gap": "يستعمل المعجم لفظ القرابة دون تعيين عمومة أو مصاهرة. تُبحث وثيقة تُحدد طبيعة هذه الصلة قبل تعيين الجيل أو ربطها بخبر القدوم من الشوف.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-045": [
@@ -3042,6 +3306,69 @@
       "refs": [
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-001",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين اسميطة وكريز.",
+      "relatedFamily": "family-001",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل كريز، فقرة القرابة"
+          }
+        ],
+        "gap": "يربط مدخل كريز اسميطة بكريز ومصمص. يحتاج وصل هذا الخبر بمدخل الخطيب إلى سلسلة أجيال؛ اجتماع الأسماء في قائمتين لا يعيّنها.",
+        "question": "kinship-type"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-055",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين الخطيب وكريز.",
+      "relatedFamily": "family-055",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الخطيب، فقرة القرابة"
+          }
+        ],
+        "gap": "يسجل مدخل كريز صلات إضافية بمصمص واسميطة. تُفحص كل علاقة في قيد منفرد لتعيين الجد أو موطن الفرع، ولا تنتقل الصلة تلقائيًا عبر طرف ثالث.",
+        "question": "kinship-type"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-166",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين كريز ومصمص.",
+      "relatedFamily": "family-166",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل كريز، فقرة القرابة"
+          }
+        ],
+        "gap": "تُقرأ صيغة العمومة في مدخل كريز. ويُطلب اسم الطرفين وطبقة الجيل في حجة مؤرخة قبل ربط تاريخ القدوم بالقرابة.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-141": [
@@ -3052,6 +3379,33 @@
         "family-dictionary",
         "family-blog"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-027",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين بلبل وفرحات.",
+      "relatedFamily": "family-027",
+      "refs": [
+        "family-dictionary",
+        "commons-1940"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل فرحات، فقرة القرابة"
+          },
+          {
+            "source": "commons-1940",
+            "type": "contextual",
+            "locator": "القسم المسند إلى أحمد النعيمي؛ ورود الاسمين في وصف القسم"
+          }
+        ],
+        "gap": "تظهر الأسماء في قسم النعيمي كما ينقل دفتر المشاع. يثبت ذلك ورود الاسمين في قسم واحد، ويُطلب شاهد يُعيّن الجد الذي تفترضه العمومة.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-163": [
@@ -3072,6 +3426,27 @@
         "family-dictionary",
         "family-blog"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-019",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين بريغش والغالي.",
+      "relatedFamily": "family-019",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل بريغش، فقرة القرابة"
+          }
+        ],
+        "gap": "تكرر صياغة القرابة في قوائم متقاربة. ووجود تراجم لبريغش يساعد على تعيين أجيال بعينها، لكن توسيع السلسلة إلى الغالي يتطلب سندًا عائليًا مستقلاً.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-067": [
@@ -3091,6 +3466,33 @@
         "erth-saleh",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-110",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين دعبول وصالح.",
+      "relatedFamily": "family-110",
+      "refs": [
+        "family-dictionary",
+        "erth-saleh"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل صالح، فقرة القرابة"
+          },
+          {
+            "source": "erth-saleh",
+            "type": "contextual",
+            "locator": "اللقاء الثاني، ٧:٣٩–٨:٤١؛ سياق حكاية صالح ودعبول"
+          }
+        ],
+        "gap": "يربط اللقاء دعبول بصالح ودخان في سرد محلي. يلزم أن يحمل سجل مؤرخ لقب دعبول مع صيغة الأب والجد قبل رسم السلسلة.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-061": [
@@ -3110,6 +3512,33 @@
         "erth-saleh",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-110",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين دخان وصالح.",
+      "relatedFamily": "family-110",
+      "refs": [
+        "family-dictionary",
+        "erth-saleh"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل صالح، فقرة القرابة"
+          },
+          {
+            "source": "erth-saleh",
+            "type": "contextual",
+            "locator": "اللقاء الثاني، ٧:٣٩–٨:٤١؛ سياق حكاية صالح ودخان"
+          }
+        ],
+        "gap": "يذكر اللقاء صلة دخان بصالح مع الشيخ صالح العداس. ويحتاج التحقق إلى الاسم الكامل للشيخ في حجة وذِكر ابن أو حفيد يصل الجيلين.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-158": [
@@ -3121,6 +3550,27 @@
         "town-families",
         "erth-may"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-110",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين صالح ولولو.",
+      "relatedFamily": "family-110",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل صالح، فقرة القرابة"
+          }
+        ],
+        "gap": "يدرج المعجم لولو مع دعبول ودخان. يحتاج كل مدخل شاهدًا خاصًا، فالحديث عن بعض أقارب صالح لا يحسم صلة بقية الأسماء.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-096": [
@@ -3319,6 +3769,27 @@
         "alawi-review",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-070",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين دلة وعاشور.",
+      "relatedFamily": "family-070",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل دلة، فقرة القرابة"
+          }
+        ],
+        "gap": "يذكر وصف إرث الاسمين بين موضوعات منفصلة. يظل الخبر المحدد عن العمومة صادرًا من المعجم، ويحتاج إلى قيد يعرف الجد المشترك.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-193": [
@@ -3600,6 +4071,27 @@
         "family-blog",
         "family-index"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-124",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين البج وعزيزة.",
+      "relatedFamily": "family-124",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل البج، فقرة القرابة"
+          }
+        ],
+        "gap": "تُضبط صيغة البج أولًا مع التباس الرسم نج. ويحتاج تثبيت العمومة إلى وثيقة تجمع شخصين من الفرعين مع بيان الجد المشترك.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-028": [
@@ -3809,6 +4301,48 @@
         "family-blog",
         "family-index"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-069",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين الدالي وعزيز.",
+      "relatedFamily": "family-069",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل عزيز، فقرة القرابة"
+          }
+        ],
+        "gap": "ترد الدالي ضمن الأقارب في مدخل عزيز. يلزم أصل يربط الدالي باسم أحد أجداد عزيز قبل وصل فرع بالحكاية المتعلقة بالقدوم من تونس.",
+        "question": "kinship-type"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-146",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين عزيز وقهوجي.",
+      "relatedFamily": "family-146",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل عزيز، فقرة القرابة"
+          }
+        ],
+        "gap": "تُقرأ النسبة إلى عزيز في المدخل الذي يذكر قهوجي والدالي. عزيزة رسم مستقل في الفهرس. يلزم قيد يوضح جهة اتصال قهوجي بالفرع المعني.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-133": [
@@ -4917,6 +5451,48 @@
         "town-families",
         "family-index"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-055",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين اسميطة والخطيب.",
+      "relatedFamily": "family-055",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الخطيب، فقرة القرابة"
+          }
+        ],
+        "gap": "يضم مدخل الخطيب اسميطة إلى أسماء عدة. يلزم تعيين الجد المشترك أولًا، ثم ضبط فرق الرسم بين اسميطة وسميطة في الوثائق الفردية.",
+        "question": "kinship-type"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-149",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين اسميطة وكريز.",
+      "relatedFamily": "family-149",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل كريز، فقرة القرابة"
+          }
+        ],
+        "gap": "يربط مدخل كريز اسميطة بكريز ومصمص. يحتاج وصل هذا الخبر بمدخل الخطيب إلى سلسلة أجيال؛ اجتماع الأسماء في قائمتين لا يعيّنها.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-211": [
@@ -5564,6 +6140,33 @@
         "family-dictionary",
         "family-blog"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-141",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين بلبل وفرحات.",
+      "relatedFamily": "family-141",
+      "refs": [
+        "family-dictionary",
+        "commons-1940"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل فرحات، فقرة القرابة"
+          },
+          {
+            "source": "commons-1940",
+            "type": "contextual",
+            "locator": "القسم المسند إلى أحمد النعيمي؛ ورود الاسمين في وصف القسم"
+          }
+        ],
+        "gap": "تظهر الأسماء في قسم النعيمي كما ينقل دفتر المشاع. يثبت ذلك ورود الاسمين في قسم واحد، ويُطلب شاهد يُعيّن الجد الذي تفترضه العمومة.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-030": [
@@ -5924,6 +6527,27 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-132",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين الدالي وعزيز.",
+      "relatedFamily": "family-132",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل عزيز، فقرة القرابة"
+          }
+        ],
+        "gap": "ترد الدالي ضمن الأقارب في مدخل عزيز. يلزم أصل يربط الدالي باسم أحد أجداد عزيز قبل وصل فرع بالحكاية المتعلقة بالقدوم من تونس.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-072": [
@@ -6304,6 +6928,27 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-023",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين البج وعزيزة.",
+      "relatedFamily": "family-023",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل البج، فقرة القرابة"
+          }
+        ],
+        "gap": "تُضبط صيغة البج أولًا مع التباس الرسم نج. ويحتاج تثبيت العمومة إلى وثيقة تجمع شخصين من الفرعين مع بيان الجد المشترك.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-126": [
@@ -6466,6 +7111,27 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-132",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين عزيز وقهوجي.",
+      "relatedFamily": "family-132",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل عزيز، فقرة القرابة"
+          }
+        ],
+        "gap": "تُقرأ النسبة إلى عزيز في المدخل الذي يذكر قهوجي والدالي. عزيزة رسم مستقل في الفهرس. يلزم قيد يوضح جهة اتصال قهوجي بالفرع المعني.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-150": [
@@ -6569,6 +7235,48 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-055",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين الخطيب ومصمص.",
+      "relatedFamily": "family-055",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الخطيب، فقرة القرابة"
+          }
+        ],
+        "gap": "ينسب مدخل الخطيب عمومة مع مصمص، فيما يذكر مدخل كريز عمومة مع مصمص أيضًا. لا تعيّن الصياغتان جدًّا واحدًا للعلاقات.",
+        "question": "kinship-type"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-149",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين كريز ومصمص.",
+      "relatedFamily": "family-149",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل كريز، فقرة القرابة"
+          }
+        ],
+        "gap": "تُقرأ صيغة العمومة في مدخل كريز. ويُطلب اسم الطرفين وطبقة الجيل في حجة مؤرخة قبل ربط تاريخ القدوم بالقرابة.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-174": [
@@ -6671,6 +7379,27 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-055",
+      "text": "يصف معجم عائلات التل الصلة بصيغة العمومة بين الخطيب ووفا.",
+      "relatedFamily": "family-055",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الخطيب، فقرة القرابة"
+          }
+        ],
+        "gap": "يحفظ المعجم الرسم وفا في قائمته. وقبل جمعه مع وفاء أو لقب مشابه يُطلب شاهد يذكر صاحبه وصيغة القرابة في التل.",
+        "question": "kinship-type"
+      }
     }
   ],
   "family-186": [
@@ -9259,6 +9988,27 @@
       "refs": [
         "town-families"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "kin-to-171",
+      "text": "يذكر تاريخ العائلات والسكان قرابة عامة بين معتوق والزيبق.",
+      "relatedFamily": "family-171",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "فقرة الهجرة من التل، التعليق على القرابات"
+          }
+        ],
+        "gap": "يربط نص السكان الزيبق بمعتوق بصيغة عامة. يظل نوع القرابة والوجهة وتاريخ الانتقال قيد البحث، ويحتاج وصل أي زيـبق في بلد آخر إلى دليل باسم الفرع وموطنه.",
+        "question": "kinship-type"
+      }
     }
   ]
 }
