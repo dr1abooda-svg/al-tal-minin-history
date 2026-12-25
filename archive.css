@@ -199,3 +199,14 @@ summary { cursor: pointer; }
   .masthead nav a { min-block-size: 2.6rem; }
   h1 { overflow-wrap: anywhere; }
 }
+
+.saved,.profile-filter {margin-block:1rem 1.4rem;border:1px solid var(--rule);background:var(--surface);padding:.85rem 1rem;border-radius:.5rem}
+.saved summary,.axis-grid summary{cursor:pointer;font-weight:bold;color:var(--teal)}
+.saved[open] summary{margin-block-end:.6rem}
+.save-actions:not([hidden]),.profile-filter:not([hidden]),#saved-items li{display:flex;gap:.7rem 1rem;flex-wrap:wrap;align-items:center}
+.save-actions{margin-block:0 1.4rem}
+.save-actions [aria-pressed=true]{color:white;background:var(--teal)}
+.save-actions span,.saved p{color:var(--muted);font-size:.94rem}
+#saved-items li{justify-content:space-between}
+#saved-items .record-title{flex:1 1 14rem}
+.profile-filter input{background:var(--paper);color:var(--ink);font:inherit;border:1px solid #839c8c;padding:.35rem;min-width:0;flex:1 1 13rem}

@@ -1,93 +1,34 @@
 [
-  {
-    "id": "muhammad-rizqallah-al-manini",
-    "type": "شخص",
-    "name": "محمد بن رزق الله المنيني",
-    "aliases": [
-      "محمد بن رزق الله بن عبيد الله",
-      "ابن أبي عمرو الأسود المنيني",
-      "أبو بكر المنيني"
-    ],
-    "period": "medieval",
-    "summary": "إمام ومقرئ في منين، يختلف شهر وفاته سنة ٤٢٦ هـ بين رواية الحنّائي في تاريخ دمشق والنص الوارد عند ياقوت.",
-    "refs": [
-      "yaqut-manin",
-      "ibn-asakir",
-      "ansab"
-    ],
-    "places": [
-      "manin"
-    ],
-    "relation": "تصفه مادّة المعجم بإمام أهل القرية.",
-    "articles": [
-      "manin-in-yakut",
-      "reader-manini",
-      "reading-circles"
-    ],
-    "events": [
-      "manin-reader"
-    ],
-    "links": [
-      {
-        "to": "abd-al-aziz-al-kinani",
-        "label": "روى عنه ونُقل عنه تأريخ وفاته",
-        "source": "yaqut-manin"
-      }
-    ]
-  },
-  {
-    "id": "abd-al-aziz-al-kinani",
-    "type": "شخص",
-    "name": "عبد العزيز الكناني",
-    "aliases": [
-      "عبد العزيز الكِناني",
-      "الكناني"
-    ],
-    "period": "medieval",
-    "summary": "يرد في معجم البلدان ضمن الرواة عن المقرئ المنيني. ينقل ياقوت عنه تأريخ وفاة المقرئ وتولّيه الإمامة في منين.",
-    "refs": [
-      "yaqut-manin"
-    ],
-    "places": [
-      "manin"
-    ],
-    "relation": "صلة رواية في مادّة القرية. مكان إقامة الراوي لا يستفاد من هذه الإحالة وحدها.",
-    "articles": [
-      "manin-in-yakut"
-    ],
-    "events": [
-      "manin-reader"
-    ],
-    "links": [
-      {
-        "to": "muhammad-rizqallah-al-manini",
-        "label": "روى عن المقرئ المنيني",
-        "source": "yaqut-manin"
-      }
-    ]
-  },
-  {
-    "id": "jamous-family",
-    "type": "عائلة",
-    "name": "آل جاموس",
-    "aliases": [
-      "عائلة جاموس",
-      "جاموس",
-      "Jamous"
-    ],
-    "period": "recent",
-    "summary": "تربط عائلة آل جاموس جذورها بالتل في موقعها الإلكتروني. هذه بطاقة لإحالة منشورة باسم العائلة. يبقى تحقيق تفاصيل النسب والأجيال مرهونًا بوثائق إضافية.",
-    "refs": [
-      "family-site"
-    ],
-    "places": [
-      "al-tal"
-    ],
-    "relation": "ترتبط الأسرة بالتل بحسب التعريف المنشور في موقعها.",
-    "articles": [
-      "reading-names"
-    ],
-    "events": [],
-    "links": []
-  }
+  {"id":"muhammad-rizqallah-al-manini","type":"شخص","name":"محمد بن رزق الله المنيني","aliases":["محمد بن رزق الله بن عبيد الله","ابن أبي عمرو الأسود المنيني","أبو بكر المنيني"],"period":"medieval","summary":"إمام ومقرئ في منين، يختلف شهر وفاته سنة ٤٢٦ هـ بين رواية الحنّائي في تاريخ دمشق والنص الوارد عند ياقوت.","refs":["yaqut-manin","ibn-asakir","ansab"],"places":["manin"],"relation":"تصفه مادّة المعجم بإمام أهل القرية.","articles":["manin-in-yakut","reader-manini","reading-circles"],"events":["manin-reader"],"links":[{"to":"abd-al-aziz-al-kinani","label":"روى عنه ونُقل عنه تأريخ وفاته","source":"yaqut-manin"}]},
+  {"id":"abd-al-aziz-al-kinani","type":"شخص","name":"عبد العزيز الكناني","aliases":["عبد العزيز الكِناني","الكناني"],"period":"medieval","summary":"يرد في معجم البلدان ضمن الرواة عن المقرئ المنيني. ينقل ياقوت عنه تأريخ وفاة المقرئ وتولّيه الإمامة في منين.","refs":["yaqut-manin"],"places":["manin"],"relation":"صلة رواية في مادّة القرية. مكان إقامة الراوي لا يستفاد من هذه الإحالة وحدها.","articles":["manin-in-yakut"],"events":["manin-reader"],"links":[{"to":"muhammad-rizqallah-al-manini","label":"روى عن المقرئ المنيني","source":"yaqut-manin"}]},
+  {"id":"jamous-family","type":"عائلة","name":"آل جاموس","aliases":["عائلة جاموس","جاموس","Jamous"],"period":"recent","summary":"تربط عائلة آل جاموس جذورها بالتل في موقعها الإلكتروني. هذه بطاقة لإحالة منشورة باسم العائلة. يبقى تحقيق تفاصيل النسب والأجيال مرهونًا بوثائق إضافية.","refs":["family-site","commons-1940"],"places":["al-tal"],"relation":"ترتبط الأسرة بالتل بحسب التعريف المنشور في موقعها.","articles":["reading-names","jamous-memory"],"events":[],"links":[]},
+  {"id":"shihab-manini","name":"أحمد بن علي المنيني","type":"شخص","aliases":["شهاب الدين المنيني","أحمد بن علي بن عمر بن صالح"],"period":"ottoman","summary":"يجعل فهرس المؤلفين منين موضع ميلاد شهاب الدين أحمد المنيني، ودمشق موضع نشأته ووفاته. ويتوزع إنتاجه في الفهرس بين التاريخ وفضائل الشام واللغة.","refs":["ahmad-manini","fath-wahbi"],"places":["manin"],"relation":"وُلد في منين ونشأ في دمشق.","articles":["ahmad-manini","fath-manuscripts"],"events":["manini-born"],"roles":[{"label":"التأليف","detail":"صاحب شرح تاريخ العتبي.","source":"ahmad-manini"}],"links":[]},
+  {"id":"qadi-manini","name":"محمد بن أحمد بن إسماعيل المنيني","type":"شخص","aliases":["محمد بن أحمد المنيني"],"period":"ottoman","summary":"تورد ترجمة عالم دمشق محمد بن أحمد بن إسماعيل سلسلة نسب تلتقي باسم الشهاب المنيني المولود في منين. وتفصّل انتقال عمله من التدريس إلى القضاء في دمشق.","refs":["mufti-manini","ahmad-manini"],"places":["manin"],"relation":"ترد منين في سيرة الجد.","articles":["mufti-damascus"],"events":[],"roles":[{"label":"القضاء والتعليم","detail":"تدرّج في التدريس والقضاء بدمشق.","source":"mufti-manini"}],"links":[{"to":"shihab-manini","label":"يلتقي تسلسل الأسماء في ترجمته باسم الشهاب المنيني","source":"mufti-manini"}]},
+  {"id":"tamim-yusuf","name":"تميم بن الشيخ يوسف بن بساطة","type":"شخص","aliases":["الشيخ تميم","تميم بن يوسف"],"period":"ottoman","summary":"ينقل عرض كتاب التل اسم تميم بن الشيخ يوسف بن بساطة من وثيقة تحمل الرقم ٢٥٦ في السجل الخامس. تكشف المقارنة بين تنظيم الكتاب ومعجم العائلات مقدار ما يمكن معرفته عن صاحب الاسم.","refs":["alawi-review","family-dictionary"],"places":["al-tal"],"relation":"نُشر ذكره في عرض وثائق التل.","articles":["tamim-basata"],"events":["tamim-record"],"roles":[{"label":"السجل الخامس","detail":"حمل لقب الشيخ في النقل عن المحاكم.","source":"alawi-review"}],"links":[]},
+  {"id":"kuchuk-shaykh","name":"محمد بن حسن السوادي","type":"شخص","aliases":["كوجك شيخ","محمد السوادي"],"period":"ottoman","summary":"يربط عرض سجل مؤرّخ بسنة ١١٤١ هـ بين محمد بن حسن السوادي ولقب كوجك شيخ. يظهر اسم كوجك في الترتيب الهجائي المحلي وفي الحديث عن السوادي معًا.","refs":["alawi-review","family-blog"],"places":["al-tal"],"relation":"وثيقة التل في عرض دراسة العلاوي.","articles":["kuchuk-suwadi"],"events":["kuchuk-name"],"roles":[{"label":"محاكم دمشق","detail":"شهرة مقيّدة بجوار الاسم في السجل ٦٣.","source":"alawi-review"}],"links":[]},
+  {"id":"abubakr-ahmar","name":"أبو بكر الأحمر","type":"شخص","aliases":["الأحمر"],"period":"ottoman","summary":"يرجع الصواف أقدم ذكر اطلع عليه للأسرة في وثائق التل إلى أبي بكر الأحمر في سنة ٩٩٣ هـ. تقرّب الرواية المحلية زمن القدوم إلى القرن السادس عشر.","refs":["ahmar-house","family-dictionary","family-blog"],"places":["al-tal"],"relation":"تؤرخ الترجمة وجوده في أخبار البلدة.","articles":["ahmar-first"],"events":["ahmar-record"],"roles":[{"label":"وثائق المحاكم","detail":"ورود في النقل عن وثائق التل.","source":"ahmar-house"}],"links":[]},
+  {"id":"ali-water","name":"علي بن أحمد الأحمر","type":"شخص","aliases":["الأحمر"],"period":"ottoman","summary":"تضع ترجمة الأسرة عالمًا ومالك أرض من التل بين أصحاب اتفاق للسقاية. وتظهر أسماء القرى الأربع نفسها بعد زمن في وصف نظام الأدوار.","refs":["ahmar-house"],"places":["al-tal"],"relation":"زراعة التل وحقوق السقاية.","articles":["ali-water-pact"],"events":[],"roles":[{"label":"السقاية","detail":"يذكره الصواف بين أصحاب اتفاق الماء.","source":"ahmar-house"}],"links":[]},
+  {"id":"ahmad-teacher","name":"أحمد بن علي بن علي الأحمر","type":"شخص","aliases":["أحمد الأحمر","الشيخ أحمد الأحمر"],"period":"ottoman","summary":"يجعل الصواف التل موضع ولادة أحمد الأحمر في القرن التاسع عشر، ثم يصف تعلّمه في دمشق وعمله في قطنا. يحمل هامش الترجمة روايات مختلفة لوفاته.","refs":["ahmar-house"],"places":["al-tal"],"relation":"تنصّ الترجمة على ولادته بالتل.","articles":["ahmad-ahmar"],"events":["ahmar-born"],"roles":[{"label":"مدرسة الخيّاطين","detail":"درس في دمشق وعمل إمامًا في قطنا.","source":"ahmar-house"}],"links":[{"to":"abdullatif-teacher","label":"والد عبد اللطيف ومن أساتذته","source":"ahmar-house"}]},
+  {"id":"abdullatif-teacher","name":"عبد اللطيف الأحمر","type":"شخص","aliases":["الأحمر"],"period":"modern","summary":"يربط تاريخ الأسرة الشيخ عبد اللطيف بأبيه المولود في التل وبتدريس الجامع الكبير في داريا. وتنقل ذاكرة علي الشربجي مشهدًا من تعليم الصغار في كتّابه.","refs":["ahmar-house","sharbaji-memory"],"places":["al-tal"],"relation":"صلة البلدة من خلال والده.","articles":["latif-daraya"],"events":[],"roles":[{"label":"جامع داريا الكبير","detail":"الإمامة والتعليم في داريا.","source":"ahmar-house"}],"links":[{"to":"ahmad-teacher","label":"تلقّى العلم عن أبيه","source":"ahmar-house"},{"to":"said-watch","label":"كفل أخاه سعيدًا","source":"ahmar-house"}]},
+  {"id":"said-watch","name":"سعيد الأحمر","type":"شخص","aliases":["الساعاتي"],"period":"modern","summary":"انتقل سعيد من التعلم برعاية أخيه إلى الدراسة في القاهرة ثم التدريس في حرستا ودمشق. بقي عمله في سوق المسكية جزءًا بارزًا في ذاكرة متدرّب عنده.","refs":["ahmar-house","arnout-talk"],"places":["al-tal"],"relation":"يصفه الأرناؤوط بأنه من التل.","articles":["said-ahmar","arnaout-apprentice"],"events":[],"roles":[{"label":"الأزهر","detail":"دراسة في القاهرة ثم تدريس في دمشق وحرستا.","source":"ahmar-house"}],"links":[{"to":"arnout-student","label":"أستاذه في دكّان الساعات","source":"arnout-talk"},{"to":"abdullatif-teacher","label":"نشأ في كنف أخيه","source":"ahmar-house"}]},
+  {"id":"arnout-student","name":"عبد القادر الأرناؤوط","type":"شخص","aliases":["عبد القادر الأرنؤوط"],"period":"modern","summary":"في جواب عن بداية طلبه للعلم يروي الأرناؤوط لقاءه بسعيد الأحمر، الساعاتي الذي يصفه بأنه من التل. تحولت التلمذة في الرواية إلى طريق للتعليم.","refs":["arnout-talk"],"places":["al-tal"],"relation":"يروي ذكراه عن معلّمه من التل.","articles":["arnaout-apprentice"],"events":[],"roles":[{"label":"دكان الساعات","detail":"تدرب في المسكية بدمشق.","source":"arnout-talk"}],"links":[{"to":"said-watch","label":"تدرّب عند سعيد الأحمر","source":"arnout-talk"}]},
+  {"id":"ahmad-sculptor","name":"أحمد أحمد الأحمر","type":"شخص","aliases":["أحمد الأحمر"],"period":"modern","summary":"يذكر المعجم المحلي عبد النبي برغلة وأحمد أحمد الأحمر مع النحت، ويُفرد الرسم والشعر باسمين آخرين. تعيد هذه الأسماء الحرفة إلى أشخاص تُطلب آثارهم بدل الاكتفاء بالحديث عن أهل البلدة إجمالًا.","refs":["family-dictionary","family-blog"],"places":["al-tal"],"relation":"تذكره قائمة شخصيات التل.","articles":["ahmar-workshop"],"events":[],"roles":[{"label":"النحت","detail":"تعيّنه مادة الأحمر بين النحاتين.","source":"family-dictionary"}],"links":[]},
+  {"id":"ahmad-doctor","name":"أحمد الأحمر","type":"شخص","aliases":["الدكتور أحمد الأحمر"],"period":"modern","summary":"يرد أحمد الأحمر بصفة الطبيب في قائمتي العائلات. اتخذنا المهنة قرينة بحث لتمييز المدخل عن النحّات وأصحاب الاسم الأطول.","refs":["family-blog","family-dictionary"],"places":["al-tal"],"relation":"يرد في قائمة محلية إلى جانب أسماء مشابهة.","articles":["ahmar-workshop"],"events":[],"roles":[{"label":"الطب","detail":"تصفه مدوّنة الأسر بالطبيب دون تحديد اختصاصه.","source":"family-blog"}],"links":[]},
+  {"id":"barghala","name":"عبد النبي برغلة","type":"شخص","aliases":["برغلة"],"period":"modern","summary":"يذكر المعجم المحلي عبد النبي برغلة وأحمد أحمد الأحمر مع النحت، ويُفرد الرسم والشعر باسمين آخرين. تعيد هذه الأسماء الحرفة إلى أشخاص تُطلب آثارهم بدل الاكتفاء بالحديث عن أهل البلدة إجمالًا.","refs":["family-dictionary"],"places":["al-tal"],"relation":"مذكور في مدخل محلي عن أسرة الأحمر.","articles":["ahmar-workshop"],"events":[],"roles":[{"label":"النحت","detail":"من النحّاتين في معجم العائلات.","source":"family-dictionary"}],"links":[]},
+  {"id":"breighish","name":"محمد حسن بريغش","type":"شخص","aliases":["محمد حسن بن علي بريغش","بريغش"],"period":"modern","summary":"يعرّف الكاتب بنفسه في الحوار باسم محمد حسن بن علي بريغش من التل، مواليد ١٩٤٢. ويضيف جابر قميحة تفاصيل عن دراسته وعمله قبل انتقاله إلى السعودية.","refs":["brighash-talk","brighash-memo","child-biblio","musab-biblio","diwan-biblio"],"places":["al-tal","riyadh"],"relation":"من مواليد التل، وتضع سيرته وفاته في الرياض.","articles":["brighash-schools","brighash-abroad","brighash-musab","brighash-child","brighash-diwan"],"events":["breighish-born","breighish-abroad","breighish-death"],"roles":[{"label":"تعليم البنات","detail":"العمل في تطوير المناهج في السعودية.","source":"brighash-talk"}],"links":[]},
+  {"id":"dardar-family","name":"آل دردر","type":"عائلة","aliases":["دردر"],"period":"ottoman","summary":"تتجاور دردر ودرويش في معجم الأسر تحت حرف الدال. يسلك الخبر الأول طريقًا من منين، والثاني من الدريج. وفي الصياغة الأحدث صارت للروايتين خانتان متشابهتان للتاريخ.","refs":["family-dictionary","family-blog","commons-1940"],"places":["al-tal","manin"],"relation":"تظهر أسماء باللقب في كشف مشاع التل.","articles":["dardar-and-darwish"],"events":[],"roles":[{"label":"الرواية العائلية","detail":"تتصل الرواية بمنين في القرن التاسع عشر.","source":"family-dictionary"}],"links":[]},
+  {"id":"sinjab-engineer","name":"كامل سنجاب","type":"شخص","aliases":["سنجاب"],"period":"modern","summary":"تضع روايتان محليتان كامل سنجاب في أول سلسلة المهندسين بالمدينة. ويظهر لقب سنجاب في كشف الأرض بوظيفة مختلفة تساعد على فهم الأسماء المركبة فيه.","refs":["family-dictionary","family-blog"],"places":["al-tal"],"relation":"سنة التخرج غير معيّنة في الخبر.","articles":["sinjab-professions"],"events":[],"roles":[{"label":"الهندسة","detail":"ينسب المعجم إليه الريادة في البلدة.","source":"family-dictionary"}],"links":[]},
+  {"id":"saleh-printer","name":"عبد الرحمن صالح","type":"شخص","aliases":["عبدالرحمن صالح"],"period":"modern","summary":"يسمّي معجم العائلات عبد الرحمن في حديثه عن أول مطبعة في التل. نقلت المدونة العبارة في سياق قريب جدًّا، بما فيه تعاقب اسمين في نهاية السطر.","refs":["family-dictionary","family-blog"],"places":["al-tal"],"relation":"يُبحث عن أثر مطبوع في التل.","articles":["saleh-print"],"events":[],"roles":[{"label":"طباعة","detail":"المعجم يقرن اسمه بأول مطبعة.","source":"family-dictionary"}],"links":[]},
+  {"id":"jandal","name":"نذير جندل","type":"شخص","aliases":["جندل"],"period":"modern","summary":"تحفظ قوائم الأسر ثلاثة أسماء ترتبط كل منها بوسيط مختلف. وتتيح إعادة ترتيبها بحسب الصنعة قراءة سجلّ فنّي صغير مبعثر بين الجيم والحاء والزاي.","refs":["family-blog","family-dictionary"],"places":["al-tal"],"relation":"أدرجه المعجم ضمن أعلام عائلات التل.","articles":["artisans-signatures"],"events":[],"roles":[{"label":"الخط العربي","detail":"تعيّنه بطاقة جندل بالخطاط.","source":"family-blog"}],"links":[]},
+  {"id":"zaraa","name":"زكريا الزرع","type":"شخص","aliases":["الزرع"],"period":"modern","summary":"تحفظ قوائم الأسر ثلاثة أسماء ترتبط كل منها بوسيط مختلف. وتتيح إعادة ترتيبها بحسب الصنعة قراءة سجلّ فنّي صغير مبعثر بين الجيم والحاء والزاي.","refs":["family-blog","family-dictionary"],"places":["al-tal"],"relation":"من الأسماء الواردة في باب الزاي في عائلات التل.","articles":["artisans-signatures"],"events":[],"roles":[{"label":"التصوير","detail":"تذكره المدونة مع مهنته.","source":"family-blog"}],"links":[]},
+  {"id":"halibi","name":"منصور الحليبي","type":"شخص","aliases":["الحليبي"],"period":"modern","summary":"تحفظ قوائم الأسر ثلاثة أسماء ترتبط كل منها بوسيط مختلف. وتتيح إعادة ترتيبها بحسب الصنعة قراءة سجلّ فنّي صغير مبعثر بين الجيم والحاء والزاي.","refs":["family-blog","family-dictionary"],"places":["al-tal"],"relation":"من أصحاب الحرف المذكورين في قوائم أسر التل.","articles":["artisans-signatures"],"events":[],"roles":[{"label":"النحت","detail":"تورد المدونة اسمه الكامل.","source":"family-blog"}],"links":[]},
+  {"id":"suwadi-builder","name":"أحمد أحمد السوادي","type":"شخص","aliases":["السوادي"],"period":"modern","summary":"ترتبط التل بعمران الرياض في ذكريات الطنطاوي. وفي مدخل السوادي اسم مزدوج لمقاول يضعه المعجم في السعودية، فيما تكتفي المدونة بالمهنة.","refs":["family-dictionary","family-blog"],"places":["al-tal"],"relation":"تربطه بالمدينة رواية معجم الأسر.","articles":["suwadi-builder"],"events":[],"roles":[{"label":"المقاولات","detail":"المعجم يحدّد السعودية مكانًا للعمل.","source":"family-dictionary"}],"links":[]},
+  {"id":"bassam","name":"بسام بصلة","type":"شخص","aliases":["أبو فاروق"],"period":"recent","summary":"بسام بصلة من مواليد التل سنة ١٩٦١ وفق الذاكرة السورية. وتذكر مقالة تذكارية كنيته أبا فاروق وتقدّم موقف كاتبها من سيرته السياسية.","refs":["basla","basla-memory"],"places":["al-tal"],"relation":"من مواليد التل.","articles":["bassam-basla"],"events":[],"roles":[{"label":"العمل المدني","detail":"تأسيس تيار المواطنة والديمقراطية بحسب الذاكرة السورية.","source":"basla"}],"links":[]},
+  {"id":"osama","name":"أسامة عثمان","type":"شخص","aliases":["سامي"],"period":"recent","summary":"تبدأ بطاقة الذاكرة السورية بميلاد أسامة عثمان في التل عام ١٩٦٦. تضعه في أكثر من موقع للعمل والدراسة قبل أن يعرفه الجمهور باسم سامي في ملف توثيق مصير المعتقلين.","refs":["othman"],"places":["al-tal","rankous"],"relation":"من مواليد التل وشارك في حراكها.","articles":["osama-othman"],"events":[],"roles":[{"label":"الهندسة المدنية","detail":"درس في جامعة دمشق وعمل في بلدية رنكوس.","source":"othman"}],"links":[]},
+  {"id":"khatib-judo","name":"خالد الخطيب","type":"شخص","aliases":["الخطيب"],"period":"recent","summary":"يصف المدرب خالد الخطيب في حوار نشر في آب ٢٠٢٦ رحلة فريق التل من بطولة الريف إلى مركز أول عربي في فئة صغار البراعم. يفرّق الحديث بين نتائج النادي ونتائج لاعبيه حين يمثلون المنتخب.","refs":["judo-interview"],"places":["al-tal"],"relation":"الصفة الرياضية مرتبطة بالنادي.","articles":["judo-khatib"],"events":["arab-judo"],"roles":[{"label":"نادي التل","detail":"مدرّب الجودو في المشاركة العربية بعمّان.","source":"judo-interview"}],"links":[]},
+  {"id":"sammal","name":"باسم محمد وحيد الصمل","type":"شخص","aliases":["باسم الصمل"],"period":"recent","summary":"في مقابلة أيلول ٢٠٢١ يدافع المهندس باسم محمد وحيد الصمل عن توسيع صلاحيات مجلس المدينة. وتمنح الأمثلة التي ساقها صورة عن التباين بين إعداد الدراسات والإنجاز كما يصفه المسؤول.","refs":["council-interview","allocation"],"places":["al-tal"],"relation":"متحدّث عن مشاريع التل.","articles":["sammal-council"],"events":["council-views"],"roles":[{"label":"مجلس المدينة","detail":"رئيس المجلس وقت المقابلة عام ٢٠٢١.","source":"council-interview"}],"links":[]},
+  {"id":"aybour","name":"إسراء عيبور","type":"شخص","aliases":["عيبور"],"period":"recent","summary":"خلال تكريم المتطوعين في كانون الثاني ٢٠٢٥ عرّف سامي بشير بالفريق وتحدثت إسراء عيبور عن طريقة الإسهام فيه. تكشف الشهادتان جانبًا من تنظيم العمل وراء صور الشوارع.","refs":["kafo"],"places":["al-tal","harna"],"relation":"تروي كيف أسهم أهالي التل في أعمال التجميل.","articles":["kafo-voices","kafo-streets"],"events":["kafo-interview"],"roles":[{"label":"مبادرة كفو","detail":"مسؤولة في الفريق ومعاونة رئيس الشركة.","source":"kafo"}],"links":[{"to":"bashir","label":"شاركها الإشراف على المبادرة","source":"kafo"}]},
+  {"id":"bashir","name":"سامي بشير","type":"شخص","aliases":["بشير"],"period":"recent","summary":"خلال تكريم المتطوعين في كانون الثاني ٢٠٢٥ عرّف سامي بشير بالفريق وتحدثت إسراء عيبور عن طريقة الإسهام فيه. تكشف الشهادتان جانبًا من تنظيم العمل وراء صور الشوارع.","refs":["kafo"],"places":["al-tal","harna"],"relation":"تحدث عن مشاركة الطلاب في التل.","articles":["kafo-voices","kafo-streets"],"events":["kafo-interview"],"roles":[{"label":"شركة دي إم إس","detail":"مدير الشركة ومسؤول في كفو.","source":"kafo"}],"links":[{"to":"aybour","label":"شاركته المسؤولية في الفريق","source":"kafo"}]},
+  {"id":"arnous","name":"كمال عرنوس","type":"شخص","aliases":["عرنوس"],"period":"recent","summary":"ترد شهادة كمال عرنوس بصفته رئيس مجلس إدارة جمعية إنعاش الفقير الخيرية في التل في مناسبتين صيف ٢٠٢٦، إحداهما عن تاريخ العمل والأخرى عن إعداد عرس جماعي.","refs":["arnous-interview","wedding"],"places":["al-tal"],"relation":"يروي تاريخ الجمعية في التل.","articles":["arnous-charity","collective-wedding"],"events":[],"roles":[{"label":"جمعية إنعاش الفقير","detail":"رئيس مجلس الإدارة في حوار آب ٢٠٢٦.","source":"arnous-interview"}],"links":[]},
+  {"id":"mariam","name":"رياض عبد الله مريم","type":"شخص","aliases":["رياض مريم"],"period":"recent","summary":"يرد اسم رياض مريم في خبر نشرته جمعية إنعاش الفقير عن زيارة إلى مكتبه، وبصيغة أطول في كلام عن «كفو». تنتمي الشهادتان إلى مستويين من العمل الأهلي في التل.","refs":["kafo","association-visit"],"places":["al-tal"],"relation":"حضور عام في دعم النشاط الأهلي.","articles":["mariam-district","kafo-voices"],"events":["kafo-interview"],"roles":[{"label":"إدارة المنطقة","detail":"مدير منطقة التل عند تكريم فريق كفو.","source":"kafo"}],"links":[]}
 ]
