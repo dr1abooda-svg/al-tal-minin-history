@@ -124,7 +124,7 @@ function familyCard(f){
       <a class="f-source" href="${sourcePath(e.source)}">${html(s.title)}</a></li>`;
   }).join("");
   const key=surname(f.name).charAt(0);
-  const names=[f.name,...f.variants];
+  const names=[f.name,...f.variants,...(f.lookupForms||[])];
   const related=f.articles.map(id=>`<a href="${articlePath(id)}">${html(byArticle.get(id).title)}</a>`);
   return `<details class="family-row" id="${f.id}" data-tags="${familyTags(f).join(" ")}" data-letter="${html(key)}"
     data-words="${html([...names,...f.evidence.flatMap(e=>[e.kind==="roll"?"مشاع ١٩٤٠":e.info,e.kind==="roll"?"":e.detail])].join(" "))}">
@@ -132,6 +132,7 @@ function familyCard(f){
     <div class="family-body">
       <a class="primary-link" href="${familyPath(f.id)}">اقرأ صفحة ${html(f.name)}</a>
       ${f.variants.length?`<p>صيغ للبحث · ${f.variants.map(html).join("، ")}</p>`:""}
+      ${f.lookupForms?.length?`<p>صيغ للمقارنة · ${f.lookupForms.map(html).join("، ")}</p>`:""}
       <ul>${rows}</ul>
       ${f.see.length?`<p>قارن دون افتراض القرابة · ${f.see.map(familyLink).join("، ")}</p>`:""}
       ${related.length?`<p>للقراءة في السياق · ${related.join(" · ")}</p>`:""}
@@ -145,7 +146,7 @@ const familyRecords=families.map(f=>{
   if(tags.includes("index")||tags.includes("oral")||tags.includes("blog")||tags.includes("alpha"))periods.add("recent");
   const head=familyResearch[f.id]?.find(note=>note.section==="history") || f.evidence.find(e=>e.kind==="note")||f.evidence.find(e=>e.kind==="journey")||f.evidence[0];
   return {path:familyPath(f.id),title:f.name,text:head.text || familyText(head),group:"العائلات",periods:[...periods],places:tags.includes("harna")?["harna","al-tal"]:["al-tal"],
-    keywords:[...f.variants,"آل "+f.name,"عائلة "+f.name,"أسرة "+f.name,...f.evidence.map(e=>familyText(e)),...(familyResearch[f.id]||[]).map(note=>note.text)].join("\n")};
+    keywords:[...f.variants,...(f.lookupForms||[]),"آل "+f.name,"عائلة "+f.name,"أسرة "+f.name,...f.evidence.map(e=>familyText(e)),...(familyResearch[f.id]||[]).map(note=>note.text)].join("\n")};
 });
 
 function validateContent() {
@@ -187,6 +188,10 @@ function validateContent() {
   for(const f of families){
     assert.ok(f.evidence.length && f.articles.every(id=>byArticle.has(id)), f.id);
     assert.ok(f.see.every(id=>byFamily.has(id)&&id!==f.id),f.id);
+    if (f.lookupForms) {
+      assert.ok(f.lookupForms.every(form=>typeof form==="string"&&form.trim()),f.id);
+      assert.equal(new Set([f.name,...f.variants,...f.lookupForms]).size,1+f.variants.length+f.lookupForms.length,f.id);
+    }
     validateReferences({refs:f.evidence.map(e=>e.source)});
     for(const e of f.evidence) {
       assert.ok(Object.hasOwn(familyLabels,e.kind),f.id);
@@ -651,6 +656,7 @@ for (const family of families) {
       <p class="place-label">عائلات التل وحرنة</p>
       <h1>${html(family.name)}</h1><p>${periodNote}</p>
       ${family.variants.length ? `<p>صيغ وردت في المراجع · ${family.variants.map(html).join("، ")}</p>` : ""}
+      ${family.lookupForms?.length ? `<p>صيغ للمقارنة في البحث · ${family.lookupForms.map(html).join("، ")}</p>` : ""}
     </header>
     <div class="study-layout family-layout">
       <aside aria-label="دليل الصفحة">
