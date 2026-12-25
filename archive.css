@@ -118,6 +118,14 @@ nav a[aria-current] { border-block-end: .14rem solid var(--teal); font-weight: b
 .place-chip > a { font-weight: bold; }
 .place-chip > span { font-size: .84rem; color: var(--muted); }
 .place-chip.selected { border-color: var(--teal); background: #e5eee6; }
+.place-strip {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,13rem),1fr));align-items:start}
+.place-chip {background:var(--surface);padding:1rem;border-radius:.35rem}
+.place-chip > a {font-size:1.15rem}
+.place-chip button {margin-top:.45rem}
+#place-tools {display:flex;align-items:center;flex-wrap:wrap;gap:.65rem;margin-top:1.5rem}
+#place-tools label {font-weight:bold}
+#place-tools input,#place-tools select {font:inherit;max-width:100%;min-width:0;padding:.35rem .6rem;border:1px solid #839c8c;border-radius:.25rem;background:var(--surface)}
+#place-count {color:var(--muted)}
 .timeline { margin-block-start: 2rem; }
 .timeline-filters label { display: grid; gap: .27rem; font-weight: bold; flex: 1 1 11rem; }
 .timeline-filters select { font: inherit; background: var(--surface); color: var(--ink); padding: .4rem; border: 1px solid #839c8c; border-radius: .25rem; min-inline-size: 0; width: 100%; }

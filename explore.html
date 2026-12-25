@@ -27,44 +27,165 @@
   <div class="page-heading"><h1>الخريطة والخط الزمني</h1><p>اختر موضعًا أو فترة لقراءة أحداث التل وجوارها، وراجع شاهد كل حدث.</p></div>
   <section class="explore-map" aria-labelledby="place-heading">
     <div class="section-heading"><h2 id="place-heading">خريطة الأماكن</h2></div>
-    <p>تمثّل العلامات التجمعات المعاصرة. تعبّر الدائرة عن مجال تقريبي، وتظهر المواقع التاريخية بقدر ما تحددها المصادر.</p>
+    <p>تبدأ الخريطة من التل. تمثّل الدائرة مجالًا تقريبيًا، وتبقى المواضع التي لم يتحدّد موقعها في الدليل النصي. اختر صلة خارج المدينة لعرضها.</p>
     <div id="map-choices" class="map-choices" hidden>
       <button id="show-map" type="button">افتح الخريطة التفاعلية</button>
-      <button id="fit-map" type="button" hidden>اعرض كل المواضع</button>
+      <button id="fit-map" type="button" hidden>عد إلى مدينة التل</button>
+      <button id="nearby-map" type="button" hidden>اعرض التل وجوارها</button>
     </div>
     <p id="map-status" role="status" hidden></p>
     <div id="archive-map" role="region" aria-label="خريطة التل وما يجاورها" tabindex="0" hidden></div>
+    <p id="point-note" role="status"></p>
+    <div id="place-tools" hidden><label for="place-name">دليل المواضع</label>
+      <input type="search" id="place-name" placeholder="ابحث باسم المكان">
+      <select id="place-area" aria-label="نطاق المكان"><option value="">كل المواضع</option><option value="city">داخل المدينة</option><option value="near">منطقة التل</option><option value="far">صلات أبعد</option><option value="unknown">بلا إحداثيات</option></select>
+      <span id="place-count" role="status"></span></div>
     <div class="place-strip" aria-label="قائمة المواضع"><div class="place-chip" data-place="al-tal"
-      data-lat="33.6086226" data-lon="36.3119984" data-radius="0" data-search="تل منين Et-Tell At Tall Al-Tal Al-Tall التّل Tell">
+      data-area="city" data-lat="33.6086226" data-lon="36.3119984" data-radius="0" data-search="تل منين Et-Tell At Tall Al-Tal Al-Tall التّل Tell">
         <a href="place-al-tal.html">التل</a>
-        <span>مدينة</span>
-        <button type="button" data-select-place="al-tal" hidden>اعرض أحداث التل</button>
+        <span>مدينة · نقطة تمثيلية</span>
+        <span>الملفات · ٥٤</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="al-tal" hidden>أحداث التل</button>
       </div><div class="place-chip" data-place="manin"
-      data-lat="33.6407928" data-lon="36.2990787" data-radius="0" data-search="مَنِين Menin Manin Mnin Menîn عين منين">
+      data-area="near" data-lat="33.6407928" data-lon="36.2990787" data-radius="0" data-search="مَنِين Menin Manin Mnin Menîn عين منين">
         <a href="place-manin.html">منين</a>
-        <span>قرية</span>
-        <button type="button" data-select-place="manin" hidden>اعرض أحداث منين</button>
+        <span>قرية · نقطة تمثيلية</span>
+        <span>الملفات · ٢٥</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="manin" hidden>أحداث منين</button>
       </div><div class="place-chip" data-place="maaraba"
-      data-lat="33.5759528" data-lon="36.2976262" data-radius="0" data-search="Ma‘raba Maaraba Ma’raba">
+      data-area="near" data-lat="33.5759528" data-lon="36.2976262" data-radius="0" data-search="Ma‘raba Maaraba Ma’raba">
         <a href="place-maaraba.html">معربا</a>
-        <span>بلدة</span>
-        <button type="button" data-select-place="maaraba" hidden>اعرض أحداث معربا</button>
+        <span>بلدة · نقطة تمثيلية</span>
+        <span>الملفات · ١٤</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="maaraba" hidden>أحداث معربا</button>
       </div><div class="place-chip" data-place="halbun"
-      data-lat="33.6632317" data-lon="36.2474975" data-radius="0" data-search="Helbûn Halbun Helbon">
+      data-area="near" data-lat="33.6632317" data-lon="36.2474975" data-radius="0" data-search="Helbûn Halbun Helbon">
         <a href="place-halbun.html">حلبون</a>
-        <span>بلدة</span>
-        <button type="button" data-select-place="halbun" hidden>اعرض أحداث حلبون</button>
+        <span>بلدة · نقطة تمثيلية</span>
+        <span>الملفات · ٦</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="halbun" hidden>أحداث حلبون</button>
       </div><div class="place-chip" data-place="harna"
-      data-lat="33.5944094" data-lon="36.3100371" data-radius="450" data-search="حرنة Herneh حرنه">
+      data-area="city" data-lat="33.5944094" data-lon="36.3100371" data-radius="450" data-search="حرنة Herneh حرنه">
         <a href="place-harna.html">حرنة الشرقية</a>
         <span>حي · نطاق تقريبي</span>
-        <button type="button" data-select-place="harna" hidden>اعرض أحداث حرنة الشرقية</button>
+        <span>الملفات · ١٠</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="harna" hidden>أحداث حرنة الشرقية</button>
+      </div><div class="place-chip" data-place="dawa"
+      data-area="city" data-lat="33.61491" data-lon="36.30919" data-radius="0" data-search="مسجد الدعوة">
+        <a href="place-dawa.html">جامع الدعوة</a>
+        <span>جامع · نقطة تمثيلية</span>
+        <span>الملفات · ١</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="dawa" hidden>أحداث جامع الدعوة</button>
+      </div><div class="place-chip" data-place="zahra"
+      data-area="city" data-lat="33.61155" data-lon="36.30886" data-radius="0" data-search="الزهراء الخاص">
+        <a href="place-zahra.html">مشفى الزهراء</a>
+        <span>مشفى · نقطة تمثيلية</span>
+        <span>الملفات · ١</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="zahra" hidden>أحداث مشفى الزهراء</button>
+      </div><div class="place-chip" data-place="great-mosque"
+      data-area="city" data-lat="33.6086" data-lon="36.30979" data-radius="0" data-search="الجامع الكبير">
+        <a href="place-great-mosque.html">جامع التل الكبير</a>
+        <span>جامع · نقطة تمثيلية</span>
+        <span>الملفات · ١</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="great-mosque" hidden>أحداث جامع التل الكبير</button>
+      </div><div class="place-chip" data-place="saydnaya"
+      data-area="near" data-lat="33.69886" data-lon="36.37265" data-radius="0" data-search="صيدنايه Saydnaya Saidnaya">
+        <a href="place-saydnaya.html">صيدنايا</a>
+        <span>بلدة · نقطة تمثيلية</span>
+        <span>الملفات · ٣</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="saydnaya" hidden>أحداث صيدنايا</button>
+      </div><div class="place-chip" data-place="dreij"
+      data-area="near" data-lat="33.62132" data-lon="36.26125" data-radius="0" data-search="دريج Ad Durayj Dreij">
+        <a href="place-dreij.html">الدريج</a>
+        <span>قرية · نقطة تمثيلية</span>
+        <span>الملفات · ٣</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="dreij" hidden>أحداث الدريج</button>
+      </div><div class="place-chip" data-place="saqba"
+      data-area="far" data-lat="33.51848" data-lon="36.37992" data-radius="0" data-search="سقبة Saqba">
+        <a href="place-saqba.html">سقبا</a>
+        <span>مدينة · نقطة تمثيلية</span>
+        <span>الملفات · ١</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="saqba" hidden>أحداث سقبا</button>
+      </div><div class="place-chip" data-place="riyadh"
+      data-area="far" data-lat="24.6389" data-lon="46.716" data-radius="0" data-search="Riyadh السعودية">
+        <a href="place-riyadh.html">الرياض</a>
+        <span>مدينة · نقطة تمثيلية</span>
+        <span>الملفات · ١</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="riyadh" hidden>أحداث الرياض</button>
+      </div><div class="place-chip" data-place="qawaser"
+      data-area="city" data-lat="" data-lon="" data-radius="0" data-search="أراضي القواصر">
+        <a href="place-qawaser.html">القواصر</a>
+        <span>اسم أرض · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="qawaser" hidden>أحداث القواصر</button>
+      </div><div class="place-chip" data-place="wadi-musa"
+      data-area="city" data-lat="" data-lon="" data-radius="0" data-search="وادي موسي">
+        <a href="place-wadi-musa.html">وادي موسى</a>
+        <span>وادٍ · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="wadi-musa" hidden>أحداث وادي موسى</button>
+      </div><div class="place-chip" data-place="baydar"
+      data-area="city" data-lat="" data-lon="" data-radius="0" data-search="بيدر التل حي البيدر">
+        <a href="place-baydar.html">البيدر</a>
+        <span>موضع عبور · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="baydar" hidden>أحداث البيدر</button>
+      </div><div class="place-chip" data-place="salima"
+      data-area="city" data-lat="" data-lon="" data-radius="0" data-search="مكب السليمة">
+        <a href="place-salima.html">السليمة</a>
+        <span>موضع · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="salima" hidden>أحداث السليمة</button>
+      </div><div class="place-chip" data-place="sham-suburb"
+      data-area="far" data-lat="" data-lon="" data-radius="0" data-search="ضاحية حرستا ضاحية الأسد">
+        <a href="place-sham-suburb.html">ضاحية الشام</a>
+        <span>ضاحية · موضع غير معيّن</span>
+        <span>الملفات · ٢</span>
+
+        <button type="button" data-select-place="sham-suburb" hidden>أحداث ضاحية الشام</button>
+      </div><div class="place-chip" data-place="ikhlas-road"
+      data-area="city" data-lat="" data-lon="" data-radius="0" data-search="شارع العشرين جامع الإخلاص">
+        <a href="place-ikhlas-road.html">طريق جامع الإخلاص</a>
+        <span>مقطع شارع · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="ikhlas-road" hidden>أحداث طريق جامع الإخلاص</button>
+      </div><div class="place-chip" data-place="sawmill"
+      data-area="city" data-lat="" data-lon="" data-radius="0" data-search="منشرة الخشب">
+        <a href="place-sawmill.html">البفريكة</a>
+        <span>منشأة تاريخية · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="sawmill" hidden>أحداث البفريكة</button>
+      </div><div class="place-chip" data-place="bakhash"
+      data-area="city" data-lat="" data-lon="" data-radius="0" data-search="ساحة البخاش">
+        <a href="place-bakhash.html">دار البخاش</a>
+        <span>دار تاريخية · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="bakhash" hidden>أحداث دار البخاش</button>
       </div></div>
   </section>
   <section class="timeline" aria-labelledby="timeline-heading">
     <div class="section-heading"><h2 id="timeline-heading">الخط الزمني</h2></div>
     <div id="timeline-filters" class="timeline-filters" hidden>
-      <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="al-tal">التل</option><option value="manin">منين</option><option value="maaraba">معربا</option><option value="halbun">حلبون</option><option value="harna">حرنة الشرقية</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
+      <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="al-tal">التل</option><option value="manin">منين</option><option value="maaraba">معربا</option><option value="halbun">حلبون</option><option value="harna">حرنة الشرقية</option><option value="dawa">جامع الدعوة</option><option value="zahra">مشفى الزهراء</option><option value="great-mosque">جامع التل الكبير</option><option value="saydnaya">صيدنايا</option><option value="dreij">الدريج</option><option value="saqba">سقبا</option><option value="riyadh">الرياض</option><option value="qawaser">القواصر</option><option value="wadi-musa">وادي موسى</option><option value="baydar">البيدر</option><option value="salima">السليمة</option><option value="sham-suburb">ضاحية الشام</option><option value="ikhlas-road">طريق جامع الإخلاص</option><option value="sawmill">البفريكة</option><option value="bakhash">دار البخاش</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
       <label>الفترة<select id="event-period"><option value="">كل الفترات</option><option value="ancient">العصور القديمة</option><option value="medieval">العصور الإسلامية والوسيطة</option><option value="ottoman">العهد العثماني</option><option value="modern">القرن العشرون حتى ٢٠١٠</option><option value="recent">من ٢٠١١ إلى اليوم</option></select></label>
       <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>أعلام ومصادر</option><option>الرحلات</option><option>خرائط ووثائق</option><option>الخدمات</option><option>السكان</option><option>مراسلات وإغاثة</option><option>الشهادات والعمل</option></select></label>
     </div>

@@ -78,9 +78,13 @@ function validateContent() {
     if (source.original) assert.ok(sourcesById.has(source.original) && source.original !== source.id && source.relation, source.id);
   }
   for (const place of places) {
-    assert.ok(Number.isFinite(place.lat) && Math.abs(place.lat) <= 90, place.id);
-    assert.ok(Number.isFinite(place.lon) && Math.abs(place.lon) <= 180, place.id);
-    assert.equal(new URL(place.reference).hostname, "www.openstreetmap.org", place.id);
+    if (place.lat == null) {
+      assert.ok(place.lon == null && place.precision && !place.reference, place.id);
+    } else {
+      assert.ok(Number.isFinite(place.lat) && Math.abs(place.lat) <= 90, place.id);
+      assert.ok(Number.isFinite(place.lon) && Math.abs(place.lon) <= 180, place.id);
+      assert.ok(["www.openstreetmap.org","mapcarta.com"].includes(new URL(place.reference).hostname), place.id);
+    }
     validateReferences({ ...place, refs: place.sources });
     for (const id of place.articles) assert.ok(articles.some(item => item.id === id), id);
     for (const id of place.questions) assert.ok(questions.some(item => item.id === id), id);
@@ -373,18 +377,26 @@ page("explore.html", "الخريطة والخط الزمني", "استكشف م�
   ${heading("الخريطة والخط الزمني", "اختر موضعًا أو فترة لقراءة أحداث التل وجوارها، وراجع شاهد كل حدث.")}
   <section class="explore-map" aria-labelledby="place-heading">
     <div class="section-heading"><h2 id="place-heading">خريطة الأماكن</h2></div>
-    <p>تمثّل العلامات التجمعات المعاصرة. تعبّر الدائرة عن مجال تقريبي، وتظهر المواقع التاريخية بقدر ما تحددها المصادر.</p>
+    <p>تبدأ الخريطة من التل. تمثّل الدائرة مجالًا تقريبيًا، وتبقى المواضع التي لم يتحدّد موقعها في الدليل النصي. اختر صلة خارج المدينة لعرضها.</p>
     <div id="map-choices" class="map-choices" hidden>
       <button id="show-map" type="button">افتح الخريطة التفاعلية</button>
-      <button id="fit-map" type="button" hidden>اعرض كل المواضع</button>
+      <button id="fit-map" type="button" hidden>عد إلى مدينة التل</button>
+      <button id="nearby-map" type="button" hidden>اعرض التل وجوارها</button>
     </div>
     <p id="map-status" role="status" hidden></p>
     <div id="archive-map" role="region" aria-label="خريطة التل وما يجاورها" tabindex="0" hidden></div>
+    <p id="point-note" role="status"></p>
+    <div id="place-tools" hidden><label for="place-name">دليل المواضع</label>
+      <input type="search" id="place-name" placeholder="ابحث باسم المكان">
+      <select id="place-area" aria-label="نطاق المكان"><option value="">كل المواضع</option><option value="city">داخل المدينة</option><option value="near">منطقة التل</option><option value="far">صلات أبعد</option><option value="unknown">بلا إحداثيات</option></select>
+      <span id="place-count" role="status"></span></div>
     <div class="place-strip" aria-label="قائمة المواضع">${places.map(place => `<div class="place-chip" data-place="${place.id}"
-      data-lat="${place.lat}" data-lon="${place.lon}" data-radius="${place.radius ?? 0}" data-search="${html(place.aliases.join(" "))}">
+      data-area="${place.area ?? "near"}" data-lat="${place.lat ?? ""}" data-lon="${place.lon ?? ""}" data-radius="${place.radius ?? 0}" data-search="${html(place.aliases.join(" "))}">
         <a href="${placePath(place.id)}">${html(place.name)}</a>
-        <span>${html(place.kind)}${place.radius ? " · نطاق تقريبي" : ""}</span>
-        <button type="button" data-select-place="${place.id}" hidden>اعرض أحداث ${html(place.name)}</button>
+        <span>${html(place.kind)} · ${place.lat == null ? "موضع غير معيّن" : place.radius ? "نطاق تقريبي" : "نقطة تمثيلية"}</span>
+        <span>الملفات · ${number(place.articles.length)}</span>
+        ${place.lat != null ? '<button type="button" class="locate" hidden>حدّد على الخريطة</button>' : ""}
+        <button type="button" data-select-place="${place.id}" hidden>أحداث ${html(place.name)}</button>
       </div>`).join("")}</div>
   </section>
   <section class="timeline" aria-labelledby="timeline-heading">
@@ -406,10 +418,11 @@ for (const place of places) {
     <div class="breadcrumbs"><a href="explore.html">الخريطة والزمن</a><span>${html(place.kind)}</span></div>
     ${heading(place.name, place.description)}
     <div class="reading">
-      <p><a class="primary-link" href="explore.html#place=${place.id}">اعرض المكان وأحداثه</a></p>
+      <p><a class="primary-link" href="explore.html#place=${place.id}">${place.lat == null ? "المكان في الدليل" : "اعرض المكان وأحداثه"}</a></p>
       <dl class="source-facts">
         <div><dt>أسماء للبحث</dt><dd>${place.aliases.map(alias => `<bdi>${html(alias)}</bdi>`).join("، ")}</dd></div>
-        <div><dt>مصدر الإحداثيات المعاصرة</dt><dd><a href="${html(place.reference)}">مساهمو OpenStreetMap</a></dd></div>
+        <div><dt>دقّة الموضع</dt><dd>${html(place.precision || (place.radius ? "نطاق تمثيلي لا يرسم حدود الحي التاريخي." : "نقطة لتمثيل التجمّع المعاصر، تتغير حدود العمران عبر الزمن."))}</dd></div>
+        ${place.reference ? `<div><dt>مصدر الإحداثيات المعاصرة</dt><dd><a href="${html(place.reference)}">${place.reference.includes("mapcarta.com") ? "GeoNames عبر Mapcarta" : "مساهمو OpenStreetMap"}</a></dd></div>` : ""}
       </dl>
       <h2>مواد مرتبطة بالمكان</h2>
       <ul class="citations">${place.articles.map(id => `<li><a href="${articlePath(id)}">${html(articles.find(a => a.id === id).title)}</a></li>`).join("")}
