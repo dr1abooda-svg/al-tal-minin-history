@@ -14,6 +14,8 @@ const places = JSON.parse(readFileSync(resolve(root, "places.json"), "utf8"));
 const events = JSON.parse(readFileSync(resolve(root, "events.json"), "utf8"));
 const entities = JSON.parse(readFileSync(resolve(root, "entities.json"), "utf8"));
 const documents = JSON.parse(readFileSync(resolve(root, "documents.json"), "utf8"));
+const institutions = JSON.parse(readFileSync(resolve(root,"institutions.json"),"utf8"));
+const institutionPath = id=>"institution-"+id+".html";
 const comparisons = JSON.parse(readFileSync(resolve(root, "comparisons.json"), "utf8"));
 const memory = JSON.parse(readFileSync(resolve(root, "memory.json"), "utf8"));
 const siteUrl = "https://dr1abooda-svg.github.io/al-tal-minin-history/";
@@ -42,7 +44,7 @@ const sourcesById = new Map(sources.map(source => [source.id, source]));
 
 const precisionNames = {day:"يوم محدد",month:"شهر",year:"سنة",range:"فترة",approx:"تقدير",disputed:"تاريخ مختلف عليه"};
 function validateContent() {
-  for (const group of [axes, articles, sources, questions, periods, places, events, entities, memory.visuals, memory.testimonies]) {
+  for (const group of [axes, articles, sources, questions, periods, places, events, entities, institutions, memory.visuals, memory.testimonies]) {
     assert.equal(new Set(group.map(entry => entry.id)).size, group.length, "Duplicate record ID");
     for (const entry of group) {
       assert.match(entry.id, /^[a-z][a-z0-9-]*$/);
@@ -118,6 +120,12 @@ function validateContent() {
   }
   assert.equal(new Set(documents.map(entry => entry.source)).size, documents.length, "Duplicate document");
   const documentIds = new Set(documents.map(entry => entry.source));
+  for (const org of institutions) {
+    for (const [key,group] of Object.entries({places,articles,people:entities,events})) {
+      for (const ref of org[key]) assert.ok(group.some(e=>e.id===ref),org.id+" "+ref);
+    }
+    for (const ref of org.docs) assert.ok(documentIds.has(ref),org.id+" "+ref);
+  }
   for (const document of documents) {
     assert.ok(sourcesById.has(document.source) && document.reading, document.source);
     if (document.columns) assert.ok(document.rows?.every(row => row.length === document.columns.length), document.source);
@@ -297,8 +305,42 @@ function compareColumn(entry) {
     <p><a href="${sourcePath(source.id)}">بطاقة المصدر وحدود الشاهد</a></p></div>`;
 }
 
+function institutionLinks(field,id) {
+  const links=institutions.filter(o=>o[field].includes(id));
+  return links.length ? '<nav class="org-links" aria-label="مسارات المؤسسات"><strong>مسارات المؤسسات</strong> '+links.map(o=>'<a href="'+institutionPath(o.id)+'">'+html(o.title)+'</a>').join(' · ')+'</nav>' : "";
+}
+
+page("institutions.html","المؤسسات والخدمات","دليل للوصول من المؤسسة إلى وثائقها وأخبارها والأماكن والأشخاص المرتبطين بها.",
+  heading("المؤسسات والخدمات","تتبّع مسار المدرسة أو الجمعية أو المرفق بين الوثيقة والحدث والمكان.")+
+  list(institutions,institutionPath));
+
+for(const org of institutions){
+  const linked=org.articles.map(id=>byArticle.get(id));
+  const trail=orderedEvents.filter(e=>org.events.includes(e.id));
+  page(institutionPath(org.id),org.title,org.summary,`
+    <div class="breadcrumbs"><a href="institutions.html">المؤسسات والخدمات</a><span>${html(org.type)}</span></div>
+    ${heading(org.title,org.summary)}
+    <div class="study">
+      <aside>
+        <h2>المكان</h2>
+        ${org.places.map(id=>`<a class="place-ref" href="${placePath(id)}">${html(places.find(p=>p.id===id).name)}</a>`).join(" ")}
+        ${org.people.length ? '<h2>أسماء في الشواهد</h2>'+entityLinks(entities.filter(e=>org.people.includes(e.id))) : ""}
+        <h2>الفترات</h2>
+        ${periods.filter(p=>linked.some(a=>a.period===p.id)).map(p=>`<a class="place-ref" href="#era-${p.id}">${html(p.name)}</a>`).join(" ")}
+      </aside>
+      <article class="reading">
+        <h2>من مكتبة الوثائق</h2>
+        <ul class="citations">${org.docs.map(id=>`<li><a href="${documentPath(id)}">${html(sourcesById.get(id).title)}</a> · ${html(sourcesById.get(id).year)}</li>`).join("")}</ul>
+        <h2>على الخط الزمني</h2>
+        <ul class="citations">${trail.map(e=>`<li><a href="explore.html#event-${e.id}">${html(e.date)} · ${html(e.title)}</a><p>${html(e.description)}</p></li>`).join("")}</ul>
+        ${periods.filter(p=>linked.some(a=>a.period===p.id)).map(p=>`<section id="era-${p.id}"><h2>${html(p.name)}</h2>${list(linked.filter(a=>a.period===p.id),articlePath)}</section>`).join("")}
+      </article>
+    </div>`);
+}
+
 page("library.html", "مكتبة الوثائق", "الوثائق والخرائط والجداول، مع مقارنة مصادر التاريخ المحلي وإحالات قابلة للنسخ.", `
   ${heading("مكتبة الوثائق", "اطّلع على مادة الشاهد وموضعه، وقارن ما تسجّله الوثائق عن المكان والاسم والحدث.")}
+  <p><a class="primary-link" href="institutions.html">تصفّح مسارات المؤسسات</a></p>
   <section><div class="section-heading"><h2>الوثائق المتاحة</h2></div>
     ${list(documents.map(document => ({ ...sourcesById.get(document.source),
       type: `${document.collection} · ${document.access}`, summary: document.reading,
@@ -321,10 +363,11 @@ for (const document of documents) {
     <div class="breadcrumbs"><a href="library.html">مكتبة الوثائق</a><span>${html(document.collection)}</span></div>
     ${heading(source.title, `${source.year} · ${document.access}`)}
     <article class="reading">
+      ${institutionLinks("docs",source.id)}
       <h2>قراءة الشاهد</h2><p>${html(document.reading)}</p>
       ${document.image ? documentImage(document.image) : ""}
-      ${document.columns ? `<div class="table-wrap"><table>
-        <caption>القيم في موضع الاستشهاد</caption>
+      ${document.columns ? `<div class="table-wrap" tabindex="0" role="region" aria-label="جدول البيانات"><table>
+        <caption>${html(source.title)} · ${html(source.year)}</caption>
         <thead><tr>${document.columns.map(column => `<th scope="col">${html(column)}</th>`).join("")}</tr></thead>
         <tbody>${document.rows.map(row => `<tr><th scope="row">${html(row[0])}</th>${row.slice(1).map(cell => `<td>${html(cell)}</td>`).join("")}</tr>`).join("")}</tbody>
       </table></div>` : ""}
@@ -359,6 +402,7 @@ for (const entity of entities) {
         <div><dt>صيغ الاسم في الفهرس</dt><dd>${entity.aliases.map(html).join("، ")}</dd></div>
         <div><dt>المكان ودليل الصلة</dt><dd>${entity.places.map(id => `<a href="${placePath(id)}">${html(places.find(p => p.id === id).name)}</a>`).join("، ")}. ${html(entity.relation)}</dd></div>
       </dl>
+      ${institutionLinks("people",entity.id)}
       ${entity.roles?.length ? `<h2>المهن والمؤسسات</h2><dl class="source-facts">${entity.roles.map(t=>`<div><dt>${html(t.label)}</dt><dd>${html(t.detail)} · <a href="${sourcePath(t.source)}">شاهد الصلة</a></dd></div>`).join("")}</dl>` : ""}
       <h2>المصادر</h2>${citations(entity.refs)}
       ${entity.links.length ? `<h2>علاقات موثّقة</h2><ul class="citations">${entity.links.map(link =>
@@ -374,7 +418,7 @@ function eventCards(items) {
     data-periods="${(event.periods||[event.period]).join(" ")}" data-axis="${event.axis}" data-precision="${event.precision}" data-period="${html(event.period)}" data-topic="${html(event.topic)}">
     <p class="event-date">${event.iso ? `<time datetime="${event.iso}">${html(event.date)}</time>` : html(event.date)} · ${precisionNames[event.precision]}</p>
     <span>${html(byAxis.get(event.axis).title)}</span>
-    <h3>${html(event.title)}</h3><p>${html(event.description)}</p>
+    <h3>${html(event.title)}</h3>${institutionLinks("events",event.id)}<p>${html(event.description)}</p>
     <p class="record-meta">${html(event.where)} · ${html(event.topic)}</p>
     <ul class="citations">
       <li>تاريخ الشاهد · ${html(sourcesById.get(event.source).year)}<br><a href="${sourcePath(event.source)}">${html(sourcesById.get(event.source).title)}</a></li>
@@ -440,6 +484,7 @@ for (const place of places) {
         <div><dt>دقّة الموضع</dt><dd>${html(place.precision || (place.radius ? "نطاق تمثيلي لا يرسم حدود الحي التاريخي." : "نقطة لتمثيل التجمّع المعاصر، تتغير حدود العمران عبر الزمن."))}</dd></div>
         ${place.reference ? `<div><dt>مصدر الإحداثيات المعاصرة</dt><dd><a href="${html(place.reference)}">${place.reference.includes("mapcarta.com") ? "GeoNames عبر Mapcarta" : "مساهمو OpenStreetMap"}</a></dd></div>` : ""}
       </dl>
+      ${institutionLinks("places",place.id)}
       <h2>مواد مرتبطة بالمكان</h2>
       <ul class="citations">${place.articles.map(id => `<li><a href="${articlePath(id)}">${html(articles.find(a => a.id === id).title)}</a></li>`).join("")}
         ${place.questions.map(id => `<li><a href="${questionPath(id)}">${html(questions.find(q => q.id === id).title)}</a></li>`).join("")}
@@ -494,6 +539,7 @@ page("index.html", siteName, "موسوعة تاريخية موثّقة عن مد
 
 page("articles.html", "الموسوعة", "مقالات أرشيف التل بحسب الحقبة والموضوع مع إحالات إلى مصادرها.", `
   ${heading("الموسوعة", "اقرأ عن المدينة وابحث في المقالات والأماكن والوثائق والشهادات والأسئلة المفتوحة.")}
+  <p><a href="institutions.html">دليل المؤسسات والخدمات</a> · <a href="library.html">تصفّح الوثائق</a></p>
   <details id="saved" class="saved" hidden>
     <summary>مفضّلتي <span id="saved-count"></span></summary>
     <p id="saved-info" role="status"></p><ul class="record-list" id="saved-items"></ul>
@@ -503,7 +549,7 @@ page("articles.html", "الموسوعة", "مقالات أرشيف التل بح
     <div><input type="search" id="archive-search" name="q" placeholder="ابحث عن التل أو تل منين"><button>بحث</button></div>
   </form>
   <div id="search-filters" class="timeline-filters" hidden>
-    <label>نوع المادة<select id="search-kind"><option value="">كل المواد</option>${["المقالات","الأماكن","الأحداث","الأعلام","العائلات","المصادر","الوثائق","الصور والخرائط","الشهادات","قيد التحقيق"].map(name => `<option>${name}</option>`).join("")}</select></label>
+    <label>نوع المادة<select id="search-kind"><option value="">كل المواد</option>${["المقالات","الأماكن","الأحداث","الأعلام","العائلات","المؤسسات","المصادر","الوثائق","الصور والخرائط","الشهادات","قيد التحقيق"].map(name => `<option>${name}</option>`).join("")}</select></label>
     <label>الفترة<select id="search-period"><option value="">كل الفترات</option>${periods.map(period => `<option value="${period.id}">${html(period.name)}</option>`).join("")}</select></label>
     <label>المكان<select id="search-place"><option value="">جميع الأماكن</option>${places.map(place => `<option value="${place.id}">${html(place.name)}</option>`).join("")}</select></label>
     <label>المحور<select id="search-axis"><option value="">كل المحاور</option>${axes.map(axis => `<option value="${axis.id}">${html(axis.title)}</option>`).join("")}</select></label>
@@ -548,7 +594,7 @@ page("method.html", "عن الأرشيف", "منهج البحث والتوثيق
     <section><h2>نطاق المدينة والجوار</h2><p>تُقرأ الأسماء بحسب استعمالها في كل مصدر. «التل» قد تدل على المدينة أو ناحية أو منطقة. تُذكر منين وغيرها من المواضع المجاورة حين توضّح الشواهد صلتها بتاريخ المدينة. صيغة «تل منين» مدرجة للبحث ولها سؤال مخصص في قسم التحقيق.</p></section>
     <section><h2>الحقوق وخصوصية الأفراد</h2><p>نعرض المواد التي تسمح شروطها بالعرض ونحيل إلى الجهة الحافظة عندما يكون الأصل مقيّدًا. تُراجع الروايات والأسماء بعناية، وتُميّز الإشارات المحتملة من العلاقات الموثقة.</p></section>
     <section><h2>دفعة الإطلاق</h2><p>تشمل الدفعة الأولى مقالات عن أسماء المواضع والتعداد والخدمات وذكر منين في كتب البلدان ومراسلات الإغاثة. يستمر البحث في الحقب والمصادر التي تظهر في <a href="questions.html">قيد التحقيق</a>.</p></section>
-    <section><h2>تطوّر الأرشيف</h2><p>توسعت الموسوعة لتضمّ <a href="explore.html">الخريطة والخط الزمني</a> و<a href="people.html">الأعلام والعائلات</a> و<a href="library.html">مكتبة الوثائق</a> و<a href="memory.html">ذاكرة المدينة</a>. تزداد التغطية عبر الإصدارات مع فحص مصادر جديدة.</p></section>
+    <section><h2>تطوّر الأرشيف</h2><p>توسعت الموسوعة لتضمّ <a href="explore.html">الخريطة والخط الزمني</a> و<a href="people.html">الأعلام والعائلات</a> و<a href="institutions.html">المؤسسات</a> و<a href="library.html">مكتبة الوثائق</a> و<a href="memory.html">ذاكرة المدينة</a>. تزداد التغطية عبر الإصدارات مع فحص مصادر جديدة.</p></section>
   </article>`);
 
 page("topics.html", "محاور الموسوعة", "دليل موضوعي لملفات المدينة وجوارها.", `
@@ -590,6 +636,7 @@ for (const article of articles) {
         ${question ? `<p class="research-link">قيد التحقيق · <a href="${questionPath(question.id)}">${html(question.title)}</a></p>` : ""}
         ${entities.some(entity => entity.articles.includes(article.id)) ? `<h2>أعلام وعائلات</h2>${entityLinks(entities.filter(entity => entity.articles.includes(article.id)))}` : ""}
         ${events.some(e=>e.article===article.id) ? `<h2>في الخط الزمني</h2><ul>${orderedEvents.filter(e=>e.article===article.id).map(e=>`<li><a href="explore.html#event-${e.id}">${html(e.date)} · ${html(e.title)}</a></li>`).join("")}</ul>` : ""}
+        ${institutionLinks("articles",article.id)}
         <h2>ملفات متصلة</h2>${list(article.related.map(id => byArticle.get(id)), articlePath)}
       </article>
     </div>`);
@@ -643,6 +690,9 @@ const searchRecords = [
   ...places.map(entry => ({ path: placePath(entry.id), title: entry.name, text: entry.description, group: "الأماكن",
     periods: [...new Set(articles.filter(article => entry.articles.includes(article.id)).map(article => article.period))], places: [entry.id],
     keywords: entry.aliases.join(" ") })),
+  ...institutions.map(o=>({path:institutionPath(o.id),title:o.title,text:o.summary,group:"المؤسسات",
+    periods:[...new Set(o.articles.map(id=>byArticle.get(id).period))],places:o.places,
+    keywords:[o.type,...o.people.map(id=>entities.find(e=>e.id===id).name)].join(" ")})),
   ...entities.map(entry => ({ path: entityPath(entry.id), title: entry.name, text: entry.summary,
     group: entry.type === "شخص" ? "الأعلام" : "العائلات", periods: [entry.period], places: entry.places,
     keywords: [...entry.aliases,entry.relation,...(entry.roles||[]).map(t=>t.label+" "+t.detail)].join(" ") })),
@@ -671,7 +721,7 @@ for (const article of articles) {
   }
 }
 for (const record of searchRecords) {
-  const linked = [...places.filter(p => record.path === placePath(p.id)), ...entities.filter(e => record.path === entityPath(e.id))];
+  const linked = [...institutions.filter(o=>record.path===institutionPath(o.id)), ...places.filter(p => record.path === placePath(p.id)), ...entities.filter(e => record.path === entityPath(e.id))];
   const axes = new Set(relatedAxes.get(record.path));
   for (const id of linked.flatMap(x => x.articles)) axes.add(byArticle.get(id).axis);
   const event = events.find(e => record.path === `explore.html#event-${e.id}`);

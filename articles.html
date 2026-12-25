@@ -26,6 +26,7 @@
   </header>
   <main class="shell" id="main">
   <div class="page-heading"><h1>الموسوعة</h1><p>اقرأ عن المدينة وابحث في المقالات والأماكن والوثائق والشهادات والأسئلة المفتوحة.</p></div>
+  <p><a href="institutions.html">دليل المؤسسات والخدمات</a> · <a href="library.html">تصفّح الوثائق</a></p>
   <details id="saved" class="saved" hidden>
     <summary>مفضّلتي <span id="saved-count"></span></summary>
     <p id="saved-info" role="status"></p><ul class="record-list" id="saved-items"></ul>
@@ -35,9 +36,9 @@
     <div><input type="search" id="archive-search" name="q" placeholder="ابحث عن التل أو تل منين"><button>بحث</button></div>
   </form>
   <div id="search-filters" class="timeline-filters" hidden>
-    <label>نوع المادة<select id="search-kind"><option value="">كل المواد</option><option>المقالات</option><option>الأماكن</option><option>الأحداث</option><option>الأعلام</option><option>العائلات</option><option>المصادر</option><option>الوثائق</option><option>الصور والخرائط</option><option>الشهادات</option><option>قيد التحقيق</option></select></label>
+    <label>نوع المادة<select id="search-kind"><option value="">كل المواد</option><option>المقالات</option><option>الأماكن</option><option>الأحداث</option><option>الأعلام</option><option>العائلات</option><option>المؤسسات</option><option>المصادر</option><option>الوثائق</option><option>الصور والخرائط</option><option>الشهادات</option><option>قيد التحقيق</option></select></label>
     <label>الفترة<select id="search-period"><option value="">كل الفترات</option><option value="ancient">العصور القديمة</option><option value="medieval">العصور الإسلامية والوسيطة</option><option value="ottoman">العهد العثماني</option><option value="modern">القرن العشرون حتى ٢٠١٠</option><option value="recent">من ٢٠١١ إلى اليوم</option></select></label>
-    <label>المكان<select id="search-place"><option value="">جميع الأماكن</option><option value="al-tal">التل</option><option value="manin">منين</option><option value="maaraba">معربا</option><option value="halbun">حلبون</option><option value="harna">حرنة الشرقية</option><option value="dawa">جامع الدعوة</option><option value="zahra">مشفى الزهراء</option><option value="great-mosque">جامع التل الكبير</option><option value="saydnaya">صيدنايا</option><option value="dreij">الدريج</option><option value="saqba">سقبا</option><option value="riyadh">الرياض</option><option value="qawaser">القواصر</option><option value="wadi-musa">وادي موسى</option><option value="baydar">البيدر</option><option value="salima">السليمة</option><option value="sham-suburb">ضاحية الشام</option><option value="ikhlas-road">طريق جامع الإخلاص</option><option value="sawmill">البفريكة</option><option value="bakhash">دار البخاش</option><option value="talfita">تلفيتا</option><option value="maarouna">معرونة</option><option value="rankous">ناحية رنكوس</option><option value="qasim">مقام الشيخ قسم</option></select></label>
+    <label>المكان<select id="search-place"><option value="">جميع الأماكن</option><option value="al-tal">التل</option><option value="manin">منين</option><option value="maaraba">معربا</option><option value="halbun">حلبون</option><option value="harna">حرنة الشرقية</option><option value="dawa">جامع الدعوة</option><option value="zahra">مشفى الزهراء</option><option value="great-mosque">جامع التل الكبير</option><option value="saydnaya">صيدنايا</option><option value="dreij">الدريج</option><option value="saqba">سقبا</option><option value="riyadh">الرياض</option><option value="qawaser">القواصر</option><option value="wadi-musa">وادي موسى</option><option value="baydar">البيدر</option><option value="salima">السليمة</option><option value="sham-suburb">ضاحية الشام</option><option value="ikhlas-road">طريق جامع الإخلاص</option><option value="sawmill">البفريكة</option><option value="bakhash">دار البخاش</option><option value="talfita">تلفيتا</option><option value="maarouna">معرونة</option><option value="rankous">ناحية رنكوس</option><option value="qasim">مقام الشيخ قسم</option><option value="sultani">بيدر السلطاني</option></select></label>
     <label>المحور<select id="search-axis"><option value="">كل المحاور</option><option value="archaeology">التاريخ القديم والآثار</option><option value="islamic">التاريخ الإسلامي والعثماني</option><option value="modern">التاريخ الحديث</option><option value="geography">الجغرافيا والأحياء والمعالم</option><option value="people">العائلات والأعلام والشخصيات</option><option value="heritage">الحياة الاجتماعية والتراث الشعبي</option><option value="institutions">المؤسسات والتعليم والمساجد</option><option value="economy">الاقتصاد والحرف والتجارة</option><option value="migration">الاغتراب والهجرة</option><option value="recent">التاريخ المعاصر</option></select></label>
     <label>المطابقة<select id="search-mode"><option value="">بالاسم وصِيَغه</option><option value="exact">العبارة الحرفية</option></select></label>
     <button id="clear-search" class="map-event" type="button">امسح البحث والمرشّحات</button>
@@ -213,6 +214,26 @@
     <div class="record-meta">طرق القدوم</div>
     <a class="record-title" href="article-shouf-baalbek.html">باب جيرون والشوف وبعلبك في ذاكرة الانتقال</a>
     <p>تجمع قوائم العائلات ثلاث روايات تعود إلى القرن التاسع عشر. تتراوح دقة المكان فيها بين معلم دمشقي وإقليم ومدينة، ويتبدّل معها نوع السجل المطلوب لتتبّع القصة.</p>
+  </li><li>
+    <div class="record-meta">وظائف الجامع</div>
+    <a class="record-title" href="article-mosque-offices.html">الخطابة والكتابة والشعالة في جامع التل</a>
+    <p>إلى جانب الأرض الموقوفة وأخبار الزلزال يذكر عرض تاريخ التل مهامّ لرجال عملوا في الجامع. ترد ثلاثة عناوين متجاورة تتيح البحث عن أصحابها من باب الوظيفة.</p>
+  </li><li>
+    <div class="record-meta">تجارة الثلج</div>
+    <a class="record-title" href="article-ice-trade.html">من باع الثلج في التل ومنين؟</a>
+    <p>يضع عرض دراسة السجلات بيع الثلج ضمن نشاط أهل التل. وتخصّ رحلة منشورة عام ١٩٠٩ منين بخبر المشاركة في بيعه. تقرّب المقارنة بين موضعين في سوق أوسع من البلدة.</p>
+  </li><li>
+    <div class="record-meta">تجارة الخشب</div>
+    <a class="record-title" href="article-wood-trade.html">الحور والصفصاف وباعة الخشب في التل</a>
+    <p>تعرض دراسة التل ثلاثة مواضع للخشب في حياة القرية، هي الغرس وحركة البيع والمنشرة المائية. ويضيف وصف معماري مثالًا لاستعمال الروافد في السقف.</p>
+  </li><li>
+    <div class="record-meta">الحياكة والنسيج</div>
+    <a class="record-title" href="article-knitwork.html">الحياكة في قائمة المهن والتريكو في وصف الورش</a>
+    <p>تظهر الحياكة في سرد الأنشطة العثمانية خارج الزراعة، وترد الملابس والتريكو في وصف لورش صغيرة في المنطقة الحرفية. تحضر المهنة في مصدرين يغلب على كل منهما نشاط آخر.</p>
+  </li><li>
+    <div class="record-meta">حوالات المغتربين</div>
+    <a class="record-title" href="article-qalamun-letters.html">رسائل أميركا في تقدير دخل قرى القلمون</a>
+    <p>يعتمد صاحب الرحلة عدد الرسائل في تقدير ما أرسله مغتربون إلى قرى القلمون. ويفرّق في وصفه بين قضاء النبك وقضاء دومة الذي يندرج في سياقه ذكر التل ومنين.</p>
   </li></ul></section><section class="period" id="modern"><div class="section-heading"><h2>القرن العشرون حتى ٢٠١٠</h2></div>
       <p>تشمل الدفعة الأولى شواهد عن الإدارة وخدمات الاتصال والسكان.</p><ul class="record-list"><li>
     <div class="record-meta">الجغرافيا والتسميات</div>
@@ -422,6 +443,54 @@
     <div class="record-meta">المقاولات</div>
     <a class="record-title" href="article-suwadi-builder.html">أحمد أحمد السوادي والمقاولات في السعودية</a>
     <p>ترتبط التل بعمران الرياض في ذكريات الطنطاوي. وفي مدخل السوادي اسم مزدوج لمقاول يضعه المعجم في السعودية، فيما تكتفي المدونة بالمهنة.</p>
+  </li><li>
+    <div class="record-meta">تعليم الطفولة</div>
+    <a class="record-title" href="article-tal-kindergartens.html">من أدار رياض الأطفال في منطقة التل؟</a>
+    <p>في بيانات ريف دمشق لسنة ٢٠٠٥ بلغ عدد أطفال الرياض في منطقة التل ٢٬٣٨٧ في ثماني عشرة روضة. تكشف صفحتان متتاليتان من الملحق كيف تشكّل هذا المجموع.</p>
+  </li><li>
+    <div class="record-meta">الدوام المدرسي</div>
+    <a class="record-title" href="article-school-shifts.html">مدارس الدوامين في حساب تلاميذ التل</a>
+    <p>يسجل ملحق التعليم الأساسي ٦٬٢٤٥ تلميذًا في نظام الفترتين. تبلغ حصتهم نحو ٢٣ بالمئة في التعليم العام، ثم تصبح ٢٢ بالمئة عند إدخال المدارس الخاصة في الحساب.</p>
+  </li><li>
+    <div class="record-meta">إحصاءات التعليم</div>
+    <a class="record-title" href="article-school-age.html">لماذا تجاوز مؤشّر التعليم الأساسي مئة بالمئة؟</a>
+    <p>قارن المخطّطون عدد التلاميذ المسجلين بتقدير عدد السكان في أعمار محددة. يتجاوز العدد الأول الثاني بأكثر من أربعة آلاف، وفي طريقة بناء المقام مفتاح لقراءة النتيجة.</p>
+  </li><li>
+    <div class="record-meta">التعليم المهني</div>
+    <a class="record-title" href="article-vocational-classes.html">الثانويات المهنية في منطقة التل</a>
+    <p>تظهر في ملحق التعليم ثماني ثانويات مهنية من أصل ثماني عشرة مدرسة ثانوية في المنطقة. وكان وزنها في عدد الطلاب أقل من وزنها في عدد المدارس.</p>
+  </li><li>
+    <div class="record-meta">تخطيط المدارس</div>
+    <a class="record-title" href="article-school-models.html">عدد الصفوف وعدد المدارس في خطة ناحية التل</a>
+    <p>في صف ناحية المركز لمرحلة ٢٠٢٥ يظهر احتياج مقدّر بمئة وواحد من الصفوف في الحلقة الأولى. يرد في الجدول التالي رقم أصغر بكثير عند تحويل الوحدة إلى مدارس.</p>
+  </li><li>
+    <div class="record-meta">الرعاية الأولية</div>
+    <a class="record-title" href="article-primary-centres.html">اثنا عشر مركزًا صحيًا في إحصاء المنطقة</a>
+    <p>يرد عدد مراكز وزارة الصحة في منطقة التل في ملحق مؤرّخ بسنة ٢٠٠٦. وتعود قاعدة السكان إلى عام ٢٠٠٤، فتظهر قيمة تقريبية للتغطية في خريطة الخدمات.</p>
+  </li><li>
+    <div class="record-meta">تاريخ المشافي</div>
+    <a class="record-title" href="article-regional-beds.html">حين كانت أسرّة المشافي المحصاة في المنطقة كلها خاصة</a>
+    <p>في إحصاء ٢٠٠٥ لريف دمشق تنفرد خانة القطاع الخاص بتسجيل ثلاثة مشافٍ في المنطقة فيها ستة وسبعون سريرًا. وتأتي الإشارة إلى مشروع وزارة الصحة في فقرة تتحدث عن البناء.</p>
+  </li><li>
+    <div class="record-meta">توزيع الرعاية</div>
+    <a class="record-title" href="article-health-phases.html">تسعة عشر مرفقًا للرعاية في سيناريو ناحية المركز</a>
+    <p>في مقترح سنة ٢٠٠٨ تتركز كل الإضافات المحسوبة لمنطقة التل في ناحية مركزها. يصف الجدول حاجة مقدرة في أربع مراحل متتابعة، ويختلف عن جدول حصر المراكز القائمة.</p>
+  </li><li>
+    <div class="record-meta">أحجام المشافي</div>
+    <a class="record-title" href="article-hospital-scenario.html">كيف وُزّعت مشافي المستقبل بين المركز وصيدنايا ورنكوس؟</a>
+    <p>أحصى نموذج دمشق الكبرى حاجة إضافية إلى خمسة عشر مشفى في منطقة التل وصولًا إلى ٢٠٢٥. يبدأ الحساب بعد استبعاد ما كان قائمًا وما سبق إدراجه في الخطة الخمسية العاشرة.</p>
+  </li><li>
+    <div class="record-meta">المساحات العامة</div>
+    <a class="record-title" href="article-park-area.html">نصيب الفرد من الحدائق في حسابات منطقة التل</a>
+    <p>تربط خطة ريف دمشق زيادة حصة الفرد بأراضٍ ينبغي إعدادها حدائق. وتفرد لمنطقة التل صفًا تتدرج فيه المساحات الجديدة عبر أربع مراحل.</p>
+  </li><li>
+    <div class="record-meta">تاريخ الجمعيات</div>
+    <a class="record-title" href="article-charity-mandate.html">من تشمل رعاية إنعاش الفقير في التل؟</a>
+    <p>يرجع رئيس مجلس الإدارة تأسيس الجمعية إلى سنة ١٩٧١. ويضع تعريفها الإلكتروني الإقامة في المدينة إلى جانب الانتماء إليها، ويعدد أوجه مساعدة تتجاوز تقديم الطعام.</p>
+  </li><li>
+    <div class="record-meta">الطب الأهلي</div>
+    <a class="record-title" href="article-charity-clinic.html">مركز الجمعية الطبي في بيدر السلطاني</a>
+    <p>تضع رواية كمال عرنوس إنشاء المركز في ٢٠٠٣. ويعيّن طلب شراء جهاز عيني موقع المركز في بيدر السلطاني، ويظهر اسم العيادة في دليل الخدمات.</p>
   </li></ul></section><section class="period" id="recent"><div class="section-heading"><h2>من ٢٠١١ إلى اليوم</h2></div>
       <p>تبدأ التغطية بالوثائق المؤرخة المتاحة. يُميّز وصف ما ورد فيها عن إثبات وقوعه ميدانيًا.</p><ul class="record-list"><li>
     <div class="record-meta">الذاكرة والعمل</div>
@@ -611,6 +680,58 @@
     <div class="record-meta">العلاقة مع الجمعيات</div>
     <a class="record-title" href="article-mariam-district.html">رياض مريم بين مكتب المنطقة وتكريم المتطوعين</a>
     <p>يرد اسم رياض مريم في خبر نشرته جمعية إنعاش الفقير عن زيارة إلى مكتبه، وبصيغة أطول في كلام عن «كفو». تنتمي الشهادتان إلى مستويين من العمل الأهلي في التل.</p>
+  </li><li>
+    <div class="record-meta">تاريخ افتتاح المشفى</div>
+    <a class="record-title" href="article-tal-hospital-opening.html">يوم التدشين في مشفى التل الوطني سنة ٢٠٢٠</a>
+    <p>تضع تغطية الوطن في ١٨ تشرين الثاني ٢٠٢٠ التدشين والجاهزية في يومين متتابعين. وتصف أعمال تأهيل وتجهيز في مشفى تُؤرّخ خطة أقدم لمشروع عام في ناحيته.</p>
+  </li><li>
+    <div class="record-meta">الكلية الصناعية</div>
+    <a class="record-title" href="article-dialysis-machines.html">أجهزة غسيل الكلية بين افتتاحين في التل</a>
+    <p>تَرِد الكلية في وصف المشفى سنة ٢٠٢٠ ثم يتصدر افتتاح قسمها أخبار شباط ٢٠٢٥، وفي العام اللاحق تصل أجهزة أخرى. يتبدّل معنى الرقم بين حجم التجهيز في لحظة واحدة وما أضيف إليه.</p>
+  </li><li>
+    <div class="record-meta">الإسعاف والنقل</div>
+    <a class="record-title" href="article-emergency-capacity.html">من سرير الإسعاف إلى سيارة الإحالة</a>
+    <p>تُظهر تغطية افتتاح الإسعاف في شباط ٢٠٢٥ كيف يجتمع عدد محدود من الأسرة مع تقدير بآلاف الحالات في الشهر. وتتناول تغطية لاحقة مرحلة أخرى من الرحلة تتعلق بالنقل.</p>
+  </li><li>
+    <div class="record-meta">التأهيل لسوق العمل</div>
+    <a class="record-title" href="article-charity-training.html">البرمجة واللغات في مركز التدريب المهني</a>
+    <p>تجمع صفحة التدريب في الجمعية بين دورات مرتبطة بالعمر وأخرى تصف المهارة، وتعلن إتاحة التعلم برسوم مخفضة. يختلف هذا الباب عن التعليم المهني النظامي الذي تحصيه جداول المنطقة.</p>
+  </li><li>
+    <div class="record-meta">الأبنية التعليمية</div>
+    <a class="record-title" href="article-boys-secondary.html">عودة طلاب ثانوية التل للبنين بعد الترميم</a>
+    <p>في ١٦ أيلول ٢٠٢٤ غطت صحيفتان إعادة افتتاح ثانوية التل الرسمية للبنين. تتجاوز إحداهما مراسم الحضور إلى معاينة سير الدراسة داخل الصفوف.</p>
+  </li><li>
+    <div class="record-meta">حدائق المدارس</div>
+    <a class="record-title" href="article-plants-classrooms.html">من الحديقة إلى الغرفة في مدارس منين</a>
+    <p>تبدأ تغطية تشرين الثاني ٢٠٢٢ بالتل ثم تعرض مثالًا بأسماء محددة في منين. ويصف مسؤولان في التربية صلة الزراعة ودروس البيئة بالحياة اليومية داخل المدرسة.</p>
+  </li><li>
+    <div class="record-meta">إنتاج الخبز</div>
+    <a class="record-title" href="article-bakery-water.html">خزّانات الماء في خبر مخبز التل</a>
+    <p>تظهر التل في نهاية قائمة مؤرخة في تموز ٢٠٢٥ عن أعمال المخابز في سبع محافظات. يخصها من القائمة تزويد المخبز بخزانات ماء، فيما تتصل خطوط الإنتاج بمواضع أخرى.</p>
+  </li><li>
+    <div class="record-meta">توزيع الكهرباء</div>
+    <a class="record-title" href="article-tal-electric-centre.html">مركز تحويل التل في خبر عن ببيلا والعبادة</a>
+    <p>تضع تغطية نهاية ٢٠٢٥ محولتين في عنوانها، وتصف في متنها مشروع مركز تحويل جديد في مدينة التل. يخص المركز رقم مئتي كيلو فولت أمبير.</p>
+  </li><li>
+    <div class="record-meta">الصناعات الحجرية</div>
+    <a class="record-title" href="article-marble-workshops.html">نشر الرخام وجَلْيه في دليل منشآت التل</a>
+    <p>تتطابق أوصاف الإنتاج تقريبًا في بطاقتين تحملان اسمين تجاريين مختلفين في التل. وتضيفان إلى أخبار استخراج الحجر والعمل في البناء مجموعة أفعال تتعلق بإعداد سطحه وشكله.</p>
+  </li><li>
+    <div class="record-meta">معالم المساجد</div>
+    <a class="record-title" href="article-manshiya-minaret.html">مئذنة المنشية في فهرس آذار ويوميات تموز</a>
+    <p>تضع الذاكرة السورية على صفحتين من نوعين مختلفين خبرًا عن المئذنة نفسها بالاسم. يُظهر اختلاف التاريخ والعنوان كيف تظهر معالم المدينة في أرشيف النشاط المدني.</p>
+  </li><li>
+    <div class="record-meta">التكافل في رمضان</div>
+    <a class="record-title" href="article-ramadan-baskets.html">السلة والأسرة في أخبار رمضان الخير في التل</a>
+    <p>تستعمل جمعية إنعاش الفقير في عنوان خبر عدد العائلات، وفي تحديث آخر عدد السلال الموزعة. يختلف ما تسمح به كل وحدة من وصف حجم العطاء في شهر رمضان.</p>
+  </li><li>
+    <div class="record-meta">الأسواق والحراك المدني</div>
+    <a class="record-title" href="article-shops-strike.html">المحالّ والإضراب في سجل التل وحرنة</a>
+    <p>يقرن ملخّص اليوم الأول من كانون الأول ٢٠١٢ التل بالكسوة في ريف دمشق. ويورد تسجيل مؤرشف منفصل اسمي التل وحرنة الشرقية في خبر حداد، ما يفرض التمييز بين مناسبتين عند البحث عن إغلاق المحال.</p>
+  </li><li>
+    <div class="record-meta">الزخرفة</div>
+    <a class="record-title" href="article-wood-inlay.html">الصدف والورد الشامي في كتلة حرفية بالتل</a>
+    <p>يربط تقرير البناء بين ورش التل والحفر والتطعيم والموزاييك. ويضع عرفات أوغاباشي مجموعة من أصحاب المهن التراثية في كتلة واحدة من المنطقة الصناعية والحرفية.</p>
   </li></ul></section>
   </div></main>
   <footer class="shell site-footer">
