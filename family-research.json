@@ -189,6 +189,285 @@
         "family-blog"
       ],
       "profile": "ahmad-sculptor"
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-014",
+      "text": "يضع المعجم المحلي برغلة ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-014",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم برغلة"
+          }
+        ],
+        "gap": "يظهر برغلة في صف ٣١ وفي تسمية مجموعة محمود عثمان برغلة. بقي الجيل الذي يصل ذلك الاسم بالأحمر محتاجًا إلى قيد يذكر العلاقة.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-063",
+      "text": "يضع المعجم المحلي الدسوقي ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-063",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم الدسوقي"
+          }
+        ],
+        "gap": "يظهر الدسوقي في عنوان مجموعة للمشاع وفي تبويب الأحمر. تُطلب وثيقة تسمي شخصًا من الفرع مع صلة النسب؛ رئاسة مجموعة تثبت سياق الأرض.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-205",
+      "text": "يضع المعجم المحلي مرعي ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-205",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم مرعي"
+          }
+        ],
+        "gap": "يسمي المعجم مرعي ضمن فروع الأحمر. تُطلب حجة تضبط كون مرعي لقبًا للأسرة المقصودة مع اسم الأب أو الجد.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-025",
+      "text": "يضع المعجم المحلي بكري ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-025",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم بكري"
+          }
+        ],
+        "gap": "يسجل الجدول بكري في الصف ٤٠. يجب تعيين الأب والجد في قيد مستقل قبل وصل أصحاب الصف بفرع الأحمر المذكور في المعجم.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-209",
+      "text": "يضع المعجم المحلي فرعون ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-209",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم فرعون"
+          }
+        ],
+        "gap": "يظهر فرعون في قسم الدسوقي وفي الصف ٤٢. صلة الفرع بالأحمر واردة في المعجم، ولا يحسمها الاشتراك في قسم عقاري.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-298",
+      "text": "يضع المعجم المحلي عبودة ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-298",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم عبودة"
+          }
+        ],
+        "gap": "تظهر عبودة في قائمة الفروع تحت الأحمر. يُطلب اسم الشخص والفرع في وثيقة تؤرخ استعمال عبودة لقبًا.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-103",
+      "text": "يضع المعجم المحلي شاهين ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-103",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم شاهين"
+          }
+        ],
+        "gap": "يمكن مقابلة الاسم في عدّ المشاع مع فقرة المعجم. تبقى الصلة بجيل من الأحمر بحاجة إلى نص يذكر علاقة القرابة بوضوح.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-299",
+      "text": "يضع المعجم المحلي سعد ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-299",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم سعد"
+          }
+        ],
+        "gap": "يذكر المعجم سعد تحت الأحمر. يُبحث عن وثيقة تُميّز اسم الجد سعد من لقب فرع يحمل الاسم ومن المدخل سعيد.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-300",
+      "text": "يضع المعجم المحلي دياب ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-300",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم دياب"
+          }
+        ],
+        "gap": "يضع المعجم دياب في قائمة الفروع ويظهر «دياب الأحمر» في اسم أبوي ضمن المشاع. يحتاج الربط إلى تسلسل أشخاص مؤرّخ.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-073",
+      "text": "يضع المعجم المحلي رمضان ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-073",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم رمضان"
+          }
+        ],
+        "gap": "يحمل الجدول رسم رمضان في الصفين ٢٠ و١٧٤. يُطلب ذكر كامل يبيّن إن كان أحدهما الفرع المقصود. يبقى «رمضان الأحمر» مدخلًا في الصف ٣٧.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-204",
+      "text": "يضع المعجم المحلي غنوم ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-204",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم غنوم"
+          }
+        ],
+        "gap": "يفرد الجدول غنوم في العدّ ويلحقه المعجم بالأحمر. يلزم شاهد يوضح جهة اتصال غنوم بالأحمر وتاريخ أول استعمال للاسم المركب.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-208",
+      "text": "يضع المعجم المحلي مستو ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-208",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم مستو"
+          }
+        ],
+        "gap": "ورد مستو في قسمي الدسوقي وأحمد سلامة. يخص النص العقاري كل موضع بحصته، وتحتاج صلة الفرع بالأحمر إلى ذكر نسب صريح.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-301",
+      "text": "يضع المعجم المحلي ملكة ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-301",
+      "refs": [
+        "family-dictionary",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم ملكة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "الصف ٣٦، رسم ملكه"
+          }
+        ],
+        "gap": "يذكر المعجم ملكة، ويأتي «ملكه» في الصف ٣٦ للمشاع. تُحفظ الصيغتان إلى حين مقابلة وثيقة تضبط الرسم وصلة الفرع.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-087": [
@@ -298,6 +577,243 @@
         "gap": "تُبحث صورة الحجة لإثبات الرسم الكامل، ويبقى نسب فروع السوادي اللاحقة مسألة مستقلة.",
         "question": "court-originals"
       }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-002",
+      "text": "يضع المعجم المحلي أبو خرمة ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-002",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم أبو خرمة"
+          }
+        ],
+        "gap": "صيغة أبو خرمة في المعجم، وخرمة السوادي في صف ٨٩، وخرمة في قائمتين من المشاع. تُطلب صيغة الاسم كاملة مع اسم الأب في قيد واحد قبل ربط الرسوم الثلاثة.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-033",
+      "text": "يضع المعجم المحلي الجوجو ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-033",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم الجوجو"
+          }
+        ],
+        "gap": "يكتب المعجم «الجوجو». تُراجع كتابة اللفظ في سجل محلي مؤرخ قبل وصل جميع حاملي الرسم بالسوادي.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-056",
+      "text": "يضع المعجم المحلي خلف ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-056",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم خلف"
+          }
+        ],
+        "gap": "يظهر خلف مجردًا وفي عنوان صف «خلف السوادي» في الجدول. يلزم نص يتابع الشخص أو الجيل نفسه حتى تُثبت الصلة التي يرويها المعجم.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-113",
+      "text": "يضع المعجم المحلي الصمل ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-113",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم الصمل"
+          }
+        ],
+        "gap": "يسجل المعجم الصمل ضمن الفروع. تُطلب حجة أو وقف يقرن اللقب بالسوادي في الاسم الكامل ويحدد موضع استعماله.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-302",
+      "text": "يضع المعجم المحلي عوض ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-302",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم عوض"
+          }
+        ],
+        "gap": "يقول المعجم عوض ضمن الفروع، بينما يسمي الجدول صف عوض السوادي. تُطلب حجة توضح هل يُقصد الاسم الشخصي أو عنوان الفرع في كل موضع.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-219",
+      "text": "يضع المعجم المحلي فجلة ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-219",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم فجلة"
+          }
+        ],
+        "gap": "يسجل الجدول فجلة في صف ٩٢ ويذكره سرد المشاع في مجموعة أحمد عوض السوادي. تُطلب وثيقة تبين علاقة النسب بغير القرينة العقارية.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-222",
+      "text": "يضع المعجم المحلي عمورة ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-222",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم عمورة"
+          }
+        ],
+        "gap": "ذكر عمورة يقع في مجموعتي بشير وعوض السوادي، وفي صف ٩٥. تبقى صلة أصحاب الحصص بالفرع الذي يسميه المعجم غير متعينة.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-303",
+      "text": "يضع المعجم المحلي الشيخ ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-303",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم الشيخ"
+          }
+        ],
+        "gap": "تأتي «الشيخ» في نصوص العصر صفة اجتماعية أيضًا. يحتاج ربطها بكل أصحاب صف «الشيخ السوادي» إلى أصل يحدد وظيفة اللفظ ووجه القرابة.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-089",
+      "text": "يضع المعجم المحلي سعيد ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-089",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم سعيد"
+          }
+        ],
+        "gap": "يُقرأ سعيد اسمًا لشخص في المشاع، بينما يسجل الجدول «سعيد السوادي» تحت رقم ٩٣. يطلب شاهد صريح لتمييز حامل اللقب من شخص اسمه سعيد.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-148",
+      "text": "يضع المعجم المحلي كوجك ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-148",
+      "refs": [
+        "family-dictionary",
+        "alawi-review"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم كوجك"
+          },
+          {
+            "source": "alawi-review",
+            "type": "contextual",
+            "locator": "ص ١٢٠، خبر شهرة محمد السوادي في السجل ٦٣ والوثيقة ٢٠٢"
+          }
+        ],
+        "gap": "تسمّي إحالة ١١٤١ هـ رجلًا من السوادي اشتهر بكوجك شيخ. يلزم أصل الحجة وشواهد لأجيال لاحقة قبل تعميم الصلة على كل حامل للقب كوجك.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-304",
+      "text": "يضع المعجم المحلي أبو غنمة ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-304",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم أبو غنمة"
+          }
+        ],
+        "gap": "يحفظ المعجم تركيب أبي غنمة في قائمة السوادي. تُراجع صيغة الكنية في قيد مؤرخ لتحديد وقت استعمالها اسمًا لفرع مستقل.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-148": [
@@ -341,6 +857,33 @@
         "question": "court-originals"
       },
       "profile": "kuchuk-shaykh"
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-087",
+      "text": "يضع المعجم المحلي كوجك ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-087",
+      "refs": [
+        "family-dictionary",
+        "alawi-review"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم كوجك"
+          },
+          {
+            "source": "alawi-review",
+            "type": "contextual",
+            "locator": "ص ١٢٠، خبر شهرة محمد السوادي في السجل ٦٣ والوثيقة ٢٠٢"
+          }
+        ],
+        "gap": "تسمّي إحالة ١١٤١ هـ رجلًا من السوادي اشتهر بكوجك شيخ. يلزم أصل الحجة وشواهد لأجيال لاحقة قبل تعميم الصلة على كل حامل للقب كوجك.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-113": [
@@ -368,6 +911,27 @@
         "representation-1994",
         "sammal-gazette"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-087",
+      "text": "يضع المعجم المحلي الصمل ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-087",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم الصمل"
+          }
+        ],
+        "gap": "يسجل المعجم الصمل ضمن الفروع. تُطلب حجة أو وقف يقرن اللقب بالسوادي في الاسم الكامل ويحدد موضع استعماله.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-140": [
@@ -644,6 +1208,69 @@
         "family-dictionary",
         "family-blog"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-051",
+      "text": "يضع المعجم المحلي حمودة ضمن فروع الشلبي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-051",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الشلبي في المعجم، فقرة الفروع، رسم حمودة"
+          }
+        ],
+        "gap": "ظهر حمودة في قائمة حرنة كذلك. ويلزم نص يوضح هل يخص المدخلان شخصًا أو فرعًا واحدًا من الشلبي أو استعمالين مختلفين.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-297",
+      "text": "يضع المعجم المحلي أسعد ضمن فروع الشلبي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-297",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الشلبي في المعجم، فقرة الفروع، رسم أسعد"
+          }
+        ],
+        "gap": "يأتي أسعد في مدخل للاذقاني وفي فقرة الشلبي. يلزم شاهد يحدد أي استعمال هو اسم الفرع وأيهما اسم شخص.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-305",
+      "text": "يضع المعجم المحلي طريش ضمن فروع الشلبي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-305",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الشلبي في المعجم، فقرة الفروع، رسم طريش"
+          }
+        ],
+        "gap": "يرد طريش في الشلبي ويختلف رسمه عن الأطرش. لا يُجمع المدخلان بغير قيد يصرّح بتغير اللقب أو الصلة.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-055": [
@@ -895,6 +1522,60 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-199",
+      "text": "يضع المعجم المحلي العدس ضمن فروع الطحان في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-199",
+      "refs": [
+        "family-dictionary",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الطحان في المعجم، فقرة الفروع، رسم العدس"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "صف العدس وتعليق جمع صفوف الطحان"
+          }
+        ],
+        "gap": "يفصل جدول المشاع العدس في صف مستقل ثم يجمعه التعليق مع الطحان. تُطلب وثيقة تحدد نسب الفرع وتفصله عن الرسم التاريخي «العداس».",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-200",
+      "text": "يضع المعجم المحلي فرحاتية ضمن فروع الطحان في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-200",
+      "refs": [
+        "family-dictionary",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الطحان في المعجم، فقرة الفروع، رسم فرحاتية"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "الصف ٩ وتعليق جمع صفوف الطحان"
+          }
+        ],
+        "gap": "ترد فرحاتية في قسم محمود دياب الطحان ويخصها الجدول بصف ٩. يحتاج الربط بين المدخلين وجميع أجيال الفرع إلى وثيقة عائلية مؤرخة.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-127": [
@@ -1404,6 +2085,54 @@
         "family-dictionary",
         "commons-1940"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-022",
+      "text": "يضع المعجم المحلي البدوي ضمن فروع السحلي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-022",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السحلي في المعجم، فقرة الفروع، رسم البدوي"
+          }
+        ],
+        "gap": "تُقرأ الصيغة «البدوي» في مدخل السحلي. يحتاج التحقق إلى شاهدٍ يذكرها لقبًا للفرع، إذ يستعمل البدوي أيضًا وصفًا أو اسمًا في مواضع أخرى.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-064",
+      "text": "يضع المعجم المحلي درباع ضمن فروع السحلي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-064",
+      "refs": [
+        "family-dictionary",
+        "commons-1940"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السحلي في المعجم، فقرة الفروع، رسم درباع"
+          },
+          {
+            "source": "commons-1940",
+            "type": "contextual",
+            "locator": "مجموعة مصطفى درباع السحلي، رسم اللقب المركب في رأس القسم"
+          }
+        ],
+        "gap": "يظهر التركيب «درباع السحلي» في تسمية مجموعة من المشاع. يلزم قيد إضافي يعيّن كيف انتقل اللقب داخل فرع عبر الأجيال.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-164": [
@@ -1511,6 +2240,48 @@
         "erth-othman-afaa",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-306",
+      "text": "يضع المعجم المحلي آغا ضمن فروع عثمان في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-306",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل عثمان في المعجم، فقرة الفروع، رسم آغا"
+          }
+        ],
+        "gap": "آغا لقب رتبة أيضًا. يُبحث عن قيد يجمع الرسم وعثمان ويبيّن اسم الشخص واللقب وكونهما مستعملين للأسرة عبر جيلين.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-307",
+      "text": "يضع المعجم المحلي عصمان طره ضمن فروع عثمان في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-307",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل عثمان في المعجم، فقرة الفروع، رسم عصمان طره"
+          }
+        ],
+        "gap": "«عصمان طره» هو الرسم الوارد في المعجم. يُطلب اسمٌ كامل في وثيقة عائلية تضبط الرسم وعلاقته بعثمان.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-018": [
@@ -1735,6 +2506,33 @@
         "gap": "تتكرر معتوق في قوائم التل والمشاع. يُطلب اسم الفرد الكامل والموضع المحدد في الحجة قبل ربط معتوق حرنة برأس مجموعة أو بفرع من التل.",
         "question": "harna-family-registers"
       }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-104",
+      "text": "يضع المعجم المحلي شمو ضمن فروع معتوق في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-104",
+      "refs": [
+        "family-dictionary",
+        "commons-1940"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل معتوق في المعجم، فقرة الفروع، رسم شمو"
+          },
+          {
+            "source": "commons-1940",
+            "type": "contextual",
+            "locator": "مجموعة محمد شمو معتوق، اجتماع الرسمين في رأس القسم"
+          }
+        ],
+        "gap": "رأس مجموعة المشاع يحمل محمد شمو معتوق. هذا موضع لاجتماع الرسمين، ويحتاج إثبات صلة الفرع إلى سند يربطه بوالده أو بأحد الأجيال.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-104": [
@@ -1761,6 +2559,33 @@
         "tal-khaddour",
         "town-families"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-171",
+      "text": "يضع المعجم المحلي شمو ضمن فروع معتوق في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-171",
+      "refs": [
+        "family-dictionary",
+        "commons-1940"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل معتوق في المعجم، فقرة الفروع، رسم شمو"
+          },
+          {
+            "source": "commons-1940",
+            "type": "contextual",
+            "locator": "مجموعة محمد شمو معتوق، اجتماع الرسمين في رأس القسم"
+          }
+        ],
+        "gap": "رأس مجموعة المشاع يحمل محمد شمو معتوق. هذا موضع لاجتماع الرسمين، ويحتاج إثبات صلة الفرع إلى سند يربطه بوالده أو بأحد الأجيال.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-118": [
@@ -1771,6 +2596,48 @@
         "family-dictionary",
         "family-blog"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-054",
+      "text": "يضع المعجم المحلي خزمة ضمن فروع طالب في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-054",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل طالب في المعجم، فقرة الفروع، رسم خزمة"
+          }
+        ],
+        "gap": "ينسب المعجم خزمة إلى طالب. تكرر المدونة الفروع في مدخلي طالب وطلب، لذلك يُطلب قيد يجمع شكل الاسم الكامل والمكان واسم الأب.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-168",
+      "text": "يضع المعجم المحلي المؤذن ضمن فروع طالب في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-168",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل طالب في المعجم، فقرة الفروع، رسم المؤذن"
+          }
+        ],
+        "gap": "يظهر المؤذن مستقلاً ضمن مجموعة سلعس في المشاع. العلاقة بطالب مذكورة في المعجم، وتحتاج قيدًا يعرف الفرع وعلاقة الاسم بمهنة التأذين.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-197": [
@@ -1839,6 +2706,27 @@
         "family-dictionary",
         "family-index"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-100",
+      "text": "يضع المعجم المحلي أسعد ضمن فروع الشلبي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-100",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الشلبي في المعجم، فقرة الفروع، رسم أسعد"
+          }
+        ],
+        "gap": "يأتي أسعد في مدخل للاذقاني وفي فقرة الشلبي. يلزم شاهد يحدد أي استعمال هو اسم الفرع وأيهما اسم شخص.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-159": [
@@ -1926,6 +2814,27 @@
         "family-dictionary",
         "residents-local"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-119",
+      "text": "يضع المعجم المحلي عابدة ضمن فروع شربط في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-119",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل شربط في المعجم، فقرة الفروع، رسم عابدة"
+          }
+        ],
+        "gap": "يذكر المعجم عابدة ضمن فروع شربط. يحتاج تحديد بداية استعمال اللقب وموطنه إلى شاهد مستقل يربط الرسمين صراحة.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-051": [
@@ -1962,6 +2871,27 @@
         ],
         "gap": "صيغة حمودة قد تكون اسمًا للفرد. يُطلب اسم الأب وعبارة النسبة إلى حرنة لتمييزه من ورود اللفظ في أخبار التل الأخرى.",
         "question": "harna-family-registers"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-100",
+      "text": "يضع المعجم المحلي حمودة ضمن فروع الشلبي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-100",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الشلبي في المعجم، فقرة الفروع، رسم حمودة"
+          }
+        ],
+        "gap": "ظهر حمودة في قائمة حرنة كذلك. ويلزم نص يوضح هل يخص المدخلان شخصًا أو فرعًا واحدًا من الشلبي أو استعمالين مختلفين.",
+        "question": "family-branch-records"
       }
     }
   ],
@@ -2008,6 +2938,48 @@
         "erth-origins",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-308",
+      "text": "يضع المعجم المحلي السايح ضمن فروع هلال في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-308",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل هلال في المعجم، فقرة الفروع، رسم السايح"
+          }
+        ],
+        "gap": "يذكر المعجم السايح تحت هلال. يلزم شاهد يسمي فرع هلال بلفظ السايح مع تاريخ أو قرينة موطن لتعيين امتداده.",
+        "question": "family-branch-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-288",
+      "text": "يضع المعجم المحلي الكويس ضمن فروع هلال في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-288",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل هلال في المعجم، فقرة الفروع، رسم الكويس"
+          }
+        ],
+        "gap": "المعجم يصرح بالفرع، بينما يذكر نص السكان خبر خروج من التل. يلزم شاهد يعيّن الجيل والقرابة، ويحتاج تحديد الهجرة إلى تاريخ ووجهة.",
+        "question": "kawais-branch"
+      }
     }
   ],
   "family-031": [
@@ -2399,6 +3371,33 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-115",
+      "text": "يضع المعجم المحلي العدس ضمن فروع الطحان في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-115",
+      "refs": [
+        "family-dictionary",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الطحان في المعجم، فقرة الفروع، رسم العدس"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "صف العدس وتعليق جمع صفوف الطحان"
+          }
+        ],
+        "gap": "يفصل جدول المشاع العدس في صف مستقل ثم يجمعه التعليق مع الطحان. تُطلب وثيقة تحدد نسب الفرع وتفصله عن الرسم التاريخي «العداس».",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-281": [
@@ -3090,6 +4089,27 @@
         "town-families",
         "representation-1994"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-013",
+      "text": "يضع المعجم المحلي دياب ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-013",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم دياب"
+          }
+        ],
+        "gap": "يضع المعجم دياب في قائمة الفروع ويظهر «دياب الأحمر» في اسم أبوي ضمن المشاع. يحتاج الربط إلى تسلسل أشخاص مؤرّخ.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-121": [
@@ -3395,6 +4415,33 @@
       "refs": [
         "barmo-business"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-311",
+      "text": "تربط إفادة معجم الأسماء العائلية برمو في التل باسم شاهرلي، وتورد بطاقة شاهرلي رواية الفرع بالمعجم نفسه.",
+      "relatedFamily": "family-311",
+      "refs": [
+        "barmo-name",
+        "shaharli-name"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "barmo-name",
+            "type": "text",
+            "locator": "بطاقة برمو، موطن التل وأصل شاهرلي"
+          },
+          {
+            "source": "shaharli-name",
+            "type": "contextual",
+            "locator": "بطاقة شاهرلي من تاريخ الإفادة نفسه، خبر فرع التل"
+          }
+        ],
+        "gap": "الإفادتان باسم متقارب في اليوم نفسه. تُطلب وثيقة مؤرخة تذكر برمو وشاهرلي معًا أو تعيّن زمن الانتقال واستعمال اللقب في التل.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-311": [
@@ -3413,6 +4460,33 @@
         "barmo-name",
         "shaharli-name"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-017",
+      "text": "تربط إفادة معجم الأسماء العائلية برمو في التل باسم شاهرلي، وتورد بطاقة شاهرلي رواية الفرع بالمعجم نفسه.",
+      "relatedFamily": "family-017",
+      "refs": [
+        "barmo-name",
+        "shaharli-name"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "barmo-name",
+            "type": "text",
+            "locator": "بطاقة برمو، موطن التل وأصل شاهرلي"
+          },
+          {
+            "source": "shaharli-name",
+            "type": "contextual",
+            "locator": "بطاقة شاهرلي من تاريخ الإفادة نفسه، خبر فرع التل"
+          }
+        ],
+        "gap": "الإفادتان باسم متقارب في اليوم نفسه. تُطلب وثيقة مؤرخة تذكر برمو وشاهرلي معًا أو تعيّن زمن الانتقال واستعمال اللقب في التل.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-022": [
@@ -3433,6 +4507,27 @@
         "badawi-sana"
       ],
       "profile": "anas-badawi"
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-093",
+      "text": "يضع المعجم المحلي البدوي ضمن فروع السحلي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-093",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السحلي في المعجم، فقرة الفروع، رسم البدوي"
+          }
+        ],
+        "gap": "تُقرأ الصيغة «البدوي» في مدخل السحلي. يحتاج التحقق إلى شاهدٍ يذكرها لقبًا للفرع، إذ يستعمل البدوي أيضًا وصفًا أو اسمًا في مواضع أخرى.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-298": [
@@ -3444,6 +4539,27 @@
         "family-blog",
         "town-families"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-013",
+      "text": "يضع المعجم المحلي عبودة ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-013",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم عبودة"
+          }
+        ],
+        "gap": "تظهر عبودة في قائمة الفروع تحت الأحمر. يُطلب اسم الشخص والفرع في وثيقة تؤرخ استعمال عبودة لقبًا.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-299": [
@@ -3454,6 +4570,27 @@
         "family-dictionary",
         "family-blog"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-013",
+      "text": "يضع المعجم المحلي سعد ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-013",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم سعد"
+          }
+        ],
+        "gap": "يذكر المعجم سعد تحت الأحمر. يُبحث عن وثيقة تُميّز اسم الجد سعد من لقب فرع يحمل الاسم ومن المدخل سعيد.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-301": [
@@ -3464,6 +4601,33 @@
         "family-dictionary",
         "town-families"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-013",
+      "text": "يضع المعجم المحلي ملكة ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-013",
+      "refs": [
+        "family-dictionary",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم ملكة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "الصف ٣٦، رسم ملكه"
+          }
+        ],
+        "gap": "يذكر المعجم ملكة، ويأتي «ملكه» في الصف ٣٦ للمشاع. تُحفظ الصيغتان إلى حين مقابلة وثيقة تضبط الرسم وصلة الفرع.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-302": [
@@ -3475,6 +4639,27 @@
         "town-families",
         "commons-1940"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-087",
+      "text": "يضع المعجم المحلي عوض ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-087",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم عوض"
+          }
+        ],
+        "gap": "يقول المعجم عوض ضمن الفروع، بينما يسمي الجدول صف عوض السوادي. تُطلب حجة توضح هل يُقصد الاسم الشخصي أو عنوان الفرع في كل موضع.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-303": [
@@ -3486,6 +4671,27 @@
         "town-families",
         "alawi-review"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-087",
+      "text": "يضع المعجم المحلي الشيخ ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-087",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم الشيخ"
+          }
+        ],
+        "gap": "تأتي «الشيخ» في نصوص العصر صفة اجتماعية أيضًا. يحتاج ربطها بكل أصحاب صف «الشيخ السوادي» إلى أصل يحدد وظيفة اللفظ ووجه القرابة.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-304": [
@@ -3495,6 +4701,27 @@
       "refs": [
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-087",
+      "text": "يضع المعجم المحلي أبو غنمة ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-087",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم أبو غنمة"
+          }
+        ],
+        "gap": "يحفظ المعجم تركيب أبي غنمة في قائمة السوادي. تُراجع صيغة الكنية في قيد مؤرخ لتحديد وقت استعمالها اسمًا لفرع مستقل.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-305": [
@@ -3505,6 +4732,27 @@
         "family-dictionary",
         "family-blog"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-100",
+      "text": "يضع المعجم المحلي طريش ضمن فروع الشلبي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-100",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الشلبي في المعجم، فقرة الفروع، رسم طريش"
+          }
+        ],
+        "gap": "يرد طريش في الشلبي ويختلف رسمه عن الأطرش. لا يُجمع المدخلان بغير قيد يصرّح بتغير اللقب أو الصلة.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-306": [
@@ -3515,6 +4763,27 @@
         "family-dictionary",
         "town-families"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-131",
+      "text": "يضع المعجم المحلي آغا ضمن فروع عثمان في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-131",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل عثمان في المعجم، فقرة الفروع، رسم آغا"
+          }
+        ],
+        "gap": "آغا لقب رتبة أيضًا. يُبحث عن قيد يجمع الرسم وعثمان ويبيّن اسم الشخص واللقب وكونهما مستعملين للأسرة عبر جيلين.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-213": [
@@ -3555,6 +4824,27 @@
         "family-dictionary",
         "family-blog"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-131",
+      "text": "يضع المعجم المحلي عصمان طره ضمن فروع عثمان في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-131",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل عثمان في المعجم، فقرة الفروع، رسم عصمان طره"
+          }
+        ],
+        "gap": "«عصمان طره» هو الرسم الوارد في المعجم. يُطلب اسمٌ كامل في وثيقة عائلية تضبط الرسم وعلاقته بعثمان.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-308": [
@@ -3565,6 +4855,27 @@
         "family-dictionary",
         "family-blog"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-184",
+      "text": "يضع المعجم المحلي السايح ضمن فروع هلال في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-184",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل هلال في المعجم، فقرة الفروع، رسم السايح"
+          }
+        ],
+        "gap": "يذكر المعجم السايح تحت هلال. يلزم شاهد يسمي فرع هلال بلفظ السايح مع تاريخ أو قرينة موطن لتعيين امتداده.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-088": [
@@ -3835,6 +5146,27 @@
         "town-families",
         "family-blog"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-013",
+      "text": "يضع المعجم المحلي شاهين ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-013",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم شاهين"
+          }
+        ],
+        "gap": "يمكن مقابلة الاسم في عدّ المشاع مع فقرة المعجم. تبقى الصلة بجيل من الأحمر بحاجة إلى نص يذكر علاقة القرابة بوضوح.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-025": [
@@ -3846,6 +5178,27 @@
         "town-families",
         "family-blog"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-013",
+      "text": "يضع المعجم المحلي بكري ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-013",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم بكري"
+          }
+        ],
+        "gap": "يسجل الجدول بكري في الصف ٤٠. يجب تعيين الأب والجد في قيد مستقل قبل وصل أصحاب الصف بفرع الأحمر المذكور في المعجم.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-204": [
@@ -3857,6 +5210,27 @@
         "town-families",
         "family-blog"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-013",
+      "text": "يضع المعجم المحلي غنوم ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-013",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم غنوم"
+          }
+        ],
+        "gap": "يفرد الجدول غنوم في العدّ ويلحقه المعجم بالأحمر. يلزم شاهد يوضح جهة اتصال غنوم بالأحمر وتاريخ أول استعمال للاسم المركب.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-205": [
@@ -3868,6 +5242,27 @@
         "town-families",
         "family-blog"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-013",
+      "text": "يضع المعجم المحلي مرعي ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-013",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم مرعي"
+          }
+        ],
+        "gap": "يسمي المعجم مرعي ضمن فروع الأحمر. تُطلب حجة تضبط كون مرعي لقبًا للأسرة المقصودة مع اسم الأب أو الجد.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-064": [
@@ -3878,6 +5273,33 @@
         "commons-1940",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-093",
+      "text": "يضع المعجم المحلي درباع ضمن فروع السحلي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-093",
+      "refs": [
+        "family-dictionary",
+        "commons-1940"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السحلي في المعجم، فقرة الفروع، رسم درباع"
+          },
+          {
+            "source": "commons-1940",
+            "type": "contextual",
+            "locator": "مجموعة مصطفى درباع السحلي، رسم اللقب المركب في رأس القسم"
+          }
+        ],
+        "gap": "يظهر التركيب «درباع السحلي» في تسمية مجموعة من المشاع. يلزم قيد إضافي يعيّن كيف انتقل اللقب داخل فرع عبر الأجيال.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-284": [
@@ -3909,6 +5331,27 @@
         "family-blog"
       ],
       "profile": "barghala"
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-013",
+      "text": "يضع المعجم المحلي برغلة ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-013",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم برغلة"
+          }
+        ],
+        "gap": "يظهر برغلة في صف ٣١ وفي تسمية مجموعة محمود عثمان برغلة. بقي الجيل الذي يصل ذلك الاسم بالأحمر محتاجًا إلى قيد يذكر العلاقة.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-003": [
@@ -4161,6 +5604,27 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-087",
+      "text": "يضع المعجم المحلي الجوجو ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-087",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم الجوجو"
+          }
+        ],
+        "gap": "يكتب المعجم «الجوجو». تُراجع كتابة اللفظ في سجل محلي مؤرخ قبل وصل جميع حاملي الرسم بالسوادي.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-038": [
@@ -4294,6 +5758,27 @@
         "family-dictionary",
         "family-blog"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-118",
+      "text": "يضع المعجم المحلي خزمة ضمن فروع طالب في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-118",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل طالب في المعجم، فقرة الفروع، رسم خزمة"
+          }
+        ],
+        "gap": "ينسب المعجم خزمة إلى طالب. تكرر المدونة الفروع في مدخلي طالب وطلب، لذلك يُطلب قيد يجمع شكل الاسم الكامل والمكان واسم الأب.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-168": [
@@ -4313,6 +5798,27 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-118",
+      "text": "يضع المعجم المحلي المؤذن ضمن فروع طالب في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-118",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل طالب في المعجم، فقرة الفروع، رسم المؤذن"
+          }
+        ],
+        "gap": "يظهر المؤذن مستقلاً ضمن مجموعة سلعس في المشاع. العلاقة بطالب مذكورة في المعجم، وتحتاج قيدًا يعرف الفرع وعلاقة الاسم بمهنة التأذين.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-056": [
@@ -4324,6 +5830,27 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-087",
+      "text": "يضع المعجم المحلي خلف ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-087",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم خلف"
+          }
+        ],
+        "gap": "يظهر خلف مجردًا وفي عنوان صف «خلف السوادي» في الجدول. يلزم نص يتابع الشخص أو الجيل نفسه حتى تُثبت الصلة التي يرويها المعجم.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-063": [
@@ -4335,6 +5862,27 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-013",
+      "text": "يضع المعجم المحلي الدسوقي ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-013",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم الدسوقي"
+          }
+        ],
+        "gap": "يظهر الدسوقي في عنوان مجموعة للمشاع وفي تبويب الأحمر. تُطلب وثيقة تسمي شخصًا من الفرع مع صلة النسب؛ رئاسة مجموعة تثبت سياق الأرض.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-066": [
@@ -4417,6 +5965,27 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-013",
+      "text": "يضع المعجم المحلي رمضان ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-013",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم رمضان"
+          }
+        ],
+        "gap": "يحمل الجدول رسم رمضان في الصفين ٢٠ و١٧٤. يُطلب ذكر كامل يبيّن إن كان أحدهما الفرع المقصود. يبقى «رمضان الأحمر» مدخلًا في الصف ٣٧.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-074": [
@@ -4674,6 +6243,27 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-107",
+      "text": "يضع المعجم المحلي عابدة ضمن فروع شربط في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-107",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل شربط في المعجم، فقرة الفروع، رسم عابدة"
+          }
+        ],
+        "gap": "يذكر المعجم عابدة ضمن فروع شربط. يحتاج تحديد بداية استعمال اللقب وموطنه إلى شاهد مستقل يربط الرسمين صراحة.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-120": [
@@ -5152,6 +6742,33 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-115",
+      "text": "يضع المعجم المحلي فرحاتية ضمن فروع الطحان في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-115",
+      "refs": [
+        "family-dictionary",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الطحان في المعجم، فقرة الفروع، رسم فرحاتية"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "الصف ٩ وتعليق جمع صفوف الطحان"
+          }
+        ],
+        "gap": "ترد فرحاتية في قسم محمود دياب الطحان ويخصها الجدول بصف ٩. يحتاج الربط بين المدخلين وجميع أجيال الفرع إلى وثيقة عائلية مؤرخة.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-201": [
@@ -5312,6 +6929,27 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-013",
+      "text": "يضع المعجم المحلي مستو ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-013",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم مستو"
+          }
+        ],
+        "gap": "ورد مستو في قسمي الدسوقي وأحمد سلامة. يخص النص العقاري كل موضع بحصته، وتحتاج صلة الفرع بالأحمر إلى ذكر نسب صريح.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-209": [
@@ -5323,6 +6961,27 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-013",
+      "text": "يضع المعجم المحلي فرعون ضمن فروع الأحمر في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-013",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل الأحمر في المعجم، فقرة الفروع، رسم فرعون"
+          }
+        ],
+        "gap": "يظهر فرعون في قسم الدسوقي وفي الصف ٤٢. صلة الفرع بالأحمر واردة في المعجم، ولا يحسمها الاشتراك في قسم عقاري.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-212": [
@@ -5515,6 +7174,27 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-087",
+      "text": "يضع المعجم المحلي فجلة ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-087",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم فجلة"
+          }
+        ],
+        "gap": "يسجل الجدول فجلة في صف ٩٢ ويذكره سرد المشاع في مجموعة أحمد عوض السوادي. تُطلب وثيقة تبين علاقة النسب بغير القرينة العقارية.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-220": [
@@ -5587,6 +7267,27 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-087",
+      "text": "يضع المعجم المحلي عمورة ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-087",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم عمورة"
+          }
+        ],
+        "gap": "ذكر عمورة يقع في مجموعتي بشير وعوض السوادي، وفي صف ٩٥. تبقى صلة أصحاب الحصص بالفرع الذي يسميه المعجم غير متعينة.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-223": [
@@ -5819,6 +7520,27 @@
         "town-families",
         "commons-1940"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-087",
+      "text": "يضع المعجم المحلي أبو خرمة ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-087",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم أبو خرمة"
+          }
+        ],
+        "gap": "صيغة أبو خرمة في المعجم، وخرمة السوادي في صف ٨٩، وخرمة في قائمتين من المشاع. تُطلب صيغة الاسم كاملة مع اسم الأب في قيد واحد قبل ربط الرسوم الثلاثة.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-047": [
@@ -5840,6 +7562,27 @@
         "family-dictionary",
         "town-families"
       ]
+    },
+    {
+      "section": "branches",
+      "id": "branch-to-087",
+      "text": "يضع المعجم المحلي سعيد ضمن فروع السوادي في فقرة التعريف بالعائلة.",
+      "relatedFamily": "family-087",
+      "refs": [
+        "family-dictionary"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل السوادي في المعجم، فقرة الفروع، رسم سعيد"
+          }
+        ],
+        "gap": "يُقرأ سعيد اسمًا لشخص في المشاع، بينما يسجل الجدول «سعيد السوادي» تحت رقم ٩٣. يطلب شاهد صريح لتمييز حامل اللقب من شخص اسمه سعيد.",
+        "question": "family-branch-records"
+      }
     }
   ],
   "family-098": [
@@ -7447,7 +9190,8 @@
         ],
         "gap": "يلزم شاهد مستقل يعيّن جيلًا أو شخصًا يربط الفرع بهلال.",
         "question": "kawais-branch"
-      }
+      },
+      "relatedFamily": "family-184"
     },
     {
       "section": "places",

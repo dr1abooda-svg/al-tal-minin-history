@@ -156,6 +156,9 @@ function validateContent() {
       assert.ok(Object.hasOwn(familySections,note.section) && note.text, id);
       validateReferences(note);
       if(note.profile) assert.ok(entities.some(entity=>entity.id===note.profile),id);
+      if (note.relatedFamily) {
+        assert.ok(note.relatedFamily !== id && byFamily.has(note.relatedFamily), id);
+      }
       if (!note.assessment) continue;
       const {grade, witnesses, gap, question} = note.assessment;
       assert.match(note.id, /^[a-z][a-z0-9-]*$/);
@@ -163,6 +166,7 @@ function validateContent() {
       assessedIds.add(note.id);
       assert.ok(Object.hasOwn(familyGrades, grade) || (grade === "unresolved" && question), id);
       assert.deepEqual(witnesses.map(witness => witness.source), note.refs, id);
+      assert.equal(new Set(note.refs).size, note.refs.length, id);
       for (const witness of witnesses) {
         assert.ok(Object.hasOwn(witnessTypes, witness.type) && witness.locator?.trim(), id);
       }
@@ -615,7 +619,8 @@ function renderFamilySection(family, id, title) {
   const notes = (familyResearch[family.id] || []).filter(note => note.section === id);
   const evidence = id === "places" ? familyPlaceEvidence(family) : familyPageEvidence(family, id);
   const references = notes.map(note => `<div class="family-reading"${note.id ? ` id="claim-${html(note.id)}"` : ""}><p>${html(note.text)}
-    ${note.profile ? ` <a href="${entityPath(note.profile)}">بطاقة الشخصية</a>` : ""}</p>
+    ${note.profile ? ` <a href="${entityPath(note.profile)}">بطاقة الشخصية</a>` : ""}
+    ${note.relatedFamily ? ` · ${familyLink(note.relatedFamily)}` : ""}</p>
     ${note.assessment ? familyAssessment(note.assessment) : `<div class="proof">${citations(note.refs)}</div>`}</div>`).join("");
   return `<section id="${id}"><h2>${title}</h2>${references}${evidence}
     ${!references && (!evidence || id === "places") && familyGaps[id] ? `<p class="family-gap">${familyGaps[id]}</p>` : ""}</section>`;
