@@ -16,6 +16,12 @@
   const groups = document.querySelector("#search-groups");
   const status = document.querySelector("#search-status");
   const directory = document.querySelector("#article-directory");
+  const filters = document.querySelector("#search-filters");
+  const kind = document.querySelector("#search-kind");
+  const period = document.querySelector("#search-period");
+  const place = document.querySelector("#search-place");
+  const controls = [kind, period, place];
+  const groupNames = [...kind.options].slice(1).map(option => option.value);
   const countFormat = new Intl.NumberFormat("ar");
   let records;
   let activeSearch = 0;
@@ -27,13 +33,18 @@
       .replace(/[^\p{Letter}\p{Number}]+/gu, " ").trim();
   }
 
-  async function find(query) {
+  async function find() {
     const requestId = ++activeSearch;
-    const terms = normalize(query).split(/\s+/).filter(Boolean);
+    const query = input.value.slice(0, 160);
+    const normalized = normalize(query);
+    const terms = normalized.split(/\s+/).filter(Boolean);
+    const active = Boolean(terms.length || controls.some(control => control.value));
+    const archiveName = ["التل", "تل منين", "ارشيف التل"].includes(normalized);
+    history.replaceState({ archiveSearch: { query, kind: kind.value, period: period.value, place: place.value } }, "");
     groups.replaceChildren();
-    results.hidden = !terms.length;
-    directory.hidden = Boolean(terms.length);
-    if (!terms.length) return;
+    results.hidden = !active;
+    directory.hidden = active;
+    if (!active) return;
     status.textContent = "جارٍ تحميل نتائج البحث…";
 
     try {
@@ -43,10 +54,12 @@
         records = await response.json();
       }
       if (requestId !== activeSearch) return;
-      const matches = records.map(record => {
+      const matches = records.filter(record =>
+        (!kind.value || record.group === kind.value) && (!period.value || record.periods.includes(period.value))
+          && (!place.value || record.places.includes(place.value))
+      ).map(record => {
         const title = normalize(record.title);
         const body = normalize(`${record.text} ${record.keywords}`);
-        const archiveName = ["التل", "تل منين", "ارشف التل", "ارشيف التل"].includes(normalize(query));
         const all = archiveName && record.group === "المقالات" ? `${title} ${body} ارشيف التل تل منين` : `${title} ${body}`;
         return {
           ...record,
@@ -56,7 +69,7 @@
       }).filter(record => record.score > 0).sort((a, b) => b.score - a.score);
       status.textContent = matches.length ? `عدد النتائج ${countFormat.format(matches.length)}`
         : "لم تظهر نتائج. جرّب اسمًا آخر أو كلمة أقصر.";
-      for (const group of ["المقالات", "الأماكن", "المصادر", "قيد التحقيق"]) {
+      for (const group of groupNames) {
         const entries = matches.filter(record => record.group === group);
         if (!entries.length) continue;
         const section = document.createElement("section");
@@ -88,17 +101,29 @@
 
   form.addEventListener("submit", event => {
     event.preventDefault();
-    find(input.value.slice(0, 160));
+    find();
+  });
+  filters.hidden = false;
+  for (const control of controls) control.addEventListener("change", find);
+  document.querySelector("#clear-search").addEventListener("click", () => {
+    input.value = "";
+    for (const control of controls) control.value = "";
+    find();
+    input.focus();
   });
   // Keep search text out of analytics and future referrers.
   const url = new URL(location.href);
   const hashQuery = new URLSearchParams(url.hash.slice(1)).get("q");
-  const initial = (hashQuery ?? url.searchParams.get("q") ?? "").slice(0, 160);
+  const saved = history.state?.archiveSearch;
+  const initial = (hashQuery ?? url.searchParams.get("q") ?? saved?.query ?? "").slice(0, 160);
   if (hashQuery !== null || url.searchParams.has("q")) {
     if (hashQuery !== null) url.hash = "";
     url.searchParams.delete("q");
     history.replaceState(null, "", url);
   }
   input.value = initial;
-  find(initial);
+  if (saved) for (const [key, control] of [["kind", kind], ["period", period], ["place", place]]) {
+    if ([...control.options].some(option => option.value === saved[key])) control.value = saved[key];
+  }
+  find();
 })();

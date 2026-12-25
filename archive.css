@@ -92,6 +92,7 @@ nav a[aria-current] { border-block-end: .14rem solid var(--teal); font-weight: b
 .timeline { margin-block-start: 2rem; }
 .timeline-filters label { display: grid; gap: .27rem; font-weight: bold; flex: 1 1 11rem; }
 .timeline-filters select { font: inherit; background: var(--surface); color: var(--ink); padding: .4rem; border: 1px solid #839c8c; border-radius: .25rem; min-inline-size: 0; width: 100%; }
+#clear-search { align-self: end; margin-block-end: 1px; min-block-size: 2.7rem; }
 .event-stream { max-inline-size: 48rem; border-inline-start: 1px solid var(--rule); }
 .event { padding: 1rem 1.15rem; border-block-end: 1px solid var(--rule); }
 .event h3 { margin-block: .1rem .4rem; font-size: 1.2rem; }

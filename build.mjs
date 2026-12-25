@@ -9,6 +9,7 @@ const data = JSON.parse(readFileSync(resolve(root, "content.json"), "utf8"));
 const { articles, sources, questions, periods } = data;
 const places = JSON.parse(readFileSync(resolve(root, "places.json"), "utf8"));
 const events = JSON.parse(readFileSync(resolve(root, "events.json"), "utf8"));
+const entities = JSON.parse(readFileSync(resolve(root, "entities.json"), "utf8"));
 const siteUrl = "https://dr1abooda-svg.github.io/al-tal-minin-history/";
 const siteName = "أرشيف التل وتل منين";
 const sectionNames = {
@@ -16,6 +17,7 @@ const sectionNames = {
   sources: "المصادر",
   questions: "قيد التحقيق",
   explore: "الخريطة والزمن",
+  people: "الأعلام والعائلات",
   method: "عن الأرشيف",
 };
 
@@ -25,11 +27,12 @@ const articlePath = id => `article-${id}.html`;
 const sourcePath = id => `source-${id}.html`;
 const questionPath = id => `question-${id}.html`;
 const placePath = id => `place-${id}.html`;
+const entityPath = id => `profile-${id}.html`;
 const periodsById = new Map(periods.map(period => [period.id, period]));
 const sourcesById = new Map(sources.map(source => [source.id, source]));
 
 function validateContent() {
-  for (const group of [articles, sources, questions, periods, places, events]) {
+  for (const group of [articles, sources, questions, periods, places, events, entities]) {
     assert.equal(new Set(group.map(entry => entry.id)).size, group.length, "Duplicate record ID");
     for (const entry of group) {
       assert.match(entry.id, /^[a-z][a-z0-9-]*$/);
@@ -65,6 +68,18 @@ function validateContent() {
     if (event.article) assert.ok(articles.some(item => item.id === event.article), event.article);
     if (event.question) assert.ok(questions.some(item => item.id === event.question), event.question);
   }
+  for (const entity of entities) {
+    validateReferences(entity);
+    assert.ok(periodsById.has(entity.period), entity.id);
+    assert.ok(["شخص", "عائلة"].includes(entity.type), entity.id);
+    for (const id of entity.places) assert.ok(places.some(item => item.id === id), id);
+    for (const id of entity.events) assert.ok(events.some(item => item.id === id), id);
+    for (const id of entity.articles) assert.ok(articles.some(item => item.id === id), id);
+    for (const relation of entity.links) {
+      assert.ok(entities.some(item => item.id === relation.to), relation.to);
+      assert.ok(sourcesById.has(relation.source), relation.source);
+    }
+  }
 }
 
 function validateReferences(record) {
@@ -87,7 +102,7 @@ const privacy = `<div class="privacy" id="analytics-privacy" hidden>
 
 function page(path, title, description, body, { search = false, atlas = false } = {}) {
   const prefix = path.includes("/") ? "../" : "./";
-  const current = path.startsWith("place-") ? "explore" : path.startsWith("article-") ? "articles" :
+  const current = path.startsWith("profile-") ? "people" : path.startsWith("place-") ? "explore" : path.startsWith("article-") ? "articles" :
     path.startsWith("source-") ? "sources" : path.startsWith("question-") ? "questions" : path.replace(".html", "");
   const nav = Object.entries(sectionNames).map(([id, name]) =>
     `<a href="${prefix}${id}.html"${current === id ? ' aria-current="true"' : ""}>${name}</a>`).join("");
@@ -105,8 +120,8 @@ function page(path, title, description, body, { search = false, atlas = false } 
   <title>${html(title === siteName ? title : `${title} | ${siteName}`)}</title>
   <link rel="stylesheet" href="${prefix}archive.css">
   ${atlas ? '<link rel="stylesheet" href="leaflet.css">' : ""}
-  <script defer src="${prefix}metrics.js" data-ga-id="G-ZJ2BZHRVQS" data-cloudflare-token="0b0995cf94fd4c479b79a5e76665ea95"></script>
   ${search ? `<script defer src="${prefix}search.js"></script>` : ""}
+  <script defer src="${prefix}metrics.js" data-ga-id="G-ZJ2BZHRVQS" data-cloudflare-token="0b0995cf94fd4c479b79a5e76665ea95"></script>
   ${atlas ? '<script defer src="leaflet.js"></script><script defer src="explore.js"></script>' : ""}
 </head>
 <body>
@@ -151,6 +166,36 @@ function sourceUsage(sourceId) {
 validateContent();
 
 const orderedEvents = [...events].sort((a, b) => a.sort - b.sort || a.id.localeCompare(b.id));
+
+function entityLinks(items) {
+  return items.length ? `<ul class="citations">${items.map(item =>
+    `<li><a href="${entityPath(item.id)}">${html(item.name)}</a></li>`).join("")}</ul>` : "";
+}
+
+page("people.html", "الأعلام والعائلات", "بطاقات لأعلام وجماعات وردت لها شواهد في مواد أرشيف التل.", `
+  ${heading("الأعلام والعائلات", "استكشف بطاقات الأسماء وعلاقاتها الموثّقة بالأماكن والأحداث والمصادر.")}
+  ${["شخص", "عائلة"].map(type => `<section class="period"><div class="section-heading"><h2>${type === "شخص" ? "الأعلام" : "العائلات"}</h2></div>
+    ${list(entities.filter(entity => entity.type === type).map(entity => ({
+      ...entity, title: entity.name, type: periodsById.get(entity.period).name,
+    })), entityPath)}</section>`).join("")}`);
+
+for (const entity of entities) {
+  page(entityPath(entity.id), entity.name, entity.summary, `
+    <div class="breadcrumbs"><a href="people.html">الأعلام والعائلات</a><span>${html(entity.type)}</span></div>
+    ${heading(entity.name, entity.summary)}
+    <article class="reading">
+      <dl class="source-facts">
+        <div><dt>صيغ الاسم في الفهرس</dt><dd>${entity.aliases.map(html).join("، ")}</dd></div>
+        <div><dt>المكان ودليل الصلة</dt><dd>${entity.places.map(id => `<a href="${placePath(id)}">${html(places.find(p => p.id === id).name)}</a>`).join("، ")}. ${html(entity.relation)}</dd></div>
+      </dl>
+      <h2>المصادر</h2>${citations(entity.refs)}
+      ${entity.links.length ? `<h2>علاقات موثّقة</h2><ul class="citations">${entity.links.map(link =>
+        `<li><a href="${entityPath(link.to)}">${html(entities.find(target => target.id === link.to).name)}</a> · ${html(link.label)} · <a href="${sourcePath(link.source)}">دليل الصلة</a></li>`).join("")}</ul>` : ""}
+      <h2>مواد مرتبطة</h2><ul class="citations">${entity.articles.map(id =>
+        `<li><a href="${articlePath(id)}">${html(articles.find(item => item.id === id).title)}</a></li>`).join("")}
+        ${entity.events.map(id => `<li><a href="explore.html#event-${id}">${html(events.find(event => event.id === id).title)}</a></li>`).join("")}</ul>
+    </article>`);
+}
 
 function eventCards(items) {
   return items.map(event => `<article class="event" id="event-${event.id}" data-places="${html(event.places.join(" "))}"
@@ -213,6 +258,8 @@ for (const place of places) {
       <ul class="citations">${place.articles.map(id => `<li><a href="${articlePath(id)}">${html(articles.find(a => a.id === id).title)}</a></li>`).join("")}
         ${place.questions.map(id => `<li><a href="${questionPath(id)}">${html(questions.find(q => q.id === id).title)}</a></li>`).join("")}
       </ul>
+      ${entities.some(entity => entity.places.includes(place.id))
+        ? `<h2>أعلام وعائلات</h2>${entityLinks(entities.filter(entity => entity.places.includes(place.id)))}` : ""}
       <h2>مصادر القراءة</h2>${citations(place.sources)}
     </div>`);
 }
@@ -253,6 +300,12 @@ page("articles.html", "الموسوعة", "مقالات أرشيف التل بح
     <label for="archive-search">ابحث بالاسم أو الموضوع</label>
     <div><input type="search" id="archive-search" name="q" placeholder="ابحث عن التل أو تل منين"><button>بحث</button></div>
   </form>
+  <div id="search-filters" class="timeline-filters" hidden>
+    <label>نوع المادة<select id="search-kind"><option value="">كل المواد</option>${["المقالات","الأماكن","الأحداث","الأعلام","العائلات","المصادر","قيد التحقيق"].map(name => `<option>${name}</option>`).join("")}</select></label>
+    <label>الفترة<select id="search-period"><option value="">كل الفترات</option>${periods.map(period => `<option value="${period.id}">${html(period.name)}</option>`).join("")}</select></label>
+    <label>المكان<select id="search-place"><option value="">جميع الأماكن</option>${places.map(place => `<option value="${place.id}">${html(place.name)}</option>`).join("")}</select></label>
+    <button id="clear-search" class="map-event" type="button">امسح البحث والمرشّحات</button>
+  </div>
   <noscript><p>يمكن تصفّح المقالات حسب الحقبة أدناه. يتطلب البحث النصي تشغيل JavaScript.</p></noscript>
   <div id="search-results" hidden><p id="search-status" role="status"></p><div id="search-groups"></div></div>
   <div id="article-directory">
@@ -283,7 +336,8 @@ for (const article of articles) {
     ${heading(article.title, article.summary)}
     <article class="reading">${article.sections.map((section, index) =>
       `<section id="section-${index + 1}"><h2>${html(section.title)}</h2><p>${html(section.text)}</p>
-        ${citations(section.refs, `${article.id}-${index + 1}`)}</section>`).join("")}</article>`);
+        ${citations(section.refs, `${article.id}-${index + 1}`)}</section>`).join("")}
+    ${entities.some(entity => entity.articles.includes(article.id)) ? `<h2>أعلام وعائلات</h2>${entityLinks(entities.filter(entity => entity.articles.includes(article.id)))}` : ""}</article>`);
 }
 
 for (const source of sources) {
@@ -303,6 +357,7 @@ for (const source of sources) {
         ${questions.filter(question => question.refs.includes(source.id)).map(question =>
           `<li><a href="${questionPath(question.id)}">${html(question.title)}</a></li>`).join("")}
       </ul>
+      ${entities.some(entity => entity.refs.includes(source.id)) ? `<h2>أعلام وعائلات في الفهرس</h2>${entityLinks(entities.filter(entity => entity.refs.includes(source.id)))}` : ""}
     </div>`);
 }
 
@@ -316,13 +371,23 @@ for (const question of questions) {
 
 const searchRecords = [
   ...articles.map(entry => ({ path: articlePath(entry.id), title: entry.title, text: entry.summary, group: "المقالات",
+    periods: [entry.period], places: places.filter(place => place.articles.includes(entry.id)).map(place => place.id),
     keywords: `${entry.topic} ${periodsById.get(entry.period).name} ${entry.sections.map(s => s.text).join(" ")}` })),
   ...sources.map(entry => ({ path: sourcePath(entry.id), title: entry.title, text: entry.note, group: "المصادر",
+    periods: [...new Set([...articles.filter(a => a.sections.some(s => s.refs.includes(entry.id))), ...events.filter(e => e.source === entry.id)].map(item => item.period))],
+    places: places.filter(place => place.sources.includes(entry.id)).map(place => place.id),
     keywords: `${entry.by} ${entry.year} ${entry.locator}` })),
   ...questions.map(entry => ({ path: questionPath(entry.id), title: entry.title, text: entry.summary, group: "قيد التحقيق",
+    periods: [entry.period], places: places.filter(place => place.questions.includes(entry.id)).map(place => place.id),
     keywords: entry.next })),
   ...places.map(entry => ({ path: placePath(entry.id), title: entry.name, text: entry.description, group: "الأماكن",
+    periods: [...new Set(articles.filter(article => entry.articles.includes(article.id)).map(article => article.period))], places: [entry.id],
     keywords: entry.aliases.join(" ") })),
+  ...entities.map(entry => ({ path: entityPath(entry.id), title: entry.name, text: entry.summary,
+    group: entry.type === "شخص" ? "الأعلام" : "العائلات", periods: [entry.period], places: entry.places,
+    keywords: entry.aliases.join(" ") })),
+  ...events.map(entry => ({ path: `explore.html#event-${entry.id}`, title: entry.title, text: entry.description,
+    group: "الأحداث", periods: [entry.period], places: entry.places, keywords: `${entry.date} ${entry.topic} ${entry.where}` })),
 ];
 files.set("search-index.json", JSON.stringify(searchRecords));
 files.set("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>

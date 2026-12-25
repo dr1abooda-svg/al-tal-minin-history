@@ -31,7 +31,7 @@
       if (filter.value) ids.set(name, filter.value);
     }
     const url = new URL(location.href);
-    url.hash = ids.toString();
+    if (ids.size || !url.hash.startsWith("#event-")) url.hash = ids.toString();
     history.replaceState(null, "", url);
   }
 

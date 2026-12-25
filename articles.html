@@ -10,8 +10,8 @@
   <title>الموسوعة | أرشيف التل وتل منين</title>
   <link rel="stylesheet" href="./archive.css">
 
-  <script defer src="./metrics.js" data-ga-id="G-ZJ2BZHRVQS" data-cloudflare-token="0b0995cf94fd4c479b79a5e76665ea95"></script>
   <script defer src="./search.js"></script>
+  <script defer src="./metrics.js" data-ga-id="G-ZJ2BZHRVQS" data-cloudflare-token="0b0995cf94fd4c479b79a5e76665ea95"></script>
 
 </head>
 <body>
@@ -19,7 +19,7 @@
   <header class="masthead">
     <div class="shell header-row">
       <a class="brand" href="./" aria-label="أرشيف التل وتل منين، الرئيسية"><span class="brand-mark" aria-hidden="true">تل</span>أرشيف التل</a>
-      <nav aria-label="أقسام الأرشيف"><a href="./articles.html" aria-current="true">الموسوعة</a><a href="./sources.html">المصادر</a><a href="./questions.html">قيد التحقيق</a><a href="./explore.html">الخريطة والزمن</a><a href="./method.html">عن الأرشيف</a></nav>
+      <nav aria-label="أقسام الأرشيف"><a href="./articles.html" aria-current="true">الموسوعة</a><a href="./sources.html">المصادر</a><a href="./questions.html">قيد التحقيق</a><a href="./explore.html">الخريطة والزمن</a><a href="./people.html">الأعلام والعائلات</a><a href="./method.html">عن الأرشيف</a></nav>
     </div>
   </header>
   <main class="shell" id="main">
@@ -28,6 +28,12 @@
     <label for="archive-search">ابحث بالاسم أو الموضوع</label>
     <div><input type="search" id="archive-search" name="q" placeholder="ابحث عن التل أو تل منين"><button>بحث</button></div>
   </form>
+  <div id="search-filters" class="timeline-filters" hidden>
+    <label>نوع المادة<select id="search-kind"><option value="">كل المواد</option><option>المقالات</option><option>الأماكن</option><option>الأحداث</option><option>الأعلام</option><option>العائلات</option><option>المصادر</option><option>قيد التحقيق</option></select></label>
+    <label>الفترة<select id="search-period"><option value="">كل الفترات</option><option value="ancient">العصور القديمة</option><option value="medieval">العصور الإسلامية والوسيطة</option><option value="ottoman">العهد العثماني</option><option value="modern">القرن العشرون حتى ٢٠١٠</option><option value="recent">من ٢٠١١ إلى اليوم</option></select></label>
+    <label>المكان<select id="search-place"><option value="">جميع الأماكن</option><option value="al-tal">التل</option><option value="manin">منين</option><option value="maaraba">معربا</option><option value="halbun">حلبون</option><option value="harna">حرنة الشرقية</option></select></label>
+    <button id="clear-search" class="map-event" type="button">امسح البحث والمرشّحات</button>
+  </div>
   <noscript><p>يمكن تصفّح المقالات حسب الحقبة أدناه. يتطلب البحث النصي تشغيل JavaScript.</p></noscript>
   <div id="search-results" hidden><p id="search-status" role="status"></p><div id="search-groups"></div></div>
   <div id="article-directory">
@@ -59,7 +65,7 @@
   </li></ul></section>
   </div></main>
   <footer class="shell site-footer">
-    <div class="footer-row"><a href="./method.html">منهج الأرشيف</a><a href="https://github.com/dr1abooda-svg/al-tal-minin-history">سجلّ المشروع على GitHub</a><span>الإصدار <bdi>2.0.0</bdi></span></div>
+    <div class="footer-row"><a href="./method.html">منهج الأرشيف</a><a href="https://github.com/dr1abooda-svg/al-tal-minin-history">سجلّ المشروع على GitHub</a><span>الإصدار <bdi>3.0.0</bdi></span></div>
     <div class="privacy" id="analytics-privacy" hidden>
   <p id="cloudflare-notice" hidden>يستخدم الموقع Cloudflare Web Analytics لإحصاءات الزيارات المجمّعة.</p>
   <details id="analytics-settings" hidden>
