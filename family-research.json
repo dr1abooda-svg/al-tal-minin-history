@@ -738,6 +738,26 @@
         "nour-annual",
         "club-dabbour"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-88",
+      "text": "يأتي رسم البني في الصف ٨٨ من الجدول المنقول. الإناث ١٦، والذكور ١٠، والإجمالي المدون ٢٦.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٨٨"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-129": [
@@ -1349,6 +1369,26 @@
         "commons-1940",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-2",
+      "text": "يأتي رسم المظلوم في الصف ٢ من الجدول المنقول. الإناث ٢٠، والذكور ٢٠، والإجمالي المدون ٤٠.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٢"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-161": [
@@ -1436,6 +1476,26 @@
         "basla-memory"
       ],
       "profile": "bassam"
+    },
+    {
+      "section": "history",
+      "id": "roll-179",
+      "text": "يأتي رسم البصلة في الصف ١٧٩ من الجدول المنقول. الإناث ١٩، والذكور ١٨، والإجمالي المدون ٣٧.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٧٩"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-021": [
@@ -1512,6 +1572,26 @@
         "erth-origins",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-45",
+      "text": "يأتي رسم حجازي الباشا في الصف ٤٥ من الجدول المنقول. الإناث ٦١، والذكور ٧٢، والإجمالي المدون ١٣٣.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٤٥"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-040": [
@@ -1696,6 +1776,26 @@
       "refs": [
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-133",
+      "text": "يأتي رسم اللاذقاني في الصف ١٣٣ من الجدول المنقول. الإناث ٨، والذكور ٤، والإجمالي المدون ١٢.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٣٣"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-262": [
@@ -1935,6 +2035,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-168",
+      "text": "يأتي رسم سلعس في الصف ١٦٨ من الجدول المنقول. الإناث ٣٦، والذكور ٤٣، والإجمالي المدون ٧٩.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٦٨"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-179": [
@@ -1945,6 +2065,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-54",
+      "text": "يأتي رسم النعيمي في الصف ٥٤ من الجدول المنقول. الإناث ٩، والذكور ٦، والإجمالي المدون ١٥.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٥٤"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-155": [
@@ -1955,6 +2095,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-68",
+      "text": "يأتي رسم كلثم في الصف ٦٨ من الجدول المنقول. الإناث ٢٥، والذكور ١٨، والإجمالي المدون ٤٣.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٦٨"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-139": [
@@ -2074,6 +2234,26 @@
         "family-index",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-102",
+      "text": "يأتي رسم عباسة في الصف ١٠٢ من الجدول المنقول. الإناث ١، والذكور ٢، والإجمالي المدون ٣.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٠٢"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-125": [
@@ -2144,6 +2324,26 @@
         "erth-othman-afaa",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-28",
+      "text": "يأتي رسم الرفاعي في الصف ٢٨ من الجدول المنقول. الإناث ٤٠، والذكور ٣٢، والإجمالي المدون ٧٢.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٢٨"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-172": [
@@ -3095,6 +3295,26 @@
         "family-dictionary",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-75",
+      "text": "يأتي رسم عثمان آغا في الصف ٧٥ من الجدول المنقول. الإناث ٢، والذكور ٤، والإجمالي المدون ٦.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٧٥"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-307": [
@@ -3125,6 +3345,26 @@
         "family-dictionary",
         "family-blog"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-115",
+      "text": "يأتي رسم السيد في الصف ١١٥ من الجدول المنقول. الإناث ١١، والذكور ١٦، والإجمالي المدون ٢٧.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١١٥"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-001": [
@@ -3147,6 +3387,26 @@
         "town-families",
         "family-index"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-64",
+      "text": "يأتي رسم سميطة في الصف ٦٤ من الجدول المنقول. الإناث ٤، والذكور ١٠، والإجمالي المدون ١٤.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٦٤"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-060": [
@@ -3352,6 +3612,26 @@
         "commons-1940",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-135",
+      "text": "يأتي رسم أبريق في الصف ١٣٥ من الجدول المنقول. الإناث ١٠، والذكور ٨، والإجمالي المدون ١٨.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٣٥"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-007": [
@@ -3362,6 +3642,26 @@
         "town-families",
         "commons-1940"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-12",
+      "text": "يأتي رسم أبو قش في الصف ١٢ من الجدول المنقول. الإناث ٣، والذكور ٦، والإجمالي المدون ٩.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٢"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-009": [
@@ -3373,6 +3673,26 @@
         "commons-1940",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-111",
+      "text": "يأتي رسم أبو حطب في الصف ١١١ من الجدول المنقول. الإناث ٤، والذكور ٣، والإجمالي المدون ٧.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١١١"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-011": [
@@ -3384,6 +3704,26 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-142",
+      "text": "يأتي رسم الأغبر في الصف ١٤٢ من الجدول المنقول. الإناث ٣، والذكور ٤، والإجمالي المدون ٧.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٤٢"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-012": [
@@ -3394,6 +3734,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-170",
+      "text": "يأتي رسم أبو زيد في الصف ١٧٠ من الجدول المنقول. الإناث ٤، والذكور ١٠، والإجمالي المدون ١٤.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٧٠"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-026": [
@@ -3414,6 +3774,26 @@
         "family-index",
         "commons-1940"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-16",
+      "text": "يأتي رسم البطحيش في الصف ١٦ من الجدول المنقول. الإناث ١٦، والذكور ١٧، والإجمالي المدون ٣٣.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٦"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-027": [
@@ -3443,6 +3823,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-134",
+      "text": "يأتي رسم تقلس في الصف ١٣٤ من الجدول المنقول. الإناث ١٠، والذكور ١٩، والإجمالي المدون ٢٩.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٣٤"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-033": [
@@ -3464,6 +3864,26 @@
         "town-families",
         "family-index"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-18",
+      "text": "يأتي رسم حافظ في الصف ١٨ من الجدول المنقول. الإناث ٢٩، والذكور ٣٨، والإجمالي المدون ٦٧.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٨"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-041": [
@@ -3474,6 +3894,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-6",
+      "text": "يأتي رسم حنيفة في الصف ٦ من الجدول المنقول. الإناث ٦، والذكور ٧، والإجمالي المدون ١٣.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٦"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-046": [
@@ -3484,6 +3924,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-61",
+      "text": "يأتي رسم حمدان في الصف ٦١ من الجدول المنقول. الإناث ١٢، والذكور ٨، والإجمالي المدون ٢٠.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٦١"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-052": [
@@ -3495,6 +3955,26 @@
         "town-families",
         "family-index"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-106",
+      "text": "يأتي رسم خليفة في الصف ١٠٦ من الجدول المنقول. الإناث ١١، والذكور ٨، والإجمالي المدون ١٩.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٠٦"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-054": [
@@ -3557,6 +4037,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-86",
+      "text": "يأتي رسم دقماق في الصف ٨٦ من الجدول المنقول. الإناث ٣، والذكور ٥، والإجمالي المدون ٨.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٨٦"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-069": [
@@ -3579,6 +4079,26 @@
         "town-families",
         "family-index"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-26",
+      "text": "يأتي رسم الدبولي في الصف ٢٦ من الجدول المنقول. الإناث ٢، والذكور ٣، والإجمالي المدون ٥.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٢٦"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-073": [
@@ -3622,6 +4142,26 @@
         "town-families",
         "family-index"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-113",
+      "text": "يأتي رسم زينية في الصف ١١٣ من الجدول المنقول. الإناث ٨، والذكور ١٠، والإجمالي المدون ١٨.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١١٣"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-082": [
@@ -3633,6 +4173,26 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-139",
+      "text": "يأتي رسم زرقا في الصف ١٣٩ من الجدول المنقول. الإناث ١٠، والذكور ٦، والإجمالي المدون ١٦.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٣٩"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-091": [
@@ -3644,6 +4204,26 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-97",
+      "text": "يأتي رسم ساطيلا في الصف ٩٧ من الجدول المنقول. الإناث ٢، والذكور ٥، والإجمالي المدون ٧.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٩٧"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-095": [
@@ -3684,6 +4264,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-10",
+      "text": "يأتي رسم الشعار في الصف ١٠ من الجدول المنقول. الإناث ١٠، والذكور ١٤، والإجمالي المدون ٢٤.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٠"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-111": [
@@ -3694,6 +4294,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-5",
+      "text": "يأتي رسم الصافي في الصف ٥ من الجدول المنقول. الإناث ٨، والذكور ٩، والإجمالي المدون ١٧.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٥"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-114": [
@@ -3704,6 +4324,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-22",
+      "text": "يأتي رسم ضاهر في الصف ٢٢ من الجدول المنقول. الإناث ٨، والذكور ٧، والإجمالي المدون ١٥.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٢٢"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-116": [
@@ -3736,6 +4376,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-167",
+      "text": "يأتي رسم العوام في الصف ١٦٧ من الجدول المنقول. الإناث ١١، والذكور ١١، والإجمالي المدون ٢٢.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٦٧"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-124": [
@@ -3756,6 +4416,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-163",
+      "text": "يأتي رسم العقاد في الصف ١٦٣ من الجدول المنقول. الإناث ٧، والذكور ٦، والإجمالي المدون ١٣.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٦٣"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-128": [
@@ -3766,6 +4446,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-79",
+      "text": "يأتي رسم عرفة في الصف ٧٩ من الجدول المنقول. الإناث ١٤، والذكور ١٨، والإجمالي المدون ٣٢.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٧٩"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-134": [
@@ -3776,6 +4476,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-141",
+      "text": "يأتي رسم علعل في الصف ١٤١ من الجدول المنقول. الإناث ٩، والذكور ١٢، والإجمالي المدون ٢١.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٤١"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-135": [
@@ -3786,6 +4506,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-25",
+      "text": "يأتي رسم عبد ربه في الصف ٢٥ من الجدول المنقول. الإناث ١٧، والذكور ١٧، والإجمالي المدون ٣٤.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٢٥"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-142": [
@@ -3797,6 +4537,26 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-112",
+      "text": "يأتي رسم قدورة في الصف ١١٢ من الجدول المنقول. الإناث ١٠، والذكور ٤، والإجمالي المدون ١٤.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١١٢"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-146": [
@@ -3818,6 +4578,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-156",
+      "text": "يأتي رسم كوانيني في الصف ١٥٦ من الجدول المنقول. الإناث ٢، والذكور ٨، والإجمالي المدون ١٠.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٥٦"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-152": [
@@ -3860,6 +4640,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-21",
+      "text": "يأتي رسم المخصي في الصف ٢١ من الجدول المنقول. الإناث ٥، والذكور ٥، والإجمالي المدون ١٠.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٢١"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-166": [
@@ -3881,6 +4681,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-80",
+      "text": "يأتي رسم الموق في الصف ٨٠ من الجدول المنقول. الإناث ٤، والذكور ٥، والإجمالي المدون ٩.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٨٠"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-177": [
@@ -3892,6 +4712,26 @@
         "town-families",
         "family-index"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-159",
+      "text": "يأتي رسم نجمة في الصف ١٥٩ من الجدول المنقول. الإناث ٥، والذكور ٥، والإجمالي المدون ١٠.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٥٩"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-178": [
@@ -3902,6 +4742,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-138",
+      "text": "يأتي رسم النقيب في الصف ١٣٨ من الجدول المنقول. الإناث ٦، والذكور ٤، والإجمالي المدون ١٠.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٣٨"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-185": [
@@ -3923,6 +4783,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-4",
+      "text": "يأتي رسم الورد في الصف ٤ من الجدول المنقول. الإناث ٦، والذكور ٥، والإجمالي المدون ١١.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٤"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-188": [
@@ -3974,6 +4854,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-27",
+      "text": "يأتي رسم أبو نعاج في الصف ٢٧ من الجدول المنقول. الإناث ١٢، والذكور ١٨، والإجمالي المدون ٣٠.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٢٧"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-202": [
@@ -3984,6 +4884,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-29",
+      "text": "يأتي رسم الزربا في الصف ٢٩ من الجدول المنقول. الإناث ٨، والذكور ١١، والإجمالي المدون ١٩.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٢٩"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-203": [
@@ -3994,6 +4914,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-32",
+      "text": "يأتي رسم دياب الأحمر في الصف ٣٢ من الجدول المنقول. الإناث ٦، والذكور ٨، والإجمالي المدون ١٤.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٣٢"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-206": [
@@ -4004,6 +4944,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-36",
+      "text": "يأتي رسم ملكه في الصف ٣٦ من الجدول المنقول. الإناث شرطة، والذكور ٣، والإجمالي المدون ٣.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٣٦"
+          }
+        ],
+        "gap": "تُحفظ الشرطة كما في النقل. تُطلب صورة رؤوس الأعمدة والصف نفسه لمعرفة معناها وطريقة عدّ الأفراد.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-207": [
@@ -4014,6 +4974,26 @@
         "town-families",
         "commons-1940"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-37",
+      "text": "يأتي رسم رمضان الأحمر في الصف ٣٧ من الجدول المنقول. الإناث ٤، والذكور ٥، والإجمالي المدون ٩.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٣٧"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-208": [
@@ -4045,6 +5025,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-70",
+      "text": "يأتي رسم الحسيني في الصف ٧٠ من الجدول المنقول. الإناث ٧، والذكور ١٤، والإجمالي المدون ٢١.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٧٠"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-214": [
@@ -4055,6 +5055,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-77",
+      "text": "يأتي رسم العنوز في الصف ٧٧ من الجدول المنقول. الإناث ٤، والذكور ٣، والإجمالي المدون ٧.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٧٧"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-215": [
@@ -4065,6 +5085,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-81",
+      "text": "يأتي رسم حنوش في الصف ٨١ من الجدول المنقول. الإناث شرطة، والذكور ٢، والإجمالي المدون ٢.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٨١"
+          }
+        ],
+        "gap": "تُحفظ الشرطة كما في النقل. تُطلب صورة رؤوس الأعمدة والصف نفسه لمعرفة معناها وطريقة عدّ الأفراد.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-216": [
@@ -4076,6 +5116,26 @@
         "family-dictionary",
         "commons-1940"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-89",
+      "text": "يأتي رسم خرمة السوادي في الصف ٨٩ من الجدول المنقول. الإناث ٧، والذكور ٥، والإجمالي المدون ١٢.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٨٩"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-217": [
@@ -4086,6 +5146,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-90",
+      "text": "يأتي رسم عوض السوادي في الصف ٩٠ من الجدول المنقول. الإناث ٣٠، والذكور ٢٦، والإجمالي المدون ٥٦.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٩٠"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-218": [
@@ -4096,6 +5176,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-91",
+      "text": "يأتي رسم الشيخ السوادي في الصف ٩١ من الجدول المنقول. الإناث ١٨، والذكور ٢٣، والإجمالي المدون ٤١.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٩١"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-219": [
@@ -4118,6 +5218,26 @@
         "commons-1940",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-93",
+      "text": "يأتي رسم سعيد السوادي في الصف ٩٣ من الجدول المنقول. الإناث ٥، والذكور ١٠، والإجمالي المدون ١٥.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٩٣"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-221": [
@@ -4128,6 +5248,26 @@
         "town-families",
         "commons-1940"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-94",
+      "text": "يأتي رسم خلف السوادي في الصف ٩٤ من الجدول المنقول. الإناث ٩، والذكور ٥، والإجمالي المدون ١٤.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٩٤"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-222": [
@@ -4149,6 +5289,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-107",
+      "text": "يأتي رسم الديك في الصف ١٠٧ من الجدول المنقول. الإناث ٦، والذكور ٦، والإجمالي المدون ١٢.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٠٧"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-229": [
@@ -4159,6 +5319,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-145",
+      "text": "يأتي رسم سويده في الصف ١٤٥ من الجدول المنقول. الإناث ١، والذكور ٣، والإجمالي المدون ٤.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٤٥"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-230": [
@@ -4169,6 +5349,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-147",
+      "text": "يأتي رسم الجمول في الصف ١٤٧ من الجدول المنقول. الإناث ٤، والذكور ٨، والإجمالي المدون ١٢.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٤٧"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-232": [
@@ -4189,6 +5389,26 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-176",
+      "text": "يأتي رسم رجب في الصف ١٧٦ من الجدول المنقول. الإناث ٢، والذكور ٣، والإجمالي المدون ٥.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٧٦"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-282": [
@@ -4229,6 +5449,26 @@
         "town-families",
         "commons-1940"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-152",
+      "text": "يأتي رسم دادة في الصف ١٥٢ من الجدول المنقول. الإناث ٩، والذكور ٧، والإجمالي المدون ١٦.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٥٢"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-286": [
@@ -4311,6 +5551,26 @@
       "refs": [
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-114",
+      "text": "يأتي رسم شريف (مريم) في الصف ١١٤ من الجدول المنقول. الإناث ١، والذكور ٦، والإجمالي المدون ٧.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١١٤"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-225": [
@@ -4320,6 +5580,26 @@
       "refs": [
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-118",
+      "text": "يأتي رسم الزيني في الصف ١١٨ من الجدول المنقول. الإناث ٩، والذكور ١١، والإجمالي المدون ٢٠.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١١٨"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-226": [
@@ -4329,6 +5609,26 @@
       "refs": [
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-119",
+      "text": "يأتي رسم زلمة في الصف ١١٩ من الجدول المنقول. الإناث ٣، والذكور ٤، والإجمالي المدون ٧.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١١٩"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-227": [
@@ -4338,6 +5638,26 @@
       "refs": [
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-123",
+      "text": "يأتي رسم لولية في الصف ١٢٣ من الجدول المنقول. الإناث ٥، والذكور ٢، والإجمالي المدون ٧.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٢٣"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-228": [
@@ -4347,6 +5667,26 @@
       "refs": [
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-126",
+      "text": "يأتي رسم حورية (دواليبي) في الصف ١٢٦ من الجدول المنقول. الإناث ٢، والذكور ٢، والإجمالي المدون ٤.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٢٦"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-233": [
@@ -4365,6 +5705,26 @@
       "refs": [
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-175",
+      "text": "يأتي رسم العتم في الصف ١٧٥ من الجدول المنقول. الإناث ٥، والذكور ٦، والإجمالي المدون ١١.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٧٥"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-236": [
@@ -4374,6 +5734,26 @@
       "refs": [
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-177",
+      "text": "يأتي رسم دوماني (مغربي) في الصف ١٧٧ من الجدول المنقول. الإناث ٢، والذكور ٢، والإجمالي المدون ٤.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٧٧"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-237": [
@@ -4383,6 +5763,26 @@
       "refs": [
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-178",
+      "text": "يأتي رسم السكري (سكرلي) في الصف ١٧٨ من الجدول المنقول. الإناث ٦، والذكور ٥، والإجمالي المدون ١١.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٧٨"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-005": [
@@ -4426,6 +5826,26 @@
         "family-dictionary",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-87",
+      "text": "يأتي رسم خروس في الصف ٨٧ من الجدول المنقول. الإناث ٣، والذكور ٥، والإجمالي المدون ٨.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٨٧"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-058": [
@@ -4448,6 +5868,26 @@
         "family-dictionary",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-140",
+      "text": "يأتي رسم رحال في الصف ١٤٠ من الجدول المنقول. الإناث ٦، والذكور ٧، والإجمالي المدون ١٣.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ١٤٠"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-076": [
@@ -4459,6 +5899,26 @@
         "family-dictionary",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "roll-58",
+      "text": "يأتي رسم رانس في الصف ٥٨ من الجدول المنقول. الإناث ١، والذكور ٢، والإجمالي المدون ٣.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "جدول أهالي التل، الصف ٥٨"
+          }
+        ],
+        "gap": "حُسب العدد في مادة توزيع المشاع. تُطلب صورة الصف وسجل الاستعمال الأصلي للتحقق من حدود الاسم وطريقة العدّ، ولا يحدد العدد صلة نسب بين أفراد الصف.",
+        "question": "commons-original"
+      }
     }
   ],
   "family-080": [
