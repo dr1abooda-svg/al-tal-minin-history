@@ -39,12 +39,23 @@
   };
   async function index() {
     const [records,names] = await Promise.all([get("search-index.json"),get("names.json")]);
+    const cache = new Map();
+    const folded = x => {
+      if (!cache.has(x)) cache.set(x, normalize(x));
+      return cache.get(x);
+    };
     for (const r of records) {
       r.fields = [r.title,r.text,...r.keywords.split("\n")];
-      r.clean = r.fields.map(normalize);
+      r.clean = r.fields.map(folded);
     }
+    for (const n of names) n.clean = [n.name,...n.aliases].map(folded);
     return {records,names};
   }
+  input.addEventListener("input", () => {
+    if (dataset || !input.value.trim()) return;
+    const pending = dataset = index();
+    pending.catch(() => { if (dataset === pending) dataset = undefined; });
+  });
   const el = (tag, value, cls) => {
     const node = document.createElement(tag);
     if (cls) node.className = cls;
@@ -84,7 +95,7 @@
       dataset ??= index();
       const {records,names} = await dataset;
       if (token !== revision) return;
-      const aliases = exact || !phrase ? [] : names.filter(n => [n.name,...n.aliases].some(x => normalize(x) === phrase));
+      const aliases = exact || !phrase ? [] : names.filter(n => n.clean.includes(phrase));
       const hits = [];
       for (const r of records) {
         if ((kind.value && r.group !== kind.value) || (place.value && !r.places.includes(place.value))
@@ -138,8 +149,8 @@
       }
       if (target) requestAnimationFrame(()=>{target.focus({preventScroll:true});target.scrollIntoView({block:"center"})});
     } catch (error) {
-      dataset = undefined;
       if (token !== revision) return;
+      dataset = undefined;
       status.textContent = "تعذّر تحميل الفهرس. يمكنك تصفّح المواد حسب الفترة أدناه.";
       directory.hidden = false;
     }

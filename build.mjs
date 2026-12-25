@@ -514,7 +514,8 @@ for (const place of places) {
       </ul>
       ${entities.some(entity => entity.places.includes(place.id))
         ? `<h2>أعلام وعائلات</h2>${entityLinks(entities.filter(entity => entity.places.includes(place.id)))}` : ""}
-      <h2>مصادر القراءة</h2>${citations(place.sources)}
+      <h2>مراجع الملفات المرتبطة بالمكان</h2>
+      <p>تشمل هذه القائمة شواهد المقارنة. قد يتناول المرجع موضعًا آخر في الدراسة نفسها. اتبع إحالة الفقرة لمعرفة ما يوثّقه مباشرة.</p>${citations(place.sources)}
       ${[...memory.visuals, ...memory.testimonies].some(entry => entry.place === place.id) ? `<h2>ذاكرة المكان</h2>
         <ul class="citations">${[...memory.visuals, ...memory.testimonies].filter(entry => entry.place === place.id).map(entry =>
           `<li><a href="memory.html#${entry.id}">${html(entry.title)}</a></li>`).join("")}</ul>` : ""}
@@ -635,6 +636,9 @@ page("releases.html", "سجل الإصدارات", "تغييرات الموسو�
   <article class="reading">${[...releases].reverse().map(r => `<section id="edition-${r.edition}">
     <h2>الإصدار ${number(r.edition)}</h2><p>${html(r.notes)}</p>
     <p>الملفات المكتملة في الدفعة · ${number(r.count)}</p>
+    ${r.edition === 14 ? `<h3>مراجعة المواد السابقة</h3>
+    <p>أضفنا إلى <a href="article-aid-letter-2016.html#section-delivery">ملف موافقات الإغاثة</a> ما أعلنه <a href="source-icrc-feb.html">الصليب الأحمر</a> عن بدء التلقي، وأبقينا <a href="article-delivery-dispute.html">الخلاف على الحمولة</a> مفتوحًا.</p>
+    <p>أضفنا <a href="source-geo-tal.html">المعجم الجغرافي</a> لتوضيح موقع المدينة في <a href="article-qalamun-flints.html#section-p3">دراسة الواديين</a>. وأصبح المحور الأول للوحة البانوراما التاريخ المعاصر لارتباطها بذكرى ٢٠٢٥، ولتفسير اسم منين الجغرافيا لاتصاله بأسماء المواضع. بقي الملفان في فهرس التراث أيضًا.</p>` : ""}
     <ul>${articles.filter(a => a.edition === r.edition).map(a => `<li><a href="${articlePath(a.id)}">${html(a.title)}</a></li>`).join("")}</ul>
     </section>`).join("")}</article>`);
 
