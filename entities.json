@@ -1,25 +1,93 @@
 [
   {
-    "id":"muhammad-rizqallah-al-manini","type":"شخص","name":"محمد بن رزق الله المنيني",
-    "aliases":["محمد بن رزق الله بن عبيد الله","ابن أبي عمرو الأسود المنيني","أبو بكر المنيني"],
-    "period":"medieval","summary":"مقرئ تذكره مادّة «مَنِين» في معجم البلدان. يورد ياقوت اختلافًا في كنيته، وينقل خبر وفاته في جمادى الآخرة سنة ٤٢٦ هـ.",
-    "refs":["yaqut-manin"],"places":["manin"],"relation":"تصفه مادّة المعجم بإمام أهل القرية.",
-    "articles":["manin-in-yakut"],"events":["manin-reader"],
-    "links":[{"to":"abd-al-aziz-al-kinani","label":"روى عنه ونُقل عنه تأريخ وفاته","source":"yaqut-manin"}]
+    "id": "muhammad-rizqallah-al-manini",
+    "type": "شخص",
+    "name": "محمد بن رزق الله المنيني",
+    "aliases": [
+      "محمد بن رزق الله بن عبيد الله",
+      "ابن أبي عمرو الأسود المنيني",
+      "أبو بكر المنيني"
+    ],
+    "period": "medieval",
+    "summary": "إمام ومقرئ في منين، يختلف شهر وفاته سنة ٤٢٦ هـ بين رواية الحنّائي في تاريخ دمشق والنص الوارد عند ياقوت.",
+    "refs": [
+      "yaqut-manin",
+      "ibn-asakir",
+      "ansab"
+    ],
+    "places": [
+      "manin"
+    ],
+    "relation": "تصفه مادّة المعجم بإمام أهل القرية.",
+    "articles": [
+      "manin-in-yakut",
+      "reader-manini",
+      "reading-circles"
+    ],
+    "events": [
+      "manin-reader"
+    ],
+    "links": [
+      {
+        "to": "abd-al-aziz-al-kinani",
+        "label": "روى عنه ونُقل عنه تأريخ وفاته",
+        "source": "yaqut-manin"
+      }
+    ]
   },
   {
-    "id":"abd-al-aziz-al-kinani","type":"شخص","name":"عبد العزيز الكناني",
-    "aliases":["عبد العزيز الكِناني","الكناني"],
-    "period":"medieval","summary":"يرد في معجم البلدان ضمن الرواة عن المقرئ المنيني. ينقل ياقوت عنه تأريخ وفاة المقرئ وتولّيه الإمامة في منين.",
-    "refs":["yaqut-manin"],"places":["manin"],"relation":"صلة رواية في مادّة القرية. مكان إقامة الراوي لا يستفاد من هذه الإحالة وحدها.",
-    "articles":["manin-in-yakut"],"events":["manin-reader"],
-    "links":[{"to":"muhammad-rizqallah-al-manini","label":"روى عن المقرئ المنيني","source":"yaqut-manin"}]
+    "id": "abd-al-aziz-al-kinani",
+    "type": "شخص",
+    "name": "عبد العزيز الكناني",
+    "aliases": [
+      "عبد العزيز الكِناني",
+      "الكناني"
+    ],
+    "period": "medieval",
+    "summary": "يرد في معجم البلدان ضمن الرواة عن المقرئ المنيني. ينقل ياقوت عنه تأريخ وفاة المقرئ وتولّيه الإمامة في منين.",
+    "refs": [
+      "yaqut-manin"
+    ],
+    "places": [
+      "manin"
+    ],
+    "relation": "صلة رواية في مادّة القرية. مكان إقامة الراوي لا يستفاد من هذه الإحالة وحدها.",
+    "articles": [
+      "manin-in-yakut"
+    ],
+    "events": [
+      "manin-reader"
+    ],
+    "links": [
+      {
+        "to": "muhammad-rizqallah-al-manini",
+        "label": "روى عن المقرئ المنيني",
+        "source": "yaqut-manin"
+      }
+    ]
   },
   {
-    "id":"jamous-family","type":"عائلة","name":"آل جاموس",
-    "aliases":["عائلة جاموس","جاموس","Jamous"],
-    "period":"recent","summary":"تربط عائلة آل جاموس جذورها بالتل في موقعها الإلكتروني. هذه بطاقة لإحالة منشورة باسم العائلة. يبقى تحقيق تفاصيل النسب والأجيال مرهونًا بوثائق إضافية.",
-    "refs":["family-site"],"places":["al-tal"],"relation":"ترتبط الأسرة بالتل بحسب التعريف المنشور في موقعها.",
-    "articles":["reading-names"],"events":[],"links":[]
+    "id": "jamous-family",
+    "type": "عائلة",
+    "name": "آل جاموس",
+    "aliases": [
+      "عائلة جاموس",
+      "جاموس",
+      "Jamous"
+    ],
+    "period": "recent",
+    "summary": "تربط عائلة آل جاموس جذورها بالتل في موقعها الإلكتروني. هذه بطاقة لإحالة منشورة باسم العائلة. يبقى تحقيق تفاصيل النسب والأجيال مرهونًا بوثائق إضافية.",
+    "refs": [
+      "family-site"
+    ],
+    "places": [
+      "al-tal"
+    ],
+    "relation": "ترتبط الأسرة بالتل بحسب التعريف المنشور في موقعها.",
+    "articles": [
+      "reading-names"
+    ],
+    "events": [],
+    "links": []
   }
 ]

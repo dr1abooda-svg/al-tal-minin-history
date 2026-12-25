@@ -123,6 +123,14 @@ nav a[aria-current] { border-block-end: .14rem solid var(--teal); font-weight: b
 .timeline-filters select { font: inherit; background: var(--surface); color: var(--ink); padding: .4rem; border: 1px solid #839c8c; border-radius: .25rem; min-inline-size: 0; width: 100%; }
 #search-status {scroll-margin-block-start:1rem;font-weight:bold}
 .result-pages {justify-content:center;gap:1rem;margin-block:1.4rem}
+.reference-directory {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,27rem),1fr));gap:1.7rem 3rem}
+.reference-directory section {border-top:1px solid var(--rule);padding-top:1rem;overflow-wrap:anywhere}
+.reference-directory h2 {margin:.35rem 0;font-size:1.24rem}
+.reference-directory p {margin-bottom:.5rem}
+.reference-directory .locator {font-size:.93rem;color:var(--muted)}
+.reference-directory summary {cursor:pointer;font-weight:bold;color:var(--teal);padding-block:.4rem}
+#ref-q {border:1px solid #839c8c;border-radius:.25rem;padding:.4rem;min-width:0;width:100%}
+#ref-tools label {min-width:0}
 .result-pages button {min-width:7rem}
 .result-pages button:disabled {opacity:.55;cursor:default}
 #search-groups .record-list {padding-inline-start:0;list-style:none}

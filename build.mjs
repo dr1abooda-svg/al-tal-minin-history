@@ -75,6 +75,7 @@ function validateContent() {
   for (const source of sources) {
     assert.equal(new URL(source.url).protocol, "https:", source.id);
     assert.ok(source.locator && source.note, source.id);
+    if (source.original) assert.ok(sourcesById.has(source.original) && source.original !== source.id && source.relation, source.id);
   }
   for (const place of places) {
     assert.ok(Number.isFinite(place.lat) && Math.abs(place.lat) <= 90, place.id);
@@ -210,7 +211,15 @@ validateContent();
 const orderedEvents = [...events].sort((a, b) => a.sort - b.sort || a.id.localeCompare(b.id));
 
 function citationLine(source) {
-  return `${source.by}، «${source.title}»، ${source.year}، ${source.locator}. ${source.url}`;
+  const edition = source.edition ? "، " + source.edition : "";
+  const original = source.original ? " " + source.relation + " «" + sourcesById.get(source.original).title + "»." : "";
+  return `${source.by}، «${source.title}»، ${source.year}${edition}، ${source.locator}.${original} ${source.url}`;
+}
+
+function sourceRelations(source) {
+  const links = sources.filter(other => other.original === source.id || other.id === source.original);
+  if (!links.length) return "";
+  return `<div><dt>صلة النسخ</dt><dd>${links.map(other => `<a href="${sourcePath(other.id)}">${html(other.title)}</a> · ${html(other.original === source.id ? other.relation : source.relation)} ${html(sourcesById.get(other.original === source.id ? source.id : other.id).title)}`).join("<br>")}</dd></div>`;
 }
 
 function copyCitation(source) {
@@ -478,7 +487,22 @@ page("articles.html", "الموسوعة", "مقالات أرشيف التل بح
 
 page("sources.html", "المصادر", "سجل المراجع والوثائق التي تسند مواد أرشيف التل.", `
   ${heading("المصادر", "لكل مصدر بطاقة تُبيّن الجهة والموضع الذي عوين وحدود ما يشهد به.")}
-  ${list(sources, sourcePath)}`);
+  <div class="timeline-filters" id="ref-tools" hidden>
+    <label>ابحث في المراجع<input id="ref-q" type="search" placeholder="المؤلف، الجهة، الصفحة، رقم الوثيقة"></label>
+    <label>نوع المصدر<select id="ref-kind"><option value="">كل الأنواع</option>${[...new Set(sources.map(s=>s.type))].sort((a,b)=>a.localeCompare(b,"ar")).map(t=>`<option>${html(t)}</option>`).join("")}</select></label>
+    <button type="button" class="map-event" id="ref-clear">عرض الكل</button>
+  </div>
+  <p id="ref-count" role="status">عدد البطاقات · ${number(sources.length)}</p>
+  <div class="reference-directory">${sources.map(s=>{
+    const studies = [...new Set(sourceUsage(s.id).map(u=>u.article))];
+    return `<section id="ref-${s.id}" data-type="${html(s.type)}">
+      <span class="record-meta">${html(s.type)} · ${html(s.year)}</span>
+      <h2><a href="${sourcePath(s.id)}">${html(s.title)}</a></h2>
+      <p>${html(s.by)}${s.edition ? " · "+html(s.edition) : ""}</p>
+      <p class="locator">${html(s.locator)}</p>
+      ${studies.length ? `<details><summary>الدراسات المستشهِدة · ${number(studies.length)}</summary><ul>${studies.map(a=>`<li><a href="${articlePath(a.id)}#section-${a.sections.find(p=>p.refs.includes(s.id)).id}">${html(a.title)}</a></li>`).join("")}</ul></details>` : ""}
+    </section>`;
+  }).join("")}</div>`, {library:true});
 
 page("questions.html", "قيد التحقيق", "أسئلة تاريخية في أرشيف التل تنتظر شاهدًا يحسمها.", `
   ${heading("قيد التحقيق", "هنا تُعرض الأسئلة التي لها إحالات قابلة للفحص. لكل سؤال بطاقة توضّح ما نعرفه والدليل الذي نبحث عنه.")}
@@ -539,6 +563,8 @@ for (const source of sources) {
     <div class="reading">
       <dl class="source-facts">
         <div><dt>التاريخ</dt><dd>${html(source.year)}</dd></div>
+        ${source.edition ? `<div><dt>النسخة</dt><dd>${html(source.edition)}</dd></div>` : ""}
+        ${sourceRelations(source)}
         <div><dt>موضع الشاهد</dt><dd>${html(source.locator)}</dd></div>
         <div><dt>ما أمكن التحقق منه</dt><dd>${html(source.note)}</dd></div>
       </dl>
@@ -571,7 +597,7 @@ const searchRecords = [
   ...sources.map(entry => ({ path: sourcePath(entry.id), title: entry.title, text: entry.note, group: "المصادر",
     periods: [...new Set([...articles.filter(a => a.sections.some(s => s.refs.includes(entry.id))), ...events.filter(e => e.source === entry.id)].map(item => item.period))],
     places: places.filter(place => place.sources.includes(entry.id)).map(place => place.id),
-    keywords: `${entry.by} ${entry.year} ${entry.locator}` })),
+    keywords: `${entry.by} ${entry.year} ${entry.edition || ""} ${entry.locator}` })),
   ...questions.map(entry => ({ path: questionPath(entry.id), title: entry.title, text: entry.summary, group: "قيد التحقيق",
     periods: [entry.period], places: places.filter(place => place.questions.includes(entry.id)).map(place => place.id),
     keywords: entry.next })),
