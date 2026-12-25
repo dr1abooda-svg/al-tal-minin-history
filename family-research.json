@@ -3008,6 +3008,32 @@
       "refs": [
         "tal-khaddour"
       ]
+    },
+    {
+      "section": "history",
+      "id": "oral-witness",
+      "text": "يروي المتحدث أن دوما محطة في قصة قدوم جد من الحجازي، ويصل الخبر بحكاية مصاهرة مع عرنوس.",
+      "refs": [
+        "erth-hijazi-harna",
+        "erth-may"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "erth-hijazi-harna",
+            "type": "transcript",
+            "locator": "اللقاء الأول، ١:٣٩–٢:٥٢"
+          },
+          {
+            "source": "erth-may",
+            "type": "catalogue",
+            "locator": "ذِكر الحجازي في وصف الجزء الثاني؛ موضع القصة في اللقاء الأول"
+          }
+        ],
+        "gap": "ينقصنا ضبط اسم المرأة في التسجيل ووجود حجة أو قيد لعقد الزواج. واستعمال الحجازي في نص آخر لا يبيّن وحده مسار الأسرة.",
+        "question": "oral-family-attestations"
+      }
     }
   ],
   "family-171": [
@@ -3413,6 +3439,32 @@
         "family-dictionary",
         "family-index"
       ]
+    },
+    {
+      "section": "history",
+      "id": "older-name",
+      "text": "تظهر شام في قائمة أسماء الماضي. وأعيد إدراج الرسم في الفهرس المعاصر.",
+      "refs": [
+        "town-families",
+        "family-index"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "فقرة أسماء من ماضي التل، ثم قائمة الأسماء المعاصرة في أحيكو"
+          },
+          {
+            "source": "family-index",
+            "type": "contextual",
+            "locator": "باب الشين، مدخل شام"
+          }
+        ],
+        "gap": "يلزم مصدر مؤرخ يذكر حاملًا للاسم بعد زمن القائمة. تاريخ الفهرسة الحديثة يدل على تدوين الاسم، ويظل استمرار الأسرة محتاجًا إلى شاهد آخر.",
+        "question": "older-family-attestations"
+      }
     }
   ],
   "family-107": [
@@ -4582,6 +4634,32 @@
         "town-families",
         "alawi-review"
       ]
+    },
+    {
+      "section": "history",
+      "id": "older-name",
+      "text": "ورد بطيخة ضمن قائمة الماضي، وتأتي بطيحة في سرد الأسماء المنسوبة إلى ١٦٢٦.",
+      "refs": [
+        "town-families",
+        "alawi-review"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "فقرة أسماء الماضي، رسم بطيخة، ومقارنته بمجموعة ١٦٢٦"
+          },
+          {
+            "source": "alawi-review",
+            "type": "contextual",
+            "locator": "الفصل الأول، نقاش تسميات بلدة التل"
+          }
+        ],
+        "gap": "يحتاج توحيد الصيغتين إلى صورة الوثيقة القديمة أو قيد يحمل الرسمين. ويظل اسم الأسرة مستقلاً عن خلاف تسمية البلدة.",
+        "question": "older-family-attestations"
+      }
     }
   ],
   "family-004": [
@@ -5855,6 +5933,32 @@
         "erth-othman-afaa",
         "commons-1940"
       ]
+    },
+    {
+      "section": "history",
+      "id": "oral-witness",
+      "text": "يربط اللقاء بروز عفا بحكاية عن الأرض في الوادي. ويرد حسن أحمد عفا ضمن مجموعات المشاع.",
+      "refs": [
+        "erth-othman-afaa",
+        "commons-1940"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "erth-othman-afaa",
+            "type": "transcript",
+            "locator": "اللقاء الأول، ٣:٠١–٥:١١"
+          },
+          {
+            "source": "commons-1940",
+            "type": "contextual",
+            "locator": "قسم حسن أحمد عفا"
+          }
+        ],
+        "gap": "يُطلب عقد أو رقم مقسم يربط الأماكن التي ذكرها المتحدث بنطاق الأرض. عنوان قسم المشاع وحده لا يعيّن الحدود أو القرابة.",
+        "question": "oral-family-attestations"
+      }
     }
   ],
   "family-266": [
@@ -5959,6 +6063,26 @@
         "town-families",
         "alawi-review"
       ]
+    },
+    {
+      "section": "history",
+      "id": "oral-witness",
+      "text": "يحفظ تفريغ اللقاء اسم دحروج ضمن أسر يذكر الراوي خروجها من التل بعد الزلزال.",
+      "refs": [
+        "erth-ahmar-departure"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "erth-ahmar-departure",
+            "type": "transcript",
+            "locator": "اللقاء الأول، ٥:٥٨–٧:٣٠، خبر الخروج بعد الزلزال"
+          }
+        ],
+        "gap": "يُطلب سماع رسم الاسم في التسجيل وقرينة تاريخية تؤرخ انتقال الفرع بالتحديد. ذكر الاسم قديمًا لا يعيّن وجهة هجرته.",
+        "question": "oral-family-attestations"
+      }
     }
   ],
   "family-059": [
@@ -5970,6 +6094,32 @@
         "alawi-review",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "oral-witness",
+      "text": "يَذكر وصف الناشر دبّور ضمن أسماء موضوعات الجزء الثاني، ويَرِد الوقف الذري في مطلع المقطع الخاص بالأسماء القديمة.",
+      "refs": [
+        "erth-early-names",
+        "erth-may"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "erth-early-names",
+            "type": "transcript",
+            "locator": "الجزء الثاني، ٠:٣٧–٢:١٧، ومقارنة موضوعات وصف الناشر"
+          },
+          {
+            "source": "erth-may",
+            "type": "catalogue",
+            "locator": "ذكر دبور ومصادر الراوي في وصف الجزء الثاني"
+          }
+        ],
+        "gap": "تُطلب حجة وقف تخص دبور بالاسم مع رقم سجلها. وصف موضوع الحلقة لا ينسب وقفًا بعينه إلى العائلة.",
+        "question": "oral-family-attestations"
+      }
     }
   ],
   "family-008": [
@@ -5981,6 +6131,38 @@
         "town-families",
         "family-index"
       ]
+    },
+    {
+      "section": "history",
+      "id": "oral-witness",
+      "text": "ينسب رضوان الأحمر في المقطع المفهرس أبا قبع إلى البوكمال ويتحدث عن صيغ قريبة في سوريا والعراق.",
+      "refs": [
+        "erth-qubaa",
+        "erth-may",
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "erth-qubaa",
+            "type": "transcript",
+            "locator": "الجزء الثاني، ٧:٠٢–٧:٣٧"
+          },
+          {
+            "source": "erth-may",
+            "type": "catalogue",
+            "locator": "الجزء الثاني، وصف أسماء العائلات في موضوعات الحلقة"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "جدول عائلات التل، صف أبي قبع"
+          }
+        ],
+        "gap": "القراءة المتاحة من التفريغ، ويُطلب سماع ضبط اللفظ ومطابقته بوثيقة تسمي فرع التل وعلاقته بموضع المنشأ.",
+        "question": "oral-family-attestations"
+      }
     }
   ],
   "family-263": [
@@ -6735,6 +6917,26 @@
       "refs": [
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "older-name",
+      "text": "يختتم الناقل قائمته بلفظ القبرصي.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "ختام فقرة الأسماء من الماضي، رسم القبرصي"
+          }
+        ],
+        "gap": "يدل اللفظ وحده على نسبة محتملة. وتعيين موطن القدوم أو آخر حضور محلي يحتاج إلى ترجمة أو قيد باسم شخص من التل.",
+        "question": "older-family-attestations"
+      }
     }
   ],
   "family-273": [
@@ -7078,6 +7280,26 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "older-name",
+      "text": "يضع تاريخ السكان الحاج أحمد ضمن قائمة الأسماء من الماضي.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "فقرة أسماء الماضي، رسم الحاج أحمد"
+          }
+        ],
+        "gap": "تُطلب صيغة اسم كاملة تبيّن هل الحاج أحمد عنوان أسرة أو وصف لفرد، ثم يُتتبع اللقب في وثيقة تالية.",
+        "question": "older-family-attestations"
+      }
     }
   ],
   "family-285": [
@@ -7088,6 +7310,26 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "older-name",
+      "text": "يأتي الحاج يونس لفظًا مركبًا في قائمة تاريخ السكان.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "فقرة أسماء الماضي، رسم الحاج يونس"
+          }
+        ],
+        "gap": "كانت صيغة يونس المجردة عنوانًا في قائمة تاريخية أخرى. يُطلب قيد يحمل الصيغتين أو اسم صاحب الكنية لعقد الصلة.",
+        "question": "older-family-attestations"
+      }
     }
   ],
   "family-014": [
@@ -9329,6 +9571,32 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "older-name",
+      "text": "يُدرج الكاتب الكتعة في قائمة الماضي، ويحفظ جدول العدّ الصف ١٦٠ باسم الكتعة.",
+      "refs": [
+        "town-families",
+        "commons-1940"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "فقرة أسماء الماضي والصف ١٦٠ من عدّ الأهالي"
+          },
+          {
+            "source": "commons-1940",
+            "type": "contextual",
+            "locator": "قسم أحمد سلامة، موضع الكتعة"
+          }
+        ],
+        "gap": "يزيد ظهور الاسم في قسم أحمد سلامة من مواضع المقابلة. ولا يعيّن أي شاهد حاضر تاريخ تغيّر الاسم أو استمرار حامليه.",
+        "question": "older-family-attestations"
+      }
     }
   ],
   "family-235": [
@@ -9429,6 +9697,32 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "older-name",
+      "text": "يضع الكاتب الريان ضمن أسماء من ماضي البلدة.",
+      "refs": [
+        "town-families",
+        "commons-1940"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "فقرة أسماء الماضي، مدخل الريان"
+          },
+          {
+            "source": "commons-1940",
+            "type": "contextual",
+            "locator": "قسم أبي الخير عرنوس، موضع الريان"
+          }
+        ],
+        "gap": "يدعم قسم أبي الخير عرنوس ورود اللقب في زمن المشاع كما نقله الكاتب. ويبقى الانتقال إلى مكان آخر أو بقاء الفرع أمرًا مستقلاً يحتاج إلى توثيق.",
+        "question": "older-family-attestations"
+      }
     }
   ],
   "family-289": [
@@ -9439,6 +9733,32 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "older-name",
+      "text": "يُدرج الكاتب شعبان في أسماء من ماضي التل.",
+      "refs": [
+        "town-families",
+        "commons-1940"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "فقرة أسماء الماضي، رسم شعبان"
+          },
+          {
+            "source": "commons-1940",
+            "type": "contextual",
+            "locator": "أول أقسام القسمة، مجموعة يوسف بن سليم سنجاب"
+          }
+        ],
+        "gap": "يظهر الرسم أيضًا في صدر قسمة المشاع. ويتطلب الفرق بين اللقب والاسم الشخصي أو اسم الشهر النص المحيط به عند مقابلة الدفتر.",
+        "question": "older-family-attestations"
+      }
     }
   ],
   "family-192": [
@@ -9688,6 +10008,26 @@
       "refs": [
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "older-name",
+      "text": "يحفظ الناقل الدرخ ضمن أسماء الماضي وفي الصف ١٧٢ بإجمالي ثمانية وفق الجدول.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "فقرة أسماء الماضي والصف ١٧٢ من عدّ الأهالي"
+          }
+        ],
+        "gap": "يُرجع إلى صورة الصف لضبط اللقب، ثم إلى شاهد لاحق يؤرخ الاستعمال أو يحدد موطن الانتقال.",
+        "question": "older-family-attestations"
+      }
     }
   ],
   "family-234": [
@@ -11110,6 +11450,26 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "older-name",
+      "text": "يذكر كاتب تاريخ السكان المكبتل عند الهجرة وعند سرد أسماء قديمة.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "فقرة الهجرة وفقرة أسماء الماضي، موضع المكبتل في كل منهما"
+          }
+        ],
+        "gap": "لا يسمى الخبر وجهة ولا صاحب انتقال. يُطلب شاهد من الموطن المقصود يذكر اسم البلدة التي خرج منها الفرع.",
+        "question": "older-family-attestations"
+      }
     }
   ],
   "family-288": [
@@ -11163,6 +11523,26 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "older-name",
+      "text": "يسجل تاريخ السكان سنونو بين الأسماء القديمة.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "فقرة أسماء الماضي، مدخل سنونو"
+          }
+        ],
+        "gap": "تكرار القائمة في خاتمة المعجم لا يحدد تاريخ حضور جديد. البحث عن كنية أو رسم بديل يتطلب مصدرًا مؤرخًا.",
+        "question": "older-family-attestations"
+      }
     }
   ],
   "family-291": [
@@ -11173,6 +11553,26 @@
         "town-families",
         "family-dictionary"
       ]
+    },
+    {
+      "section": "history",
+      "id": "older-name",
+      "text": "يظهر كنعان في خبر الأسماء من ماضي التل.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "فقرة أسماء الماضي، مدخل كنعان"
+          }
+        ],
+        "gap": "تتكرر صيغة الاسم في بلدات متعددة. تُطلب قرينة على الفرع في التل واسم شخص وتاريخ قبل وصله بموضع آخر.",
+        "question": "older-family-attestations"
+      }
     }
   ],
   "family-292": [
@@ -11182,6 +11582,26 @@
       "refs": [
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "older-name",
+      "text": "يذكر الكاتب شومان في قائمته عن ماضي البلدة.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "أواخر فقرة أسماء الماضي، مدخل شومان"
+          }
+        ],
+        "gap": "يُبحث عن وثيقة تلحق شومان ببلدة محددة مع كتابته في طور لاحق. لا يحمل موضع القائمة خبرًا خاصًا بجهة هجرته.",
+        "question": "older-family-attestations"
+      }
     }
   ],
   "family-294": [
@@ -11191,6 +11611,26 @@
       "refs": [
         "town-families"
       ]
+    },
+    {
+      "section": "history",
+      "id": "older-name",
+      "text": "يحفظ النقل نجاش من غير أداة تعريف في قائمة الأسماء القديمة.",
+      "refs": [
+        "town-families"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "أواخر فقرة أسماء الماضي، رسم نجاش"
+          }
+        ],
+        "gap": "تُراجع طريقة قراءة الشين في صورة المصدر. ويبقى رسم النجاش في وثائق موضع آخر بحاجة إلى دليل على الصلة بتل منين.",
+        "question": "older-family-attestations"
+      }
     }
   ],
   "family-309": [

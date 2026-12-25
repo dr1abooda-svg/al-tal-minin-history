@@ -58,6 +58,7 @@ const witnessTypes = {
   excerpt: "نقل عن الوثيقة",
   catalogue: "وصف فهرسي",
   oral: "شهادة شفوية",
+  transcript: "تفريغ موقّت للتسجيل",
   contextual: "شاهد للسياق",
 };
 const familySections = {
