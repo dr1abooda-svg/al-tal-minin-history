@@ -635,7 +635,7 @@ function renderFamilySection(family, id, title) {
 
 function familyAssessment({grade, witnesses, gap, question}) {
   return `<div class="family-assessment">
-    ${grade === "unresolved" ? "" : `<p class="family-grade"><strong>${familyGrades[grade]}</strong></p>`}
+    <p class="family-grade"><strong>${familyGrades[grade] || "قيد التحقيق"}</strong></p>
     <ul class="citations" aria-label="شواهد هذه المعلومة">${witnesses.map(({source, locator, type}) => `<li>
       <a href="${sourcePath(source)}">${html(sourcesById.get(source).title)}</a>
       <span> · ${witnessTypes[type]} · ${html(locator)}</span></li>`).join("")}</ul>
@@ -692,14 +692,17 @@ const familyReviewEditions = [
   [33, "الأسماء قليلة الشواهد والرسوم المتشابهة", 29],
   [34, "مراجعة التغطية ومواضع الأصول المطلوبة", 0],
 ];
-const familyReviewDescription = "حصيلة مراجعة عوائل التل وحرنة، ومواضع الشواهد والفجوات التي بقيت بعد الإصدارات ٢٥–٣٤.";
+const additionalFamilyReviews = releases.filter(release => release.familyReviewed > 0);
+const lastFamilyReviewEdition = additionalFamilyReviews.at(-1)?.edition ?? 34;
+const familyReviewDescription = "حصيلة مراجعة عوائل التل وحرنة، ومواضع الشواهد وفجوات التحقيق.";
 page("families-review.html", "حصيلة توثيق عائلات التل وحرنة", familyReviewDescription, `
-  ${heading("حصيلة توثيق عائلات التل وحرنة", "الإصدارات ٢٥–٣٤")}
+  ${heading("حصيلة توثيق عائلات التل وحرنة", "الإصدارات ٢٥–" + number(lastFamilyReviewEdition))}
   <article class="reading">
-    <p>تضم المراجعة ${number(families.length)} صفحة و${number(familyReviewNotes.length)} قراءة مرتبطة بـ${number(familyReadingSources.size)} بطاقة مصدر. وتظهر درجة التوثيق أو حالة التحقيق بجوار ${number(assessedFamilyNotes.length)} قراءة. يمكن لبطاقتين أن تحيلا إلى أصل واحد، وقد تظهر صلة الفرع في صفحتي طرفيها.</p>
+    <p>تضم المراجعة ${number(families.length)} صفحة و${number(familyReviewNotes.length)} قراءة مرتبطة بـ${number(familyReadingSources.size)} بطاقة مصدر. وتظهر درجة التوثيق أو حالة التحقيق بجوار ${number(assessedFamilyNotes.length)} قراءة. ${assessedFamilyNotes.length < familyReviewNotes.length ? `تبقّت ${number(familyReviewNotes.length - assessedFamilyNotes.length)} قراءة لإضافة درجتها وشواهدها. ` : ""}يمكن لبطاقتين أن تحيلا إلى أصل واحد، وقد تظهر صلة الفرع في صفحتي طرفيها.</p>
     <p><a href="families.html">تصفح فهرس العائلات</a> · <a href="method.html#family-documentation">اقرأ درجات التوثيق</a></p>
     <section id="review-editions"><h2>الدفعات</h2>
-      <ul>${familyReviewEditions.map(([edition,title,count])=>`<li><a href="releases.html#edition-${edition}">${number(edition)} · ${title}</a>${count ? ` · ${number(count)} صفحة في الدفعة الأساسية` : ""}</li>`).join("")}</ul>
+      <ul>${familyReviewEditions.map(([edition,title,count])=>`<li><a href="releases.html#edition-${edition}">${number(edition)} · ${title}</a>${count ? ` · ${number(count)} صفحة في الدفعة الأساسية` : ""}</li>`).join("")}
+      ${additionalFamilyReviews.map(({edition, familyReviewTitle, familyReviewed})=>`<li><a href="releases.html#edition-${edition}">${number(edition)} · ${html(familyReviewTitle)}</a> · ${number(familyReviewed)} قراءة</li>`).join("")}</ul>
     </section>
     <section id="originals"><h2>الأصول وفجوات البحث</h2>
       <ul>
@@ -926,6 +929,7 @@ page("method.html", "عن الأرشيف", "منهج البحث والتوثيق
         <dt>${familyGrades.corroborated}</dt><dd>تتفق مصادر مستقلة على المعلومة نفسها. يُنسب تكرار النقل في مواقع عدة إلى مصدره المشترك.</dd>
         <dt>${familyGrades.single}</dt><dd>ترد المعلومة في شاهد واحد. يظهر اسم المصدر وموضع الخبر والفجوة التي تبقى بعد قراءته.</dd>
         <dt>${familyGrades.conflicting}</dt><dd>تتباين الشواهد. تُعرض مواضع الاختلاف وما يمكن الرجوع إليه لحسمه.</dd>
+        <dt>قيد التحقيق</dt><dd>تورد القراءة شواهد على أجزاء من الخبر، أو تعرض صلة أو مطابقة تحتاج إلى شاهد إضافي. توضّح حدود التوثيق ما بقي مفتوحًا.</dd>
         <dt>قيد التحقيق</dt><dd>سؤال مفتوح يرافق الخبر. يقود الرابط إلى مادة البحث والوثيقة أو القرينة المطلوبة.</dd>
       </dl>
       <p>تُظهر بطاقة الشاهد إن كنا عاينا النص أو اطلعنا على نقل أو وصف فهرسي. يتسع تطبيق هذا العرض مع مراجعة العائلات على دفعات.</p>

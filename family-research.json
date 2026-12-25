@@ -33,7 +33,30 @@
         "town-families",
         "miro-damascus",
         "miro-obit"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٢٥"
+          },
+          {
+            "source": "miro-damascus",
+            "type": "text",
+            "locator": "فقرتا المولد والدراسة، ثم المناصب في المحافظات والحكومتان"
+          },
+          {
+            "source": "miro-obit",
+            "type": "contextual",
+            "locator": "الفقرة التي تبدأ بتعيين مولده ثم السيرة الحكومية"
+          }
+        ],
+        "gap": "صفّ الأسر يصف طريقة العد، وسنة ١٩٤١ تخص محمد مصطفى ميرو. يبقى ربطه بمن عُدّوا في الصف بحاجة إلى قيد يذكر أسرته معه.",
+        "question": "older-family-attestations"
+      }
     },
     {
       "section": "origins",
@@ -111,7 +134,30 @@
         "ahmar-house",
         "alawi-review",
         "town-families"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "ahmar-house",
+            "type": "text",
+            "locator": "التراجم من أبي بكر إلى بدر الدين، والهوامش ١–٧"
+          },
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "عرض الفصول الخمسة، ومنه إحالات إلى الصفحات ٤٤ و١٢٠ و٢٣٥ وإلى السجلين ٥ و٦٣، ومنه قائمة حرنة وهامش الأسماء الغائبة عن الوثائق."
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "القائمة التاريخية، مجموعة ١٥٨٣"
+          }
+        ],
+        "gap": "تسمّي ترجمة الصواف أبا بكر في ٩٩٣ هـ، وتورد القائمة اللقب ضمن مجموعة. تعيين أسبق ذكر يتوقف على قراءة القيدين وتحديد تاريخهما.",
+        "question": "ottoman-family-dates"
+      }
     },
     {
       "section": "origins",
@@ -180,7 +226,25 @@
       "refs": [
         "erth-ahmar-departure",
         "ahmar-house"
-      ]
+      ],
+      "id": "legacy-9",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "erth-ahmar-departure",
+            "type": "oral",
+            "locator": "٥:٥٨–٧:٣٠ من اللقاء الأول"
+          },
+          {
+            "source": "ahmar-house",
+            "type": "contextual",
+            "locator": "التراجم من أبي بكر إلى بدر الدين، والهوامش ١–٧"
+          }
+        ],
+        "gap": "تقدير القدوم نحو ١٥٠٠ من قول المتحدث. وثيقة ٩٩٣ هـ المذكورة في الترجمة قد تثبت حضور فرد بعد ذلك، ويلزم شاهد من مطلع القرن لتأريخ الوصول.",
+        "question": "oral-family-attestations"
+      }
     },
     {
       "section": "people",
@@ -543,7 +607,25 @@
       "refs": [
         "alawi-review",
         "town-families"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "عرض ص ١٢٠، السجل ٦٣، الوثيقة ٢٠٢"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "جدول الأسر، الصف ٩٦، القائمة التاريخية، مجموعة ١٦٢٦"
+          }
+        ],
+        "gap": "يسمي نقل الحجة صاحب الشهرة في ١١٤١ هـ. يلزم وجه الوثيقة لضبط اسمه، وقيد مستقل ليُوصل به أي فرع من جدول القرن العشرين.",
+        "question": "court-originals"
+      }
     },
     {
       "section": "branches",
@@ -585,7 +667,30 @@
         "erth-ahmar-departure",
         "alawi-review",
         "town-families"
-      ]
+      ],
+      "id": "legacy-6",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "erth-ahmar-departure",
+            "type": "oral",
+            "locator": "٥:٥٨–٧:٣٠ من اللقاء الأول"
+          },
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "عرض ص ١٢٠، السجل ٦٣، الوثيقة ٢٠٢"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "تقديرات السكان وقوائم الأسماء المنسوبة للسجلات، ثم شرح طريقة عدّ الأسر وجدول المشاع من سنجاب حتى قداح وسطر المجموع"
+          }
+        ],
+        "gap": "الربط بين السوادي وملك المياه في كلام الراوي. يحتاج تعيين الحصص إلى اسم المالك في عقد أو دفتر أدوار المياه.",
+        "question": "parcel-bounds"
+      }
     },
     {
       "section": "people",
@@ -956,7 +1061,25 @@
       "refs": [
         "representation-1994",
         "sammal-gazette"
-      ]
+      ],
+      "id": "legacy-2",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "representation-1994",
+            "type": "text",
+            "locator": "دائرة ريف دمشق، الفئة ب، والمقدمة عن قرار الداخلية ١٢٥٦ في ٢٧ آب ١٩٩٤"
+          },
+          {
+            "source": "sammal-gazette",
+            "type": "text",
+            "locator": "الجزء الثاني، العدد ٤٢، ص ١٠٥٤، إعلان ٣٣٣٢ في المقتطف المفهرس"
+          }
+        ],
+        "gap": "ورود الاسم واسم الأب في الموضعين قرينة مطابقة. يُبحث عن سجل العضوية أو ترجمة عامة تجمع الصفة والاسم الكامل.",
+        "question": "older-family-attestations"
+      }
     },
     {
       "section": "branches",
@@ -1115,7 +1238,30 @@
         "jamous-branches",
         "commons-1940",
         "town-families"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "jamous-branches",
+            "type": "text",
+            "locator": "المقتطف المفهرس عن الأخوين في التل ثم أبناء عبد القادر"
+          },
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "جدول الأسر، الصف ٨٣"
+          }
+        ],
+        "gap": "سنتا مولد محمود وعبد القادر من الرواية الأسرية. تحتاج صلتهما بعلي صالح جاموس إلى قيد يربط أفراد الجيلين.",
+        "question": "kinship-type"
+      }
     },
     {
       "section": "origins",
@@ -1196,7 +1342,30 @@
         "town-families",
         "family-dictionary",
         "breighish-journal"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "القائمة التاريخية، مجموعة ١٦٢٦"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "breighish-journal",
+            "type": "text",
+            "locator": "الترجمة في مقدمة الدراسة، الاسم الكامل والدراسة والمدارس"
+          }
+        ],
+        "gap": "تفصيل السيرة يخص محمد حسن. يظل ورود لقب في مجموعة ١٦٢٦ محتاجًا إلى رقم الحجة، وتبقى سنة القدوم المروية بحاجة إلى شاهد مستقل.",
+        "question": "ottoman-family-dates"
+      }
     },
     {
       "section": "people",
@@ -1263,7 +1432,30 @@
         "commons-1940",
         "town-families",
         "shalabi-katara"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١١٦"
+          },
+          {
+            "source": "shalabi-katara",
+            "type": "text",
+            "locator": "البيانات الشخصية ثم السيرة الحياتية في الفهرس"
+          }
+        ],
+        "gap": "نقل القسمة يسمّي أحمد، وسيرة الكاتب تعيّن مولد زهير. يحتاج ربط الاسمين بالصف الأسري إلى صورة الجدول أو قيد مؤرخ.",
+        "question": "commons-original"
+      }
     },
     {
       "section": "branches",
@@ -1394,7 +1586,30 @@
         "town-families",
         "commons-1940",
         "celebration-report"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٤٦، القائمة التاريخية، مجموعة ١٦٢٦"
+          },
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "celebration-report",
+            "type": "text",
+            "locator": "تصريح المحافظ وإمام الجامع في النص المفهرس"
+          }
+        ],
+        "gap": "تعمل الإحالات على ثلاثة أزمنة. لتأريخ أقدم ظهور يلزم رقم قيد ١٦٢٦، ولربط الأفراد لاحقًا يلزم ضبط أسمائهم الأبوية.",
+        "question": "ottoman-family-dates"
+      }
     },
     {
       "section": "people",
@@ -1617,7 +1832,25 @@
       "refs": [
         "commons-1940",
         "town-families"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "جدول الأسر، الصف ٧٢"
+          }
+        ],
+        "gap": "الاسم المفصّل بإبراهيم من نقل تفصيل المجموعة. تُطلب الصفحة التي تحمل الكنية والاسم لمقابلة الصيغتين مع صف الأسر.",
+        "question": "commons-original"
+      }
     },
     {
       "section": "people",
@@ -1707,7 +1940,25 @@
       "refs": [
         "town-families",
         "commons-1940"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١"
+          },
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          }
+        ],
+        "gap": "يتعلق ظهور يوسف بتسمية مجموعة، والصف الأول بحساب الأسرة. يعود الموضعان إلى مواد المشاع المنقولة، وتبقى وحدة الأصل رهينة المقابلة.",
+        "question": "commons-original"
+      }
     },
     {
       "section": "people",
@@ -1890,7 +2141,35 @@
         "ahmad-manini",
         "ismail-manini",
         "minini-tarajm"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "ansab",
+            "type": "text",
+            "locator": "ج ١٢ ص ٤٨٥، المادتان ٣٩٦٨ و٣٩٦٩"
+          },
+          {
+            "source": "ahmad-manini",
+            "type": "text",
+            "locator": "النبذة وإحالتا الأعلام ج ١ ص ١٨١ وسلك الدرر ج ١ ص ١٣٣"
+          },
+          {
+            "source": "ismail-manini",
+            "type": "text",
+            "locator": "فقرات التعليم بدمشق والخطابة والسفر والإفتاء"
+          },
+          {
+            "source": "minini-tarajm",
+            "type": "text",
+            "locator": "حقل الميلاد ثم الترجمة وقائمة الكتب"
+          }
+        ],
+        "gap": "تُراجع نسبة كل عالم ومكان مولده في ترجمته. امتداد اسم المنيني بين علماء دمشق يحتاج إلى سلسلة تراجم صريحة إذا أريد منه اتصال الأجيال.",
+        "question": "older-family-attestations"
+      }
     },
     {
       "section": "branches",
@@ -2006,7 +2285,30 @@
         "family-dictionary",
         "town-families",
         "ghadban-interview"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "جدول الأسر، الصف ٦٦"
+          },
+          {
+            "source": "ghadban-interview",
+            "type": "text",
+            "locator": "المقطع الأول عن المولد والدراسة والعمل في التعليم ثم مكة"
+          }
+        ],
+        "gap": "حوران والقرن الثامن عشر من المعجم. شهادة منير تثبت ما يصرّح به عن مولده، ويبقى تعيين المهاجر الأول في خبر القدوم مطلوبًا.",
+        "question": "family-migration-routes"
+      }
     },
     {
       "section": "people",
@@ -2093,7 +2395,25 @@
       "refs": [
         "alawi-review",
         "town-families"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "عرض ص ٤٤، السجل ٥، الوثيقة ٢٥٦"
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "القائمة التاريخية، مجموعة ١٦٢٦"
+          }
+        ],
+        "gap": "المفتاح ٥/٢٥٦ محدد في عرض الكتاب. تُطلب صورة القيد لضبط اسم تميم وتاريخه، ويبقى إرجاع اللقب إلى مجموعة ١٦٢٦ بحاجة إلى حجة أخرى.",
+        "question": "court-originals"
+      }
     },
     {
       "section": "people",
@@ -2150,7 +2470,20 @@
       "text": "تأتي شهرة البخاش في رواية شراء دار وساحة سنة ١٠٩١ هـ. وينقل عارض الكتاب رقم الصفحة ٢٣٥ واسم الأب محمود. يقيد ذكر الأسرة بمعاملة وموضع داخل فصل المعالم.",
       "refs": [
         "alawi-review"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "عرض ص ٢٣٥، شراء دار وساحة البخاش"
+          }
+        ],
+        "gap": "ص ٢٣٥ مفتاح في عرض الكتاب. يُبحث عن رقم السجل والحجة ووجه الورقة للتحقق من اسم المشتري ووصف الدار والساحة.",
+        "question": "court-originals"
+      }
     },
     {
       "section": "branches",
@@ -2223,7 +2556,30 @@
         "family-dictionary",
         "family-blog",
         "town-families"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات"
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ٦٧ والصف ١٦١"
+          }
+        ],
+        "gap": "تشابه المعجم والمدوّنة يرجح تبعية خبر القدوم. يُبحث عن قيد من منين، وعن سبب عدّ دردر في صفين عند مراجعة الأصل.",
+        "question": "family-migration-routes"
+      }
     },
     {
       "section": "places",
@@ -2242,7 +2598,30 @@
         "alawi-review",
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "عرض الفصل الخامس، عائلات حرنة وأراضيها"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات"
+          }
+        ],
+        "gap": "قائمة حرنة وخبر القدوم من الدريج يتعلقان بموضعين. يلزم اسم شخص واسم أب أو علامة مؤرخة تصل فرعي القصة.",
+        "question": "harna-family-registers"
+      }
     },
     {
       "section": "history",
@@ -2448,7 +2827,30 @@
         "family-dictionary",
         "family-index",
         "town-families"
-      ]
+      ],
+      "id": "legacy-2",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "family-index",
+            "type": "text",
+            "locator": "الفهرس الهجائي، من الألف إلى الياء. ضُبطت المسافة في اسم فرحات فقط."
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٦٥"
+          }
+        ],
+        "gap": "يفصل الفهرس بين الرسمين، ويقيّد المعجم خبر النحت بالحليبي. يحتاج ربط الرسمين أو نقل خبر الأصل إلى الحلبي إلى شاهد يصرح بالصلة.",
+        "question": "family-name-spellings"
+      }
     }
   ],
   "family-078": [
@@ -2530,7 +2932,30 @@
         "family-dictionary",
         "town-families",
         "erth-may"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٢٢"
+          },
+          {
+            "source": "erth-may",
+            "type": "contextual",
+            "locator": "وصف الناشر المفهرس، قائمة الأسر وأنواع الأسانيد المذكورة"
+          }
+        ],
+        "gap": "نوع القرابة من المعجم. يحتفظ صف الأسر ووصف الحلقة بالأسماء، وتُلتمس حجة تجمع اثنين منها مع عبارة الصلة.",
+        "question": "kinship-type"
+      }
     },
     {
       "section": "branches",
@@ -2757,7 +3182,30 @@
         "town-families",
         "commons-1940",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ٢"
+          },
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "رواية بني خالد في المعجم. يفيد ظهور اللقب في مواد القسمة في تعيين موطن بحث لاحق، وتبقى وثائق الأجيال إلى الأصل المذكور مطلوبة.",
+        "question": "family-migration-routes"
+      }
     },
     {
       "section": "history",
@@ -2879,7 +3327,25 @@
       "refs": [
         "erth-othman-afaa",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "erth-othman-afaa",
+            "type": "oral",
+            "locator": "٣:٠١–٥:١١ من اللقاء الأول"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "المعجم يورد اسم الجد، والمقابلة تضيف تفسير الوظيفة والإقامة. دفتر المياه أو قيد تعيين مؤرخ قد يختبر الزيادة.",
+        "question": "oral-family-attestations"
+      }
     },
     {
       "section": "branches",
@@ -3136,7 +3602,30 @@
         "alawi-review",
         "commons-1940",
         "town-families"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "عرض الفصل الخامس، عائلات حرنة وأراضيها"
+          },
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٠١"
+          }
+        ],
+        "gap": "تتوزع صيغ شمو ومعتوق بين قائمة حرنة وتفصيل قسمة التل وعدّ أسرها. تُطلب قرينة للأب أو الموطن من داخل السجل.",
+        "question": "family-name-spellings"
+      }
     },
     {
       "section": "branches",
@@ -3230,7 +3719,30 @@
         "alawi-review",
         "commons-1940",
         "town-families"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "عرض الفصل الخامس، عائلات حرنة وأراضيها"
+          },
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٣٠"
+          }
+        ],
+        "gap": "يضبط تفصيل القسمة صيغة محمد شمو معتوق في النقل. يُراجع أصل صف شمو لتعيين مدلول اللقب ومدى اتصاله بذكر معتوق في حرنة.",
+        "question": "family-name-spellings"
+      }
     },
     {
       "section": "people",
@@ -3362,7 +3874,30 @@
         "family-site",
         "alawi-review",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "conflicting",
+        "witnesses": [
+          {
+            "source": "family-site",
+            "type": "text",
+            "locator": "عنوان الصفحة بالعربية وقسم التاريخ وفقرة الجدّين في نهاية التعريف"
+          },
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "عرض الفصول الخمسة، ومنه إحالات إلى الصفحات ٤٤ و١٢٠ و٢٣٥ وإلى السجلين ٥ و٦٣، ومنه قائمة حرنة وهامش الأسماء الغائبة عن الوثائق."
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "يختلف عرض الكتاب مع الرواية المحلية في جعل القسيمية اسمًا سابقًا للتل. يُبحث عن شاهد مؤرخ يعيّن الموضع ويسمّي التجمع المقصود.",
+        "question": "settlement-origins"
+      }
     },
     {
       "section": "origins",
@@ -3398,7 +3933,30 @@
         "erth-early-names",
         "alawi-review",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-2",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "erth-early-names",
+            "type": "oral",
+            "locator": "٠:٣٧–٢:١٧ من الجزء الثاني"
+          },
+          {
+            "source": "alawi-review",
+            "type": "contextual",
+            "locator": "عرض الفصول الخمسة، ومنه إحالات إلى الصفحات ٤٤ و١٢٠ و٢٣٥ وإلى السجلين ٥ و٦٣، ومنه قائمة حرنة وهامش الأسماء الغائبة عن الوثائق."
+          },
+          {
+            "source": "family-dictionary",
+            "type": "contextual",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "يرد اسم دلة في بطاقة الحديث عن الأسر المبكرة. يلزم استخراج التوقيت، وتعيين الوقف أو الحجة التي تخصها إذا سُمّيت.",
+        "question": "oral-family-attestations"
+      }
     },
     {
       "section": "branches",
@@ -3460,7 +4018,30 @@
         "town-families",
         "family-dictionary",
         "family-index"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "تقديرات السكان وقوائم الأسماء المنسوبة للسجلات، ثم شرح طريقة عدّ الأسر وجدول المشاع من سنجاب حتى قداح وسطر المجموع"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "family-index",
+            "type": "text",
+            "locator": "الفهرس الهجائي، من الألف إلى الياء. ضُبطت المسافة في اسم فرحات فقط."
+          }
+        ],
+        "gap": "ربط أسعد باللاذقاني خبر من المعجم. يلزم قيد واحد يجمع الرسمين مع اسم شخص أو فرع بعينه.",
+        "question": "family-name-spellings"
+      }
     },
     {
       "section": "branches",
@@ -3520,7 +4101,25 @@
       "refs": [
         "alawi-review",
         "town-families"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "عرض الفصول الخمسة، ومنه إحالات إلى الصفحات ٤٤ و١٢٠ و٢٣٥ وإلى السجلين ٥ و٦٣، ومنه قائمة حرنة وهامش الأسماء الغائبة عن الوثائق."
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "تقديرات السكان وقوائم الأسماء المنسوبة للسجلات، ثم شرح طريقة عدّ الأسر وجدول المشاع من سنجاب حتى قداح وسطر المجموع"
+          }
+        ],
+        "gap": "تشابه ترتيب الناقلين قرينة على النقل المشترك. الأصل المطلوب يحدد هل النجار نفاحة تسمية متصلة وكيف ورد الفصل بين الاسمين.",
+        "question": "family-name-spellings"
+      }
     },
     {
       "section": "history",
@@ -3557,7 +4156,30 @@
         "town-families",
         "family-dictionary",
         "family-index"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "تقديرات السكان وقوائم الأسماء المنسوبة للسجلات، ثم شرح طريقة عدّ الأسر وجدول المشاع من سنجاب حتى قداح وسطر المجموع"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "family-index",
+            "type": "text",
+            "locator": "الفهرس الهجائي، من الألف إلى الياء. ضُبطت المسافة في اسم فرحات فقط."
+          }
+        ],
+        "gap": "تكرار الرسم في باب الحرف وقائمة قديمة وفهرس لاحق يحدد مواضع البحث. حضور أسر معاصرة يحتاج إلى ذكر حديث مؤرخ.",
+        "question": "older-family-attestations"
+      }
     },
     {
       "section": "history",
@@ -3594,7 +4216,30 @@
         "town-families",
         "family-dictionary",
         "residents-local"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٥٠"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "residents-local",
+            "type": "contextual",
+            "locator": "فقرات الأسر الوافدة من حلبون ودمشق وأسماء حرنة"
+          }
+        ],
+        "gap": "يعطي المعجم صلة عابدة بشربط. يُطلب قيد يصرّح بها، وتبقى مفردات الجدول دليلًا على طريقة العد المنقولة.",
+        "question": "family-branch-records"
+      }
     },
     {
       "section": "branches",
@@ -3626,7 +4271,30 @@
         "alawi-review",
         "family-dictionary",
         "commons-1940"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "alawi-review",
+            "type": "excerpt",
+            "locator": "عرض الفصل الخامس، عائلات حرنة وأراضيها"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          }
+        ],
+        "gap": "رسم حمودة يؤدي وظائف مختلفة في قائمة حرنة ومدخل الشلبي واسم فرد في المشاع. تحتاج كل مطابقة إلى اسم أب أو موطن من القيد المعني.",
+        "question": "family-name-spellings"
+      }
     },
     {
       "section": "history",
@@ -3704,7 +4372,30 @@
         "town-families",
         "commons-1940",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٧"
+          },
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "يعطي المعجم عدرا واسم عبد القادر في خبر القدوم. يُطلب شاهد من عدرا يعيّن الشخص ثم قيد يحدد أول ظهوره في التل.",
+        "question": "family-migration-routes"
+      }
     },
     {
       "section": "origins",
@@ -3723,7 +4414,30 @@
         "commons-1940",
         "town-families",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٠٣"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "نسبة الكويس إلى هلال من المعجم. تُبحث وثيقة تسمي الفرع والأب أو شاهد مؤرخ في موطن الوصول بعد تعيينه.",
+        "question": "kawais-branch"
+      }
     },
     {
       "section": "people",
@@ -3932,7 +4646,30 @@
         "family-dictionary",
         "family-index",
         "town-families"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "family-index",
+            "type": "text",
+            "locator": "الفهرس الهجائي، من الألف إلى الياء. ضُبطت المسافة في اسم فرحات فقط."
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "تقديرات السكان وقوائم الأسماء المنسوبة للسجلات، ثم شرح طريقة عدّ الأسر وجدول المشاع من سنجاب حتى قداح وسطر المجموع"
+          }
+        ],
+        "gap": "يظهر الحلبي والحليبي مدخلين في الفهرس، ويخص المعجم الحليبي برواية القدوم والنحت. يحتاج وصل الرسمين إلى وثيقة بعينها.",
+        "question": "family-name-spellings"
+      }
     }
   ],
   "family-156": [
@@ -4149,7 +4886,30 @@
         "family-dictionary",
         "town-families",
         "erth-may"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ٥٢"
+          },
+          {
+            "source": "erth-may",
+            "type": "contextual",
+            "locator": "وصف الناشر المفهرس، قائمة الأسر وأنواع الأسانيد المذكورة"
+          }
+        ],
+        "gap": "يبلغ شاهد القرابة المفصلة المعجم. يحتاج وصل دعبول بصالح أو دخان إلى عبارة قرابة صريحة في وثيقة.",
+        "question": "kinship-type"
+      }
     },
     {
       "section": "branches",
@@ -4195,7 +4955,30 @@
         "family-dictionary",
         "town-families",
         "erth-may"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ٥١"
+          },
+          {
+            "source": "erth-may",
+            "type": "contextual",
+            "locator": "وصف الناشر المفهرس، قائمة الأسر وأنواع الأسانيد المذكورة"
+          }
+        ],
+        "gap": "يثبت الفهرس الشفوي تداول اسم دخان بين موضوعات الحلقة. تبقى صلته المعينة بصالح أو دعبول في حاجة إلى سجل يحددها.",
+        "question": "kinship-type"
+      }
     },
     {
       "section": "branches",
@@ -4241,7 +5024,30 @@
         "family-dictionary",
         "town-families",
         "erth-may"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "تقديرات السكان وقوائم الأسماء المنسوبة للسجلات، ثم شرح طريقة عدّ الأسر وجدول المشاع من سنجاب حتى قداح وسطر المجموع"
+          },
+          {
+            "source": "erth-may",
+            "type": "contextual",
+            "locator": "وصف الناشر المفهرس، قائمة الأسر وأنواع الأسانيد المذكورة"
+          }
+        ],
+        "gap": "يُحتفظ بصف لولو مستقلًا في الجدول المنقول. تُطلب وثيقة تسمي لولو وطرف القرابة المقصود مع عبارة الصلة.",
+        "question": "kinship-type"
+      }
     },
     {
       "section": "branches",
@@ -4272,7 +5078,25 @@
       "refs": [
         "commons-1940",
         "town-families"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٦٨"
+          }
+        ],
+        "gap": "يأتي اسم مصطفى محمود في عنوان مجموعة، واسم سلعس في حساب الأسر. يلزم أصل القسمة لقراءة وظيفة الاسم والحصة.",
+        "question": "commons-original"
+      }
     },
     {
       "section": "history",
@@ -4302,7 +5126,25 @@
       "refs": [
         "commons-1940",
         "town-families"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ٥٤"
+          }
+        ],
+        "gap": "اسم أحمد في عنوان المجموعة ولقب النعيمي في حساب الأسر من مواد القسمة المنقولة. يُطلب نص التوقيع أو رأس العمود لضبط وظيفة الاسم.",
+        "question": "commons-original"
+      }
     },
     {
       "section": "history",
@@ -4332,7 +5174,25 @@
       "refs": [
         "commons-1940",
         "town-families"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ٦٨"
+          }
+        ],
+        "gap": "ذكر أحمد في عنوان مجموعة يحدد موضع البحث. يستلزم وصل الأشخاص من كلثم في القسمة قيدًا يذكر الآباء أو صلة الورثة.",
+        "question": "commons-original"
+      }
     },
     {
       "section": "history",
@@ -4383,7 +5243,30 @@
         "commons-1940",
         "town-families",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٢١"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "دمشق والقرن التاسع عشر من رواية المعجم. يلزم قيد في موطن الانطلاق يربط المهاجر بمحمد بن صالح أو يبين أنه شخص آخر.",
+        "question": "family-migration-routes"
+      }
     }
   ],
   "family-097": [
@@ -4491,7 +5374,25 @@
       "refs": [
         "town-families",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٦٢"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "القدوم من حوران في القرن التاسع عشر من المعجم. لا يزال اسم المسافر ومنزله وتاريخ وصوله بحاجة إلى سجل يعينه.",
+        "question": "family-migration-routes"
+      }
     }
   ],
   "family-053": [
@@ -4521,7 +5422,25 @@
       "refs": [
         "town-families",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "conflicting",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "القائمة التاريخية، مجموعة ١٦٢٦"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "تضع القائمة تداول اسم خنجر في ١٦٢٦، ويؤخر المعجم قدومًا من دوما إلى القرن التاسع عشر. قيد باسم الجد أو الفرع يحسم ما إذا كان الحديث عن دخول واحد.",
+        "question": "family-migration-routes"
+      }
     }
   ],
   "family-130": [
@@ -4540,7 +5459,30 @@
         "erth-early-names",
         "alawi-review",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "erth-early-names",
+            "type": "oral",
+            "locator": "٠:٣٧–٢:١٧ من الجزء الثاني"
+          },
+          {
+            "source": "alawi-review",
+            "type": "contextual",
+            "locator": "عرض الفصول الخمسة، ومنه إحالات إلى الصفحات ٤٤ و١٢٠ و٢٣٥ وإلى السجلين ٥ و٦٣، ومنه قائمة حرنة وهامش الأسماء الغائبة عن الوثائق."
+          },
+          {
+            "source": "family-dictionary",
+            "type": "contextual",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "الحديث يدرج عاشور ضمن الأسماء المبكرة. يحتاج تحويل الخبر إلى تاريخ إلى أصل وقف يذكر صاحب الاسم أو قيد معاصر له.",
+        "question": "oral-family-attestations"
+      }
     },
     {
       "section": "branches",
@@ -4572,7 +5514,30 @@
         "town-families",
         "family-index",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٠٢"
+          },
+          {
+            "source": "family-index",
+            "type": "text",
+            "locator": "الفهرس الهجائي، من الألف إلى الياء. ضُبطت المسافة في اسم فرحات فقط."
+          },
+          {
+            "source": "family-dictionary",
+            "type": "contextual",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "يضبط النقل عباسة وتظهر الهاء في الفهرس. تبقى صلة الرسمين احتمالية حتى يوجد اسم شخص واحد أو موطن محدد يطابقهما.",
+        "question": "family-name-spellings"
+      }
     },
     {
       "section": "history",
@@ -4629,7 +5594,30 @@
         "town-families",
         "family-index",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "تقديرات السكان وقوائم الأسماء المنسوبة للسجلات، ثم شرح طريقة عدّ الأسر وجدول المشاع من سنجاب حتى قداح وسطر المجموع"
+          },
+          {
+            "source": "family-index",
+            "type": "text",
+            "locator": "الفهرس الهجائي، من الألف إلى الياء. ضُبطت المسافة في اسم فرحات فقط."
+          },
+          {
+            "source": "family-dictionary",
+            "type": "contextual",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "عباسه رسم الفهرس القابل للبحث. يلزم شاهد مؤرخ لمقابلته برسم عباسة في الجدول وتعيين ما إذا كانا لأسرة واحدة.",
+        "question": "family-name-spellings"
+      }
     }
   ],
   "family-199": [
@@ -4639,7 +5627,25 @@
       "refs": [
         "town-families",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ٨"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "صيغة العدس تقع في جدول المشاع وخبر فروع الطحان. لحسم صلتها بالعداس يلزم أصل القائمة ورسم من قيد يذكر الأب أو الفرع.",
+        "question": "family-name-spellings"
+      }
     },
     {
       "section": "branches",
@@ -4696,7 +5702,25 @@
       "refs": [
         "town-families",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "تقديرات السكان وقوائم الأسماء المنسوبة للسجلات، ثم شرح طريقة عدّ الأسر وجدول المشاع من سنجاب حتى قداح وسطر المجموع"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "العداس رسم في قائمة الذكر القديمة. يلزم رقم الوثيقة قبل وصل هذا الرسم بالعدس، مع مقابلة قول المعجم عن فرع الطحان.",
+        "question": "family-name-spellings"
+      }
     }
   ],
   "family-077": [
@@ -4707,7 +5731,30 @@
         "commons-1940",
         "town-families",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ٢٨"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "contextual",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "يحمل عنوانا المجموعتين اسمَي فارس ومحمود عثمان. يلزم نص يعيّن العلاقة بينهما أو يربطهما بمن جمعهم جدول الأسر.",
+        "question": "commons-original"
+      }
     },
     {
       "section": "branches",
@@ -4795,7 +5842,25 @@
       "refs": [
         "town-families",
         "alawi-review"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "القائمة التاريخية، مجموعة ١٦٢٦"
+          },
+          {
+            "source": "alawi-review",
+            "type": "contextual",
+            "locator": "عرض الفصول الخمسة، ومنه إحالات إلى الصفحات ٤٤ و١٢٠ و٢٣٥ وإلى السجلين ٥ و٦٣، ومنه قائمة حرنة وهامش الأسماء الغائبة عن الوثائق."
+          }
+        ],
+        "gap": "تفيد قائمة الأسماء في تتبع رسم بطيحة. استعمال الرسم اسمًا لموضع يحتاج إلى شاهد جغرافي أو وثيقة حدود مستقلة.",
+        "question": "family-name-spellings"
+      }
     }
   ],
   "family-295": [
@@ -4805,7 +5870,25 @@
       "refs": [
         "town-families",
         "alawi-review"
-      ]
+      ],
+      "id": "legacy-0",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "تقديرات السكان وقوائم الأسماء المنسوبة للسجلات، ثم شرح طريقة عدّ الأسر وجدول المشاع من سنجاب حتى قداح وسطر المجموع"
+          },
+          {
+            "source": "alawi-review",
+            "type": "contextual",
+            "locator": "عرض الفصول الخمسة، ومنه إحالات إلى الصفحات ٤٤ و١٢٠ و٢٣٥ وإلى السجلين ٥ و٦٣، ومنه قائمة حرنة وهامش الأسماء الغائبة عن الوثائق."
+          }
+        ],
+        "gap": "بطيخة رسم يحتاج إلى مقابلة بمخطوط القائمة أو قيد محلي مؤرخ. بحث اسم المدينة يحتاج إلى دليل مستقل عن اللقب العائلي.",
+        "question": "family-name-spellings"
+      }
     },
     {
       "section": "history",
@@ -4893,7 +5976,30 @@
         "town-families",
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٠٩، القائمة التاريخية، مجموعة ١٦٢٦"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات"
+          }
+        ],
+        "gap": "يحدد المعجم جبل العرب بصفة عامة. يلزم قيد من الإقليم يعيّن البيت والشخص، ثم شاهد يربطه بذِكر الأطرش في التل.",
+        "question": "family-migration-routes"
+      }
     }
   ],
   "family-015": [
@@ -4986,7 +6092,30 @@
         "town-families",
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ٤٩"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات"
+          }
+        ],
+        "gap": "يعيّن المعجم نعيم بلش في خبر الهند. تُبحث قرينتان لمكان القدوم وزمنه من وثائق تسميه أو من سيرة مستقلة.",
+        "question": "family-migration-routes"
+      }
     }
   ],
   "family-039": [
@@ -5078,7 +6207,30 @@
         "town-families",
         "family-dictionary",
         "family-index"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "تقديرات السكان وقوائم الأسماء المنسوبة للسجلات، ثم شرح طريقة عدّ الأسر وجدول المشاع من سنجاب حتى قداح وسطر المجموع"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "family-index",
+            "type": "text",
+            "locator": "الفهرس الهجائي، من الألف إلى الياء. ضُبطت المسافة في اسم فرحات فقط."
+          }
+        ],
+        "gap": "يخص المعجم زينة بخبر دمشق. يُطلب شاهد مؤرخ يميز زينة وزينية والزين بأسماء أشخاص أو بموضع محدد لكل رسم.",
+        "question": "family-name-spellings"
+      }
     }
   ],
   "family-084": [
@@ -5109,7 +6261,30 @@
         "town-families",
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "القائمة التاريخية، مجموعة بعد ١٧٠٠"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات"
+          }
+        ],
+        "gap": "التوافق التقريبي في القرن يفيد في توجيه البحث عن قيد بين فليطة والتل. يلزم اسم المسافر وذكر وجهة الانتقال في مصدر مستقل.",
+        "question": "family-migration-routes"
+      }
     },
     {
       "section": "places",
@@ -5180,7 +6355,30 @@
         "town-families",
         "family-dictionary",
         "family-index"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٣٦"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "family-index",
+            "type": "contextual",
+            "locator": "الفهرس الهجائي، من الألف إلى الياء. ضُبطت المسافة في اسم فرحات فقط."
+          }
+        ],
+        "gap": "قدوم الزين من حماة رواية المعجم. تُقابل بذكر مؤرخ لشخص أو فرع في حماة قبل وصلها بصيغ الجدول القريبة.",
+        "question": "family-migration-routes"
+      }
     },
     {
       "section": "branches",
@@ -5250,7 +6448,30 @@
         "town-families",
         "family-dictionary",
         "family-index"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ٤٧"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "family-index",
+            "type": "text",
+            "locator": "الفهرس الهجائي، من الألف إلى الياء. ضُبطت المسافة في اسم فرحات فقط."
+          }
+        ],
+        "gap": "الأردن في رواية مدخل سكر. يلزم قيد مستقل يحدّد مكان الانطلاق ووثيقة تبيّن هل سكر والسكري رسمان لفرع واحد.",
+        "question": "family-name-spellings"
+      }
     }
   ],
   "family-094": [
@@ -5281,7 +6502,30 @@
         "town-families",
         "family-dictionary",
         "family-index"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٢٨"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "family-index",
+            "type": "text",
+            "locator": "الفهرس الهجائي، من الألف إلى الياء. ضُبطت المسافة في اسم فرحات فقط."
+          }
+        ],
+        "gap": "المغرب رواية خاصة بمدخل سلام. يظل الموضع والجيل مجهولين، وتُطلب قرينة أخرى قبل التفكير في علاقة مع سلامة.",
+        "question": "family-migration-routes"
+      }
     }
   ],
   "family-106": [
@@ -5352,7 +6596,30 @@
         "erth-early-names",
         "alawi-review",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-2",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "erth-early-names",
+            "type": "oral",
+            "locator": "٠:٣٧–٢:١٧ من الجزء الثاني"
+          },
+          {
+            "source": "alawi-review",
+            "type": "contextual",
+            "locator": "عرض الفصول الخمسة، ومنه إحالات إلى الصفحات ٤٤ و١٢٠ و٢٣٥ وإلى السجلين ٥ و٦٣، ومنه قائمة حرنة وهامش الأسماء الغائبة عن الوثائق."
+          },
+          {
+            "source": "family-dictionary",
+            "type": "contextual",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "يحدد وصف الحلقة مكان اسم صراميجو ضمن الحديث. يبقى تعيين وقف أو حجة مؤرخة شرطًا لضبط قدم حضور الأسرة.",
+        "question": "oral-family-attestations"
+      }
     }
   ],
   "family-117": [
@@ -5383,7 +6650,30 @@
         "town-families",
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ٥٠"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات"
+          }
+        ],
+        "gap": "ينسب المعجم خبر القدوم من حوران إلى القرن التاسع عشر ويذكر كنيتين. يلزم شاهد يربط إحدى الكنيتين بالجد القادم.",
+        "question": "family-migration-routes"
+      }
     }
   ],
   "family-122": [
@@ -5534,7 +6824,30 @@
         "town-families",
         "commons-1940",
         "family-dictionary"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "القائمة التاريخية، مجموعة بعد ١٧٠٠"
+          },
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          }
+        ],
+        "gap": "صلة حرستا في المعجم. تُطلب وثيقة من حرستا أو التل تصل القادم باسم أحمد إسماعيل أو تقدم سلسلة أخرى.",
+        "question": "family-migration-routes"
+      }
     }
   ],
   "family-143": [
@@ -5639,7 +6952,30 @@
         "town-families",
         "family-dictionary",
         "family-blog"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ١٨٠"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات"
+          }
+        ],
+        "gap": "يذكر المعجم حوران والقرن الثامن عشر. ترتيب قداح في الجدول مفيد للمقابلة، وتبقى هوية القادم بلا وثيقة مستقلة.",
+        "question": "family-migration-routes"
+      }
     },
     {
       "section": "people",
@@ -5891,7 +7227,30 @@
         "family-dictionary",
         "commons-1940",
         "town-families"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "تقديرات السكان وقوائم الأسماء المنسوبة للسجلات، ثم شرح طريقة عدّ الأسر وجدول المشاع من سنجاب حتى قداح وسطر المجموع"
+          }
+        ],
+        "gap": "تثبّت القسمة رسم عفا في النقل، ويعطي المعجم الاسم المركب. توضيح الصلة برفاعي وزربا يحتاج إلى سجل يذكر الفروع والأفراد.",
+        "question": "family-branch-records"
+      }
     },
     {
       "section": "origins",
@@ -5908,7 +7267,25 @@
       "refs": [
         "erth-othman-afaa",
         "commons-1940"
-      ]
+      ],
+      "id": "legacy-3",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "erth-othman-afaa",
+            "type": "oral",
+            "locator": "٣:٠١–٥:١١ من اللقاء الأول"
+          },
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "المقدمة وقائمة الأرباع، ثم عناوين المجموعات الأربع والعشرين وتفصيل أسمائها وحصصها حتى مجموعة عفا"
+          }
+        ],
+        "gap": "امتداد الأرض تقدير شفوي. يلزم مخطط أو حجة حدود لتعيين طرفيها ومالكها، ويحفظ نقل القسمة اسم حسن أحمد في موضوع مستقل.",
+        "question": "parcel-bounds"
+      }
     }
   ],
   "family-195": [
@@ -6000,7 +7377,30 @@
         "town-families",
         "family-dictionary",
         "jarrah-obituary"
-      ]
+      ],
+      "id": "legacy-1",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "جدول الأسر، الصف ٧٨"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة."
+          },
+          {
+            "source": "jarrah-obituary",
+            "type": "text",
+            "locator": "الفقرة التي تؤرخ الوفاة في التل في ١٣ آذار وتذكر وزارة الداخلية"
+          }
+        ],
+        "gap": "موطن الغوطة في المعجم. خبر الوفاة قرينة على حضور محمد الجراح في التل عام ٢٠١٢، ويظل زمن القدوم بحاجة إلى سجل أقدم.",
+        "question": "family-migration-routes"
+      }
     },
     {
       "section": "people",
