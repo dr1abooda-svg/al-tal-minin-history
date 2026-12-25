@@ -59,6 +59,7 @@ const evidenceSections = {
   branches: ["branch","parent","kin"],
 };
 const familyGaps = {
+  history: "يظهر الاسم في شاهد يخص الفروع أو الألقاب. أقدم ذكر مؤرّخ له بانتظار وثيقة تعيّن موضعه وزمنه.",
   origins: "تاريخ القدوم والأصل بانتظار شاهد يسمّيهما صراحة.",
   branches: "الفروع بانتظار نص يربطها بالأسرة أو بأحد أجيالها.",
   people: "لم يظهر في شواهد هذا المدخل اسم علم يمكن تعيين صلته بالأسرة.",
@@ -536,7 +537,7 @@ page("families.html","فهرس عائلات التل وحرنة","الأسماء
   <details class="family-help"><summary>المصادر وحدود التغطية</summary>
     <p>يضم الفهرس ٣٤ اسمًا في القوائم المحلية المنسوبة إلى سجلات قديمة، و٢٨ من قائمة حرنة مع أربعة في هامشها، و١٨٠ صفًا في جدول المشاع منها أسماء متكررة، و١٨٩ مدخلًا في دليل أحيكو. أضيفت صفحة شاهرلي من إفادة تربط الاسم ببرمو في التل. تتداخل هذه المجموعات ولا تجمع أعدادها لحساب عدد الأسر.</p>
     <p>جُمعت صيغ متقاربة في الهمزة والتعريف لتسهيل البحث. أبقينا بعض التهجئات منفصلة ريثما يتضح الأصل. قد يدل الاسم على شخص أو لقب أو كنية في جيل آخر. الحضور في الدليل المعاصر يدل على الفهرسة فقط، والغياب منه لا يثبت انقطاع أسرة.</p>
-    <p>تتقارب مادتا المعجم المحلي ويوميات التل، كما تتكرر إحالات دراسة العلاوي في أكثر من موقع. يرجع القارئ إلى بطاقة الشاهد لمعرفة إن كان نصًا أو نقلًا أو مقتطفًا مفهرسًا. لا تضم القائمة قيودًا مدنية خاصة، ولا تغطي بالضرورة كل أسر المدينة.</p>
+    <p>تتقارب مادتا المعجم المحلي ويوميات التل، كما تتكرر إحالات دراسة العلاوي في أكثر من موقع. يرجع القارئ إلى بطاقة الشاهد لمعرفة إن كان نصًا أو نقلًا أو مقتطفًا مفهرسًا. شملت المقارنة التراجم والدوريات وأرشيف الصحف وملفات المشاع وتصريحات أهل الأسر. مداخل الاسم قابلة للمراجعة متى ظهرت قسائم أصلية أو تراجم جديدة.</p>
     <p>${[...new Set(families.flatMap(f=>f.evidence.map(e=>e.source)))].map(id=>`<a href="${sourcePath(id)}">${html(sourcesById.get(id).title)}</a>`).join(" · ")}</p>
   </details>
   <p>قراءات مختارة · <a href="article-yusuf-faraj.html">فرج في حرنة</a> · <a href="article-jamous-digital.html">شجرة آل جاموس</a> · <a href="article-erth-series.html">لقاءات إرث</a> · <a href="article-asaad-branches.html">أسعد والشلبي واللاذقاني</a> · <a href="institution-family-council.html">مجلس عائلات التل</a></p>
@@ -590,9 +591,9 @@ for (const family of families) {
   const description = familyRecords.find(record => record.path === familyPath(family.id)).text;
   const indexLink = "families.html#" + family.id;
   const refs = [...new Set([...family.evidence.map(e => e.source), ...(familyResearch[family.id] || []).flatMap(n => n.refs)])];
-  const periodNote = recorded || family.evidence.some(e => !["index","alpha","blog"].includes(e.kind))
-    ? "قراءة في الشواهد المنشورة عن الاسم وما اتصل به."
-    : "مدخل مبني على ورود الاسم في الأدلة المتاحة.";
+  const periodNote = recorded
+    ? "قراءات موثّقة من المراجع التي تتناول هذا الاسم."
+    : "مواضع ورود الاسم في القوائم والشواهد المتاحة.";
   page(familyPath(family.id), family.name + " · عائلات التل وحرنة", description, `
     <div class="breadcrumbs"><a href="families.html">عائلات التل وحرنة</a><span>${html(family.name)}</span></div>
     <header class="page-heading family-heading">
