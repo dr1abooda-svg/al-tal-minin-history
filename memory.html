@@ -10,6 +10,7 @@
   <title>ذاكرة المدينة | أرشيف التل وتل منين</title>
   <link rel="stylesheet" href="./archive.css">
 
+  <script defer src="memory.js"></script>
 
 
   <script defer src="./metrics.js" data-ga-id="G-ZJ2BZHRVQS" data-cloudflare-token="0b0995cf94fd4c479b79a5e76665ea95"></script>
@@ -27,11 +28,73 @@
   <main class="shell" id="main">
   <div class="page-heading"><h1>ذاكرة المدينة</h1><p>تصفّح صور الأماكن والخرائط والشهادات، مع تاريخ كل مادة وموضعها وحقوق عرضها.</p></div>
   <nav class="memory-links" aria-label="داخل ذاكرة المدينة">
-    <a href="#map-compare">الخرائط عبر الزمن</a><a href="#photographs">الصور</a><a href="#oral-history">الشهادات</a>
+    <a href="#pairs">قارن الشواهد</a><a href="#map-compare">الخرائط عبر الزمن</a><a href="#photographs">الصور</a><a href="#oral-history">الشهادات</a>
   </nav>
+  <section class="period" id="pairs">
+    <div class="section-heading"><h2>قارن الشواهد</h2><a href="library.html">مقارنات الوثائق</a></div>
+    <div class="pair-switch" hidden><label for="pair-choice">اختر سؤالًا للمقارنة</label>
+    <select id="pair-choice"><option value="fair-voices">من يستطيع المشاركة في معرض خارج البلاد؟</option><option value="class-voices">هل أنهت كل متدرّبة الدورة بوظيفة؟</option><option value="ramadan-voices">كيف يقيس البائع والمراقب حركة الشراء؟</option><option value="regional-count">ما أثر اختيار حدود الوحدة السكانية؟</option><option value="diploma-voices">أي سنة للدبلوم في سيرة محمد حسن بريغش؟</option><option value="municipal-radius">هل تتزامن رقمنة الورق مع استقبال الطلبات؟</option></select>
+    <button type="button" class="map-event" id="all-pairs" aria-pressed="false">عرض الكل</button></div>
+    <div id="pair-list" aria-live="polite">
+    <article class="evidence-pair" id="fair-voices">
+      <span class="record-meta">المعارض</span><h3>من يستطيع المشاركة في معرض خارج البلاد؟</h3>
+      <div class="compare-grid"><div class="compare-col"><h4>حرفيو مدينة التل سفراء التراث السوري إلى المعارض الدولية</h4><p class="record-meta">جريدة البناء · ١٥ حزيران ٢٠٢٣</p>
+          <p>يصف عرفات أوغاباشي مجموع الحرفيين في كتلة، ويصل انتشار منتجاتهم بالمشاركة في المعارض.</p>
+          <a href="source-crafts-block.html">بطاقة المصدر</a> · <a href="article-wood-inlay.html">قراءة الملف</a></div><div class="compare-col"><h4>الموزاييك الدمشقي في ورشات التل</h4><p class="record-meta">سوريا ٢٤ · ٣١ آذار ٢٠٢٦</p>
+          <p>يسمّي ياسر الغضبان وجهتَين، ثم يصف ما قد تمنعه كلفة المشاركة على غيره.</p>
+          <a href="source-mosaic-ghadban.html">بطاقة المصدر</a> · <a href="article-mosaic-fairs.html">قراءة الملف</a></div></div>
+      <p class="pair-result"><strong>حدود المقارنة</strong> تتفق الشهادتان على فائدة المعرض للتعريف بالعمل. يسأل المتحدث الثاني عن كلفة الوصول إليه. لا يقدّم أيهما نسبة المشاركين من جميع الورش.</p>
+      <a href="#fair-voices">رابط هذه المقارنة</a>
+    </article><article class="evidence-pair" id="class-voices">
+      <span class="record-meta">شهادتان في تقرير</span><h3>هل أنهت كل متدرّبة الدورة بوظيفة؟</h3>
+      <div class="compare-grid"><div class="compare-col"><h4>دورات تدريبية في مدينة التل وصناعة الألبسة</h4><p class="record-meta">سوريا ٢٤ · ٣ أيلول ٢٠٢٥</p>
+          <p>يروي عماد مريم أن شركة للألبسة شغّلت بعض المشاركات بعد التدريب.</p>
+          <a href="source-clothing-course.html">بطاقة المصدر</a> · <a href="article-imad-training.html">قراءة الملف</a></div><div class="compare-col"><h4>دورات تدريبية في مدينة التل وصناعة الألبسة</h4><p class="record-meta">سوريا ٢٤ · ٣ أيلول ٢٠٢٥</p>
+          <p>تصف متدربة اكتساب مهارات جديدة وتذكر أنها لم تكن في وظيفة وقت المقابلة.</p>
+          <a href="source-clothing-course.html">بطاقة المصدر</a> · <a href="article-imad-training.html">قراءة الملف</a></div></div>
+      <p class="pair-result"><strong>حدود المقارنة</strong> الشاهدان في التقرير نفسه. يكفي بدء العمل لبعض المشاركات ليتفق الخبران، ولا نستنتج منهما معدل التوظيف.</p>
+      <a href="#class-voices">رابط هذه المقارنة</a>
+    </article><article class="evidence-pair" id="ramadan-voices">
+      <span class="record-meta">الموسم</span><h3>كيف يقيس البائع والمراقب حركة الشراء؟</h3>
+      <div class="compare-grid"><div class="compare-col"><h4>رمضان بريف دمشق وأسواق تحت ضغط الغلاء</h4><p class="record-meta">سوريا ٢٤ · ١٧ شباط ٢٠٢٦</p>
+          <p>ينظر صاحب المتجر إلى ما اعتادت الأسر شراءه من لوازم الإفطار والسحور قبل رمضان.</p>
+          <a href="source-tal-ramadan.html">بطاقة المصدر</a> · <a href="article-ramadan-shop.html">قراءة الملف</a></div><div class="compare-col"><h4>جولة رقابية لضبط الأسواق في التل</h4><p class="record-meta">الوكالة العربية السورية للأنباء، سانا · ١٩ شباط ٢٠٢٦</p>
+          <p>تربط الجهة الرقابية جولتها بارتفاع الطلب على الأغذية في بداية الشهر.</p>
+          <a href="source-market.html">بطاقة المصدر</a> · <a href="article-town-market.html">قراءة الملف</a></div></div>
+      <p class="pair-result"><strong>حدود المقارنة</strong> تختلف لحظة الرصد ومرجعية المقارنة. لا يوفّر أيٌّ من الخبرين دفاتر مبيعات سنوية أو قياسًا لعدد الزبائن.</p>
+      <a href="#ramadan-voices">رابط هذه المقارنة</a>
+    </article><article class="evidence-pair" id="regional-count">
+      <span class="record-meta">تعداد ٢٠٠٤</span><h3>ما أثر اختيار حدود الوحدة السكانية؟</h3>
+      <div class="compare-grid"><div class="compare-col"><h4>جدول التجمعات السكانية في تعداد ٢٠٠٤</h4><p class="record-meta">المكتب المركزي للإحصاء السوري، كما ينقله موقع Population Statistics · ٢٠٠٤</p>
+          <p>٤٤٬٥٩٧ نسمة للمدينة، و٨٥٬٩٣٣ للناحية، و١١٥٬٩٣٧ للمنطقة. تشمل الناحية تجمعات أخرى منها منين.</p>
+          <a href="source-census-2004.html">بطاقة المصدر</a> · <a href="article-population-2004.html">قراءة الملف</a></div><div class="compare-col"><h4>التنمية المستدامة لدمشق الكبرى، التقرير القطاعي، المجلد الرابع</h4><p class="record-meta">جايكا مع وزارة الإدارة المحلية والبيئة ومحافظتَي دمشق وريف دمشق · آذار ٢٠٠٨</p>
+          <p>في تشخيص ٢٠٠٨ لسكان ٢٠٠٤ تظهر لناحية المركز ٨٤٬٨١١ نسمة وللمنطقة ١١٨٬٠٠٠. لا يعطي سطر الناحية تعدادًا للمدينة.</p>
+          <a href="source-jica-sector.html">بطاقة المصدر</a> · <a href="article-population-discrepancy.html">قراءة الملف</a></div></div>
+      <p class="pair-result"><strong>حدود المقارنة</strong> نقارن المنطقة بالمنطقة، فيزيد التقدير الثاني ٢٬٠٦٣ نسمة. تبقى مطابقة الحدود والمنهج وتوقيت جمع البيانات ضرورية قبل تفسير الفرق.</p>
+      <a href="#regional-count">رابط هذه المقارنة</a>
+    </article><article class="evidence-pair" id="diploma-voices">
+      <span class="record-meta">روايتان</span><h3>أي سنة للدبلوم في سيرة محمد حسن بريغش؟</h3>
+      <div class="compare-grid"><div class="compare-col"><h4>حوار مع محمد حسن بريغش</h4><p class="record-meta">محمد صالح حمزة، رابطة أدباء الشام · ١ تشرين الثاني ٢٠٠٣، تاريخ صفحة الرابطة</p>
+          <p>يؤرخ الكاتب حصوله على الدبلوم بعام ١٩٦٨ عند سرد سيرته.</p>
+          <a href="source-brighash-talk.html">بطاقة المصدر</a> · <a href="article-brighash-schools.html">قراءة الملف</a></div><div class="compare-col"><h4>في ذكرى وفاة محمد حسن بريغش</h4><p class="record-meta">جابر قميحة، رابطة أدباء الشام · ٢٢ آب ٢٠٠٩</p>
+          <p>اختار جابر قميحة سنة ١٩٦٧ في مقالته التذكارية.</p>
+          <a href="source-brighash-memo.html">بطاقة المصدر</a> · <a href="article-brighash-schools.html">قراءة الملف</a></div></div>
+      <p class="pair-result"><strong>حدود المقارنة</strong> يتفق الطرفان على الدراسة ويختلفان عامًا. تظل وثيقة التخرج مطلوبة لترجيح السنة. تواريخ البطاقات أدناه للنشر أو إتاحة الرواية.</p>
+      <a href="#diploma-voices">رابط هذه المقارنة</a>
+    </article><article class="evidence-pair" id="municipal-radius">
+      <span class="record-meta">توقيت الخدمة</span><h3>هل تتزامن رقمنة الورق مع استقبال الطلبات؟</h3>
+      <div class="compare-grid"><div class="compare-col"><h4>محافظة ريف دمشق تطلق مشروع أتمتة الخدمات في مدينة التل</h4><p class="record-meta">سانا · ٩ آب ٢٠٢٥</p>
+          <p>في آب ٢٠٢٥ وُصفت أعمال فرز الأضابير وتحويلها إلى صور ونصوص.</p>
+          <a href="source-digitisation.html">بطاقة المصدر</a> · <a href="article-city-records.html">قراءة الملف</a></div><div class="compare-col"><h4>إعلان عن خدمة عقود الإيجار في التل</h4><p class="record-meta">الوكالة العربية السورية للأنباء، نقلًا عن إعلان محافظة ريف دمشق · ٥ حزيران ٢٠٢٦</p>
+          <p>في حزيران ٢٠٢٦ سُمّيت معاملات الإيجار ضمن ما يقبل في مركز الخدمة.</p>
+          <a href="source-sana-services-2026.html">بطاقة المصدر</a> · <a href="article-citizen-services-2026.html">قراءة الملف</a></div></div>
+      <p class="pair-result"><strong>حدود المقارنة</strong> يخص الأول إعداد المحفوظات والثاني إتاحة معاملة. بينهما افتتاح المركز في كانون الأول ٢٠٢٥، ولا يثبت أي خبر اكتمال رقمنة كل الملفات.</p>
+      <a href="#municipal-radius">رابط هذه المقارنة</a>
+    </article></div>
+  </section>
   <section class="period" id="map-compare">
     <div class="section-heading"><h2>الخرائط عبر الزمن</h2><a href="explore.html">افتح الخريطة التفاعلية</a></div>
-    <p class="memory-note">يعرض رسم ١٩١٩ مواضع في محيط دمشق، بينما يبرز رسم ٢٠١٣ نطاق منطقة التل إداريًا. تختلف زاوية العرض والمقياس في الرسمين. تساعد المقارنة على قراءة ما اختار كل رسّام إظهاره.</p>
+    <p class="memory-note">يعرض رسم ١٩١٩ مواضع في محيط دمشق، بينما يبرز رسم ٢٠١٣ نطاق منطقة التل إداريًا. تختلف زاوية العرض والمقياس في الرسمين. يرجع القارئ في الأولى إلى شريط المسافات المطبوع، والثانية رسم لنطاق إداري أوسع. لا تمثل المسافة نفسها على الشاشة طولًا واحدًا على الأرض، ولا يقاس توسع المدينة بمساحة اللون.</p>
     <div class="compare-grid"><article class="visual-entry" id="damascus-1919">
     <h3>دمشق ومحيطها في طبعة ١٩١٩</h3>
     <p class="record-meta">خريطة تاريخية · ١٩١٩، تاريخ النشر</p>
@@ -54,7 +117,7 @@
   </section>
   <section class="period" id="photographs">
     <div class="section-heading"><h2>الصور</h2></div>
-    <div class="memory-photos"><article class="visual-entry" id="ain-manin-architecture">
+    <p class="memory-note">تقارن الصورتان بين تفصيل معماري ومشهد عام في عين منين. تختلف زاوية الالتقاط، ويمثّل ٢٠٠٩ تاريخ رفع الصورة الثانية، لذلك لا يُستدلّ بالفرق بينهما على تغيّر الموقع في عشر سنوات.</p><div class="compare-grid"><article class="visual-entry" id="ain-manin-architecture">
     <h3>الدرج الصخري في عين منين</h3>
     <p class="record-meta">صورة فوتوغرافية · ١٩٩٩، بحسب فهرسة الصورة</p>
     <figure class="historical-image">
@@ -84,6 +147,56 @@
       <ul class="citations">
         <li><a href="source-sy24-craftsman.html">بطاقة الشهادة وكيفية الرجوع إليها</a></li>
         <li><a href="article-craftsman-in-al-tal.html">قراءة مادة الشهادة</a></li>
+        <li><a href="place-al-tal.html">المكان المرتبط</a></li>
+      </ul>
+    </article><article class="reading testimony" id="mosaic-voice">
+      <h3>افتتاح ورشة الموزاييك</h3><p>يروي ياسر رضوان الغضبان أنه تعلم الموزاييك في معرونة وافتتح ورشته في التل عام ٢٠٠٥. وفي وصف الصحيفة وعبارة الحرفي درجتان مختلفتان من تأكيد الريادة.</p>
+      <dl class="source-facts"><div><dt>تاريخ نشر الشهادة</dt><dd>٣١ آذار ٢٠٢٦</dd></div>
+      <div><dt>زمن الواقعة كما ترويها الشهادة</dt><dd>سنة ٢٠٠٥ كما يروي ياسر الغضبان</dd></div></dl>
+      <p>ملخص محرر لشهادة صحفية منشورة لدى سوريا ٢٤، يتاح رابطها من البطاقة.</p>
+      <ul class="citations">
+        <li><a href="source-mosaic-ghadban.html">بطاقة الشهادة وكيفية الرجوع إليها</a></li>
+        <li><a href="article-yaser-mosaic.html">قراءة مادة الشهادة</a></li>
+        <li><a href="place-al-tal.html">المكان المرتبط</a></li>
+      </ul>
+    </article><article class="reading testimony" id="panorama-voice">
+      <h3>مدفع رمضان في ذاكرة فراس السوادي</h3><p>أوردت سوريا ٢٤ في شباط ٢٠٢٦ خبر انطلاق مدفع رمضان من البانوراما في التل. وربطت به شهادة الإعلامي فراس السوادي عما يعنيه سماع الصوت في مناسبة يجتمع فيها الأهالي.</p>
+      <dl class="source-facts"><div><dt>تاريخ نشر الشهادة</dt><dd>٢٠ شباط ٢٠٢٦</dd></div>
+      <div><dt>زمن الواقعة كما ترويها الشهادة</dt><dd>رمضان ٢٠٢٦ كما وصفته الصحيفة</dd></div></dl>
+      <p>ملخص محرر لشهادة صحفية منشورة لدى سوريا ٢٤، يتاح رابطها من البطاقة.</p>
+      <ul class="citations">
+        <li><a href="source-ramadan-cannon.html">بطاقة الشهادة وكيفية الرجوع إليها</a></li>
+        <li><a href="article-panorama-ramadan.html">قراءة مادة الشهادة</a></li>
+        <li><a href="place-panorama.html">المكان المرتبط</a></li>
+      </ul>
+    </article><article class="reading testimony" id="kitchen-voice">
+      <h3>العمل المنزلي في صناعة الحلويات</h3><p>يصف استطلاع عن العمل المنزلي تجهيز صواني حلوى في التل استجابة لطلبات الزبائن. يتوزع العمل بين اختيار الحشوة وتزيين القطع وحساب ما تحتمله الكلفة.</p>
+      <dl class="source-facts"><div><dt>تاريخ نشر الشهادة</dt><dd>٦ أيار ٢٠٢٥</dd></div>
+      <div><dt>زمن الواقعة كما ترويها الشهادة</dt><dd>عند إعداد التقرير في ٢٠٢٥</dd></div></dl>
+      <p>ملخص محرر لشهادة صحفية منشورة لدى سوريا ٢٤، يتاح رابطها من البطاقة.</p>
+      <ul class="citations">
+        <li><a href="source-home-sweets.html">بطاقة الشهادة وكيفية الرجوع إليها</a></li>
+        <li><a href="article-home-pastries.html">قراءة مادة الشهادة</a></li>
+        <li><a href="place-al-tal.html">المكان المرتبط</a></li>
+      </ul>
+    </article><article class="reading testimony" id="clothing-voice">
+      <h3>التعلّم والعمل في دورة الألبسة</h3><p>يصف تقرير سوريا ٢٤ تدريبًا مجانيًا بإشراف إدارة منطقة التل. ويذكر عماد مريم بصفته مسؤول الدورة انتقال بعض المشاركات إلى العمل في شركة للألبسة.</p>
+      <dl class="source-facts"><div><dt>تاريخ نشر الشهادة</dt><dd>٣ أيلول ٢٠٢٥</dd></div>
+      <div><dt>زمن الواقعة كما ترويها الشهادة</dt><dd>دورة من خمسة عشر يومًا سبقت التغطية</dd></div></dl>
+      <p>ملخص محرر لشهادة صحفية منشورة لدى سوريا ٢٤، يتاح رابطها من البطاقة.</p>
+      <ul class="citations">
+        <li><a href="source-clothing-course.html">بطاقة الشهادة وكيفية الرجوع إليها</a></li>
+        <li><a href="article-imad-training.html">قراءة مادة الشهادة</a></li>
+        <li><a href="place-al-tal.html">المكان المرتبط</a></li>
+      </ul>
+    </article><article class="reading testimony" id="shop-voice">
+      <h3>متجر الأغذية قبل رمضان</h3><p>قبل رمضان في شباط ٢٠٢٦ وصف أبو محمد، صاحب متجر في التل، ما اعتاد أن يطلبه الأهالي. تحفظ شهادته مكان المشروبات ضمن مشتريات الشهر وما رآه من ضغط على ميزانية الأسرة.</p>
+      <dl class="source-facts"><div><dt>تاريخ نشر الشهادة</dt><dd>١٧ شباط ٢٠٢٦</dd></div>
+      <div><dt>زمن الواقعة كما ترويها الشهادة</dt><dd>استعدادات شباط ٢٠٢٦</dd></div></dl>
+      <p>ملخص محرر لشهادة صحفية منشورة لدى سوريا ٢٤، يتاح رابطها من البطاقة.</p>
+      <ul class="citations">
+        <li><a href="source-tal-ramadan.html">بطاقة الشهادة وكيفية الرجوع إليها</a></li>
+        <li><a href="article-ramadan-shop.html">قراءة مادة الشهادة</a></li>
         <li><a href="place-al-tal.html">المكان المرتبط</a></li>
       </ul>
     </article>

@@ -44,7 +44,7 @@ const sourcesById = new Map(sources.map(source => [source.id, source]));
 
 const precisionNames = {day:"يوم محدد",month:"شهر",year:"سنة",range:"فترة",approx:"تقدير",disputed:"تاريخ مختلف عليه"};
 function validateContent() {
-  for (const group of [axes, articles, sources, questions, periods, places, events, entities, institutions, memory.visuals, memory.testimonies]) {
+  for (const group of [axes, articles, sources, questions, periods, places, events, entities, institutions, memory.visuals, memory.testimonies, memory.pairs]) {
     assert.equal(new Set(group.map(entry => entry.id)).size, group.length, "Duplicate record ID");
     for (const entry of group) {
       assert.match(entry.id, /^[a-z][a-z0-9-]*$/);
@@ -135,6 +135,10 @@ function validateContent() {
     assert.ok(documentIds.has(comparison.left.source) && documentIds.has(comparison.right.source), comparison.id);
     if (comparison.followup) assert.ok(questions.some(q => q.id === comparison.followup), comparison.id);
   }
+  for (const pair of memory.pairs) {
+    assert.ok(pair.title && pair.conclusion && pair.items.length===2,pair.id);
+    for(const item of pair.items) assert.ok(item.detail && byArticle.get(item.article)?.sections.some(s=>s.refs.includes(item.source)),pair.id);
+  }
   for (const entry of [...memory.visuals, ...memory.testimonies]) {
     assert.ok(sourcesById.has(entry.source), entry.source);
     assert.ok(places.some(place => place.id === entry.place), entry.place);
@@ -181,6 +185,7 @@ function page(path, title, description, body, { search = false, atlas = false, l
   <title>${html(title === siteName ? title : `${title} | ${siteName}`)}</title>
   <link rel="stylesheet" href="${prefix}archive.css">
   ${atlas ? '<link rel="stylesheet" href="leaflet.css">' : ""}
+  ${path === "memory.html" ? '<script defer src="memory.js"></script>' : ""}
   ${path === "articles.html" || path.startsWith("article-") || path === "people.html" ? '<script defer src="reading.js"></script>' : ""}
   ${search ? `<script defer src="${prefix}search.js"></script>` : ""}
   <script defer src="${prefix}metrics.js" data-ga-id="G-ZJ2BZHRVQS" data-cloudflare-token="0b0995cf94fd4c479b79a5e76665ea95"></script>
@@ -271,16 +276,34 @@ function memoryCard(entry) {
 page("memory.html", "ذاكرة المدينة", "خرائط وصور مرخّصة وشهادات منشورة عن التل ومنين وجوارهما.", `
   ${heading("ذاكرة المدينة", "تصفّح صور الأماكن والخرائط والشهادات، مع تاريخ كل مادة وموضعها وحقوق عرضها.")}
   <nav class="memory-links" aria-label="داخل ذاكرة المدينة">
-    <a href="#map-compare">الخرائط عبر الزمن</a><a href="#photographs">الصور</a><a href="#oral-history">الشهادات</a>
+    <a href="#pairs">قارن الشواهد</a><a href="#map-compare">الخرائط عبر الزمن</a><a href="#photographs">الصور</a><a href="#oral-history">الشهادات</a>
   </nav>
+  <section class="period" id="pairs">
+    <div class="section-heading"><h2>قارن الشواهد</h2><a href="library.html">مقارنات الوثائق</a></div>
+    <div class="pair-switch" hidden><label for="pair-choice">اختر سؤالًا للمقارنة</label>
+    <select id="pair-choice">${memory.pairs.map(p=>`<option value="${p.id}">${html(p.title)}</option>`).join("")}</select>
+    <button type="button" class="map-event" id="all-pairs" aria-pressed="false">عرض الكل</button></div>
+    <div id="pair-list" aria-live="polite">
+    ${memory.pairs.map(p=>`<article class="evidence-pair" id="${p.id}">
+      <span class="record-meta">${html(p.type)}</span><h3>${html(p.title)}</h3>
+      <div class="compare-grid">${p.items.map(item=>{
+        const source=sourcesById.get(item.source);
+        return `<div class="compare-col"><h4>${html(source.title)}</h4><p class="record-meta">${html(source.by)} · ${html(source.year)}</p>
+          <p>${html(item.detail)}</p>
+          <a href="${sourcePath(item.source)}">بطاقة المصدر</a> · <a href="${articlePath(item.article)}">قراءة الملف</a></div>`;
+      }).join("")}</div>
+      <p class="pair-result"><strong>حدود المقارنة</strong> ${html(p.conclusion)}</p>
+      <a href="#${p.id}">رابط هذه المقارنة</a>
+    </article>`).join("")}</div>
+  </section>
   <section class="period" id="map-compare">
     <div class="section-heading"><h2>الخرائط عبر الزمن</h2><a href="explore.html">افتح الخريطة التفاعلية</a></div>
-    <p class="memory-note">يعرض رسم ١٩١٩ مواضع في محيط دمشق، بينما يبرز رسم ٢٠١٣ نطاق منطقة التل إداريًا. تختلف زاوية العرض والمقياس في الرسمين. تساعد المقارنة على قراءة ما اختار كل رسّام إظهاره.</p>
+    <p class="memory-note">يعرض رسم ١٩١٩ مواضع في محيط دمشق، بينما يبرز رسم ٢٠١٣ نطاق منطقة التل إداريًا. تختلف زاوية العرض والمقياس في الرسمين. يرجع القارئ في الأولى إلى شريط المسافات المطبوع، والثانية رسم لنطاق إداري أوسع. لا تمثل المسافة نفسها على الشاشة طولًا واحدًا على الأرض، ولا يقاس توسع المدينة بمساحة اللون.</p>
     <div class="compare-grid">${memory.visuals.filter(entry => entry.kind.includes("خريطة")).map(memoryCard).join("")}</div>
   </section>
   <section class="period" id="photographs">
     <div class="section-heading"><h2>الصور</h2></div>
-    <div class="memory-photos">${memory.visuals.filter(entry => entry.kind === "صورة فوتوغرافية").map(memoryCard).join("")}</div>
+    <p class="memory-note">تقارن الصورتان بين تفصيل معماري ومشهد عام في عين منين. تختلف زاوية الالتقاط، ويمثّل ٢٠٠٩ تاريخ رفع الصورة الثانية، لذلك لا يُستدلّ بالفرق بينهما على تغيّر الموقع في عشر سنوات.</p><div class="compare-grid">${memory.visuals.filter(entry => entry.kind === "صورة فوتوغرافية").map(memoryCard).join("")}</div>
   </section>
   <section class="period" id="oral-history">
     <div class="section-heading"><h2>الشهادات</h2></div>
@@ -549,7 +572,7 @@ page("articles.html", "الموسوعة", "مقالات أرشيف التل بح
     <div><input type="search" id="archive-search" name="q" placeholder="ابحث عن التل أو تل منين"><button>بحث</button></div>
   </form>
   <div id="search-filters" class="timeline-filters" hidden>
-    <label>نوع المادة<select id="search-kind"><option value="">كل المواد</option>${["المقالات","الأماكن","الأحداث","الأعلام","العائلات","المؤسسات","المصادر","الوثائق","الصور والخرائط","الشهادات","قيد التحقيق"].map(name => `<option>${name}</option>`).join("")}</select></label>
+    <label>نوع المادة<select id="search-kind"><option value="">كل المواد</option>${["المقالات","الأماكن","الأحداث","الأعلام","العائلات","المؤسسات","المصادر","الوثائق","الصور والخرائط","الشهادات","المقارنات","قيد التحقيق"].map(name => `<option>${name}</option>`).join("")}</select></label>
     <label>الفترة<select id="search-period"><option value="">كل الفترات</option>${periods.map(period => `<option value="${period.id}">${html(period.name)}</option>`).join("")}</select></label>
     <label>المكان<select id="search-place"><option value="">جميع الأماكن</option>${places.map(place => `<option value="${place.id}">${html(place.name)}</option>`).join("")}</select></label>
     <label>المحور<select id="search-axis"><option value="">كل المحاور</option>${axes.map(axis => `<option value="${axis.id}">${html(axis.title)}</option>`).join("")}</select></label>
@@ -636,6 +659,7 @@ for (const article of articles) {
         ${question ? `<p class="research-link">قيد التحقيق · <a href="${questionPath(question.id)}">${html(question.title)}</a></p>` : ""}
         ${entities.some(entity => entity.articles.includes(article.id)) ? `<h2>أعلام وعائلات</h2>${entityLinks(entities.filter(entity => entity.articles.includes(article.id)))}` : ""}
         ${events.some(e=>e.article===article.id) ? `<h2>في الخط الزمني</h2><ul>${orderedEvents.filter(e=>e.article===article.id).map(e=>`<li><a href="explore.html#event-${e.id}">${html(e.date)} · ${html(e.title)}</a></li>`).join("")}</ul>` : ""}
+        ${memory.pairs.filter(p=>p.items.some(s=>s.article===article.id)).map(p=>`<p class="research-link">قارن الشواهد · <a href="memory.html#${p.id}">${html(p.title)}</a></p>`).join("")}
         ${institutionLinks("articles",article.id)}
         <h2>ملفات متصلة</h2>${list(article.related.map(id => byArticle.get(id)), articlePath)}
       </article>
@@ -708,6 +732,10 @@ const searchRecords = [
   }),
   ...memory.visuals.map(entry => ({ path: `memory.html#${entry.id}`, title: entry.title, text: entry.note, group: "الصور والخرائط",
     periods: [entry.id === "district-2013" ? "recent" : "modern"], places: [entry.place], keywords: `${entry.kind} ${entry.date}` })),
+  ...memory.pairs.map(p=>({ path:"memory.html#"+p.id, title:p.title,text:p.conclusion,group:"المقارنات",
+    periods:[...new Set(p.items.map(x=>byArticle.get(x.article).period))],
+    places:places.filter(place=>p.items.some(x=>place.articles.includes(x.article))).map(x=>x.id),
+    keywords:p.items.map(x=>x.detail).join(" ")})),
   ...memory.testimonies.map(entry => ({ path: `memory.html#${entry.id}`, title: entry.title, text: entry.summary, group: "الشهادات",
     periods: ["recent"], places: [entry.place], keywords: `${entry.published} ${entry.recalled}` })),
 ];
@@ -727,6 +755,8 @@ for (const record of searchRecords) {
   const event = events.find(e => record.path === `explore.html#event-${e.id}`);
   const memoryItem = [...memory.visuals, ...memory.testimonies].find(m => record.path === `memory.html#${m.id}`);
   if (event) axes.add(event.axis);
+  const pair=memory.pairs.find(p=>record.path==="memory.html#"+p.id);
+  if(pair) for(const item of pair.items) axes.add(byArticle.get(item.article).axis);
   const ref = memoryItem?.source;
   if (ref) for (const axis of relatedAxes.get(sourcePath(ref)) || []) axes.add(axis);
   record.axes = [...axes];

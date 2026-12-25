@@ -1,37 +1,254 @@
 {
   "visuals": [
     {
-      "id":"damascus-1919","title":"دمشق ومحيطها في طبعة ١٩١٩","date":"١٩١٩، تاريخ النشر",
-      "source":"damascus-map-1919","place":"manin","kind":"خريطة تاريخية",
-      "note":"تظهر منين وحلبون ومعربا في الجانب الشمالي من الخريطة. يساعد المقياس المطبوع على فهم نطاقها الإقليمي.",
-      "image":{"path":"map-damascus-1919.gif","alt":"خريطة مطبوعة بالأبيض والأسود لدمشق وجوارها، تظهر منين وحلبون ومعربا شمال المدينة","width":900,"height":673,"credit":"مركز Florida Center for Instructional Technology، جامعة جنوب فلوريدا. الصورة من مجموعة Roy Winkelman.","creditUrl":"https://etc.usf.edu/maps","licenseUrl":"https://etc.usf.edu/maps/license/license.htm"}
+      "id": "damascus-1919",
+      "title": "دمشق ومحيطها في طبعة ١٩١٩",
+      "date": "١٩١٩، تاريخ النشر",
+      "source": "damascus-map-1919",
+      "place": "manin",
+      "kind": "خريطة تاريخية",
+      "note": "تظهر منين وحلبون ومعربا في الجانب الشمالي من الخريطة. يساعد المقياس المطبوع على فهم نطاقها الإقليمي.",
+      "image": {
+        "path": "map-damascus-1919.gif",
+        "alt": "خريطة مطبوعة بالأبيض والأسود لدمشق وجوارها، تظهر منين وحلبون ومعربا شمال المدينة",
+        "width": 900,
+        "height": 673,
+        "credit": "مركز Florida Center for Instructional Technology، جامعة جنوب فلوريدا. الصورة من مجموعة Roy Winkelman.",
+        "creditUrl": "https://etc.usf.edu/maps",
+        "licenseUrl": "https://etc.usf.edu/maps/license/license.htm"
+      }
     },
     {
-      "id":"district-2013","title":"منطقة التل على خريطة ريف دمشق","date":"٢٠١٣، تاريخ رفع الرسم إلى ويكيميديا",
-      "source":"district-map-commons","place":"al-tal","kind":"خريطة إدارية",
-      "note":"يبرز اللون الأصفر نطاق منطقة التل داخل محافظة ريف دمشق كما رسمه المؤلف. يُقرأ الرسم على مستوى المنطقة، وتحتاج معرفة حدود المدينة أو تغيّرها إلى خرائط أخرى.",
-      "image":{"path":"map-al-tal-district.png","alt":"رسم لمحافظة ريف دمشق باللون الأخضر وتظهر منطقة التل باللون الأصفر","width":970,"height":556,"credit":"Mazenms، Al-Tall District.png، ويكيميديا كومنز، CC BY-SA 3.0. النسخة المعروضة مطابقة للملف الأصلي.","creditUrl":"https://commons.wikimedia.org/wiki/File:Al-Tall_District.png","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/"}
+      "id": "district-2013",
+      "title": "منطقة التل على خريطة ريف دمشق",
+      "date": "٢٠١٣، تاريخ رفع الرسم إلى ويكيميديا",
+      "source": "district-map-commons",
+      "place": "al-tal",
+      "kind": "خريطة إدارية",
+      "note": "يبرز اللون الأصفر نطاق منطقة التل داخل محافظة ريف دمشق كما رسمه المؤلف. يُقرأ الرسم على مستوى المنطقة، وتحتاج معرفة حدود المدينة أو تغيّرها إلى خرائط أخرى.",
+      "image": {
+        "path": "map-al-tal-district.png",
+        "alt": "رسم لمحافظة ريف دمشق باللون الأخضر وتظهر منطقة التل باللون الأصفر",
+        "width": 970,
+        "height": 556,
+        "credit": "Mazenms، Al-Tall District.png، ويكيميديا كومنز، CC BY-SA 3.0. النسخة المعروضة مطابقة للملف الأصلي.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Al-Tall_District.png",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
     },
     {
-      "id":"ain-manin-architecture","title":"الدرج الصخري في عين منين","date":"١٩٩٩، بحسب فهرسة الصورة",
-      "source":"sha-ain-manin","place":"manin","kind":"صورة فوتوغرافية",
-      "note":"تظهر درجات حجرية ومدخل منحوت تعلوه زخارف. تضع بطاقة الأرشيف المشهد ضمن مجمّع ديني من الفترة الرومانية.",
-      "image":{"path":"ain-manin-heiske.png","alt":"درج صخري ومدخل منحوت تعلوه زخارف في عين منين","width":2000,"height":1334,"credit":"© Peter Heiske، أرشيف التراث السوري، CC-BY-NC-ND. الصورة معروضة دون تعديل.","creditUrl":"https://syrian-heritage.org/ain-manin-treppe-und-eingang-in-zwei-hallen-eines-romischen-religiosen-gebaudekomplexes/","licenseUrl":"https://syrian-heritage.org/ain-manin-treppe-und-eingang-in-zwei-hallen-eines-romischen-religiosen-gebaudekomplexes/"}
+      "id": "ain-manin-architecture",
+      "title": "الدرج الصخري في عين منين",
+      "date": "١٩٩٩، بحسب فهرسة الصورة",
+      "source": "sha-ain-manin",
+      "place": "manin",
+      "kind": "صورة فوتوغرافية",
+      "note": "تظهر درجات حجرية ومدخل منحوت تعلوه زخارف. تضع بطاقة الأرشيف المشهد ضمن مجمّع ديني من الفترة الرومانية.",
+      "image": {
+        "path": "ain-manin-heiske.png",
+        "alt": "درج صخري ومدخل منحوت تعلوه زخارف في عين منين",
+        "width": 2000,
+        "height": 1334,
+        "credit": "© Peter Heiske، أرشيف التراث السوري، CC-BY-NC-ND. الصورة معروضة دون تعديل.",
+        "creditUrl": "https://syrian-heritage.org/ain-manin-treppe-und-eingang-in-zwei-hallen-eines-romischen-religiosen-gebaudekomplexes/",
+        "licenseUrl": "https://syrian-heritage.org/ain-manin-treppe-und-eingang-in-zwei-hallen-eines-romischen-religiosen-gebaudekomplexes/"
+      }
     },
     {
-      "id":"ain-manin-photo","title":"مشهد من عين منين","date":"١٨ تموز ٢٠٠٩، تاريخ الرفع الأصلي",
-      "source":"ain-manin-commons","place":"manin","kind":"صورة فوتوغرافية",
-      "note":"تظهر في الصورة أبنية وغطاء نباتي وسفح صخري. يحمل الملف عنوان «عين منين». تاريخ الالتقاط غير محدد في البطاقة.",
-      "image":{"path":"ain-manin-sedra.jpg","alt":"أبنية وراء أشجار خضراء أسفل سفح صخري في عين منين","width":640,"height":480,"credit":"sedra، عين منين، Panoramio عبر ويكيميديا كومنز، CC BY 3.0. النسخة المعروضة مطابقة للملف الأصلي.","creditUrl":"https://commons.wikimedia.org/wiki/File:%D8%B9%D9%8A%D9%86_%D9%85%D9%86%D9%8A%D9%86_-_panoramio.jpg","licenseUrl":"https://creativecommons.org/licenses/by/3.0/"}
+      "id": "ain-manin-photo",
+      "title": "مشهد من عين منين",
+      "date": "١٨ تموز ٢٠٠٩، تاريخ الرفع الأصلي",
+      "source": "ain-manin-commons",
+      "place": "manin",
+      "kind": "صورة فوتوغرافية",
+      "note": "تظهر في الصورة أبنية وغطاء نباتي وسفح صخري. يحمل الملف عنوان «عين منين». تاريخ الالتقاط غير محدد في البطاقة.",
+      "image": {
+        "path": "ain-manin-sedra.jpg",
+        "alt": "أبنية وراء أشجار خضراء أسفل سفح صخري في عين منين",
+        "width": 640,
+        "height": 480,
+        "credit": "sedra، عين منين، Panoramio عبر ويكيميديا كومنز، CC BY 3.0. النسخة المعروضة مطابقة للملف الأصلي.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:%D8%B9%D9%8A%D9%86_%D9%85%D9%86%D9%8A%D9%86_-_panoramio.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+      }
     }
   ],
   "testimonies": [
     {
-      "id":"upholstery-in-al-tal","title":"حرفة المفروشات تنتقل من سقبا إلى التل",
-      "source":"sy24-craftsman","article":"craftsman-in-al-tal","place":"al-tal","published":"٢٠٢٥، تاريخ نشر المقابلة الصحفية",
-      "recalled":"٢٠١٣، سنة انتقال الحرفي إلى التل كما وردت في الشهادة",
-      "summary":"يروي حرفي عُرف بأبي جمال انتقاله من سقبا إلى التل، واستمراره في صناعة المفروشات وترميمها. توثّق الشهادة خبرة فردية مع النزوح والعمل وإعادة تأسيس الورشة.",
-      "access":"ملخّص محرر لمقابلة صحفية منشورة. يمكن قراءة المقابلة عند الجهة الناشرة."
+      "id": "upholstery-in-al-tal",
+      "title": "حرفة المفروشات تنتقل من سقبا إلى التل",
+      "source": "sy24-craftsman",
+      "article": "craftsman-in-al-tal",
+      "place": "al-tal",
+      "published": "٢٠٢٥، تاريخ نشر المقابلة الصحفية",
+      "recalled": "٢٠١٣، سنة انتقال الحرفي إلى التل كما وردت في الشهادة",
+      "summary": "يروي حرفي عُرف بأبي جمال انتقاله من سقبا إلى التل، واستمراره في صناعة المفروشات وترميمها. توثّق الشهادة خبرة فردية مع النزوح والعمل وإعادة تأسيس الورشة.",
+      "access": "ملخّص محرر لمقابلة صحفية منشورة. يمكن قراءة المقابلة عند الجهة الناشرة."
+    },
+    {
+      "id": "mosaic-voice",
+      "title": "افتتاح ورشة الموزاييك",
+      "source": "mosaic-ghadban",
+      "place": "al-tal",
+      "article": "yaser-mosaic",
+      "published": "٣١ آذار ٢٠٢٦",
+      "recalled": "سنة ٢٠٠٥ كما يروي ياسر الغضبان",
+      "summary": "يروي ياسر رضوان الغضبان أنه تعلم الموزاييك في معرونة وافتتح ورشته في التل عام ٢٠٠٥. وفي وصف الصحيفة وعبارة الحرفي درجتان مختلفتان من تأكيد الريادة.",
+      "access": "ملخص محرر لشهادة صحفية منشورة لدى سوريا ٢٤، يتاح رابطها من البطاقة."
+    },
+    {
+      "id": "panorama-voice",
+      "title": "مدفع رمضان في ذاكرة فراس السوادي",
+      "source": "ramadan-cannon",
+      "place": "panorama",
+      "article": "panorama-ramadan",
+      "published": "٢٠ شباط ٢٠٢٦",
+      "recalled": "رمضان ٢٠٢٦ كما وصفته الصحيفة",
+      "summary": "أوردت سوريا ٢٤ في شباط ٢٠٢٦ خبر انطلاق مدفع رمضان من البانوراما في التل. وربطت به شهادة الإعلامي فراس السوادي عما يعنيه سماع الصوت في مناسبة يجتمع فيها الأهالي.",
+      "access": "ملخص محرر لشهادة صحفية منشورة لدى سوريا ٢٤، يتاح رابطها من البطاقة."
+    },
+    {
+      "id": "kitchen-voice",
+      "title": "العمل المنزلي في صناعة الحلويات",
+      "source": "home-sweets",
+      "place": "al-tal",
+      "article": "home-pastries",
+      "published": "٦ أيار ٢٠٢٥",
+      "recalled": "عند إعداد التقرير في ٢٠٢٥",
+      "summary": "يصف استطلاع عن العمل المنزلي تجهيز صواني حلوى في التل استجابة لطلبات الزبائن. يتوزع العمل بين اختيار الحشوة وتزيين القطع وحساب ما تحتمله الكلفة.",
+      "access": "ملخص محرر لشهادة صحفية منشورة لدى سوريا ٢٤، يتاح رابطها من البطاقة."
+    },
+    {
+      "id": "clothing-voice",
+      "title": "التعلّم والعمل في دورة الألبسة",
+      "source": "clothing-course",
+      "place": "al-tal",
+      "article": "imad-training",
+      "published": "٣ أيلول ٢٠٢٥",
+      "recalled": "دورة من خمسة عشر يومًا سبقت التغطية",
+      "summary": "يصف تقرير سوريا ٢٤ تدريبًا مجانيًا بإشراف إدارة منطقة التل. ويذكر عماد مريم بصفته مسؤول الدورة انتقال بعض المشاركات إلى العمل في شركة للألبسة.",
+      "access": "ملخص محرر لشهادة صحفية منشورة لدى سوريا ٢٤، يتاح رابطها من البطاقة."
+    },
+    {
+      "id": "shop-voice",
+      "title": "متجر الأغذية قبل رمضان",
+      "source": "tal-ramadan",
+      "place": "al-tal",
+      "article": "ramadan-shop",
+      "published": "١٧ شباط ٢٠٢٦",
+      "recalled": "استعدادات شباط ٢٠٢٦",
+      "summary": "قبل رمضان في شباط ٢٠٢٦ وصف أبو محمد، صاحب متجر في التل، ما اعتاد أن يطلبه الأهالي. تحفظ شهادته مكان المشروبات ضمن مشتريات الشهر وما رآه من ضغط على ميزانية الأسرة.",
+      "access": "ملخص محرر لشهادة صحفية منشورة لدى سوريا ٢٤، يتاح رابطها من البطاقة."
+    }
+  ],
+  "pairs": [
+    {
+      "id": "fair-voices",
+      "type": "المعارض",
+      "title": "من يستطيع المشاركة في معرض خارج البلاد؟",
+      "items": [
+        {
+          "source": "crafts-block",
+          "article": "wood-inlay",
+          "detail": "يصف عرفات أوغاباشي مجموع الحرفيين في كتلة، ويصل انتشار منتجاتهم بالمشاركة في المعارض."
+        },
+        {
+          "source": "mosaic-ghadban",
+          "article": "mosaic-fairs",
+          "detail": "يسمّي ياسر الغضبان وجهتَين، ثم يصف ما قد تمنعه كلفة المشاركة على غيره."
+        }
+      ],
+      "conclusion": "تتفق الشهادتان على فائدة المعرض للتعريف بالعمل. يسأل المتحدث الثاني عن كلفة الوصول إليه. لا يقدّم أيهما نسبة المشاركين من جميع الورش."
+    },
+    {
+      "id": "class-voices",
+      "type": "شهادتان في تقرير",
+      "title": "هل أنهت كل متدرّبة الدورة بوظيفة؟",
+      "items": [
+        {
+          "source": "clothing-course",
+          "article": "imad-training",
+          "detail": "يروي عماد مريم أن شركة للألبسة شغّلت بعض المشاركات بعد التدريب."
+        },
+        {
+          "source": "clothing-course",
+          "article": "imad-training",
+          "detail": "تصف متدربة اكتساب مهارات جديدة وتذكر أنها لم تكن في وظيفة وقت المقابلة."
+        }
+      ],
+      "conclusion": "الشاهدان في التقرير نفسه. يكفي بدء العمل لبعض المشاركات ليتفق الخبران، ولا نستنتج منهما معدل التوظيف."
+    },
+    {
+      "id": "ramadan-voices",
+      "type": "الموسم",
+      "title": "كيف يقيس البائع والمراقب حركة الشراء؟",
+      "items": [
+        {
+          "source": "tal-ramadan",
+          "article": "ramadan-shop",
+          "detail": "ينظر صاحب المتجر إلى ما اعتادت الأسر شراءه من لوازم الإفطار والسحور قبل رمضان."
+        },
+        {
+          "source": "market",
+          "article": "town-market",
+          "detail": "تربط الجهة الرقابية جولتها بارتفاع الطلب على الأغذية في بداية الشهر."
+        }
+      ],
+      "conclusion": "تختلف لحظة الرصد ومرجعية المقارنة. لا يوفّر أيٌّ من الخبرين دفاتر مبيعات سنوية أو قياسًا لعدد الزبائن."
+    },
+    {
+      "id": "regional-count",
+      "type": "تعداد ٢٠٠٤",
+      "title": "ما أثر اختيار حدود الوحدة السكانية؟",
+      "items": [
+        {
+          "source": "census-2004",
+          "article": "population-2004",
+          "detail": "٤٤٬٥٩٧ نسمة للمدينة، و٨٥٬٩٣٣ للناحية، و١١٥٬٩٣٧ للمنطقة. تشمل الناحية تجمعات أخرى منها منين."
+        },
+        {
+          "source": "jica-sector",
+          "article": "population-discrepancy",
+          "detail": "في تشخيص ٢٠٠٨ لسكان ٢٠٠٤ تظهر لناحية المركز ٨٤٬٨١١ نسمة وللمنطقة ١١٨٬٠٠٠. لا يعطي سطر الناحية تعدادًا للمدينة."
+        }
+      ],
+      "conclusion": "نقارن المنطقة بالمنطقة، فيزيد التقدير الثاني ٢٬٠٦٣ نسمة. تبقى مطابقة الحدود والمنهج وتوقيت جمع البيانات ضرورية قبل تفسير الفرق."
+    },
+    {
+      "id": "diploma-voices",
+      "type": "روايتان",
+      "title": "أي سنة للدبلوم في سيرة محمد حسن بريغش؟",
+      "items": [
+        {
+          "source": "brighash-talk",
+          "article": "brighash-schools",
+          "detail": "يؤرخ الكاتب حصوله على الدبلوم بعام ١٩٦٨ عند سرد سيرته."
+        },
+        {
+          "source": "brighash-memo",
+          "article": "brighash-schools",
+          "detail": "اختار جابر قميحة سنة ١٩٦٧ في مقالته التذكارية."
+        }
+      ],
+      "conclusion": "يتفق الطرفان على الدراسة ويختلفان عامًا. تظل وثيقة التخرج مطلوبة لترجيح السنة. تواريخ البطاقات أدناه للنشر أو إتاحة الرواية."
+    },
+    {
+      "id": "municipal-radius",
+      "type": "توقيت الخدمة",
+      "title": "هل تتزامن رقمنة الورق مع استقبال الطلبات؟",
+      "items": [
+        {
+          "source": "digitisation",
+          "article": "city-records",
+          "detail": "في آب ٢٠٢٥ وُصفت أعمال فرز الأضابير وتحويلها إلى صور ونصوص."
+        },
+        {
+          "source": "sana-services-2026",
+          "article": "citizen-services-2026",
+          "detail": "في حزيران ٢٠٢٦ سُمّيت معاملات الإيجار ضمن ما يقبل في مركز الخدمة."
+        }
+      ],
+      "conclusion": "يخص الأول إعداد المحفوظات والثاني إتاحة معاملة. بينهما افتتاح المركز في كانون الأول ٢٠٢٥، ولا يثبت أي خبر اكتمال رقمنة كل الملفات."
     }
   ]
 }
