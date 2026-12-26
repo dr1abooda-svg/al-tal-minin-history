@@ -8209,12 +8209,13 @@
         "zahle-1841-beirut-42ccc-3",
         "zahle-1841-arboit-archival-notes",
         "zahle-1841-bishop-letter-abc-146",
-        "zahle-1841-gaceta-de-madrid"
+        "zahle-1841-gaceta-de-madrid",
+        "missionary-herald-zahle-bishop-extract"
       ],
       "assessment": {
         "grade": "unresolved",
         "question": "farhat-family-records",
-        "gap": "المراسلة البريطانية لا تسمّي الحاج علي. وتبقى صور أوراق بيروت واسم أبيه مطلوبين لمطابقة شخص الروايتين. وتحتاج صلته بفرحات التل أو بلبل أو فرحاتية إلى مستند يصرح بالقرابة. تعيّن كذلك مرفق أسقف زحلة في رسالة سميث ١٤٦، وتبقى صورة خطابه للقرى مطلوبة.",
+        "gap": "المراسلة البريطانية والمقتطف المطبوع عن أسقف زحلة لا يسمّيان الحاج علي. تبقى صور أوراق بيروت ومخطوط المرفق واسم الأب مطلوبة. وتحتاج صلته بفرحات التل أو بلبل أو فرحاتية إلى مستند يصرح بالقرابة.",
         "witnesses": [
           {
             "source": "farhat-zahle-ali-1841",
@@ -8245,6 +8246,11 @@
             "source": "zahle-1841-gaceta-de-madrid",
             "type": "contextual",
             "locator": "العدد ٢٦٢١، ص ٢، خبر عن محيط زحلة"
+          },
+          {
+            "source": "missionary-herald-zahle-bishop-extract",
+            "type": "contextual",
+            "locator": "المجلد ٣٨، ص ٢٠٠، مقتطف الأسقف في العمودين"
           }
         ]
       }
@@ -8455,6 +8461,32 @@
       "refs": [
         "maalouf-mallaqa-najm-farhat"
       ]
+    },
+    {
+      "id": "farhat-jdeita-adnan-municipal-office",
+      "section": "places",
+      "text": "ذكر طوني مفرّج عدنان سامي فرحات في مجلس جديتا سنة ١٩٩٨، وسمته السفير بالاسم نفسه نائبًا لرئيس البلدية في الدورة التالية.",
+      "refs": [
+        "mufarrij-jdeita-farhat-municipal-1998",
+        "assafir-jdeita-farhat-council-2004"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "question": "farhat-family-records",
+        "gap": "يخص التوثيق الاسم والعمل البلدي. تبقى صلة صاحب الاسم بفرحات جديتا في مطلع القرن العشرين وبفرحات التل قيد التحقيق.",
+        "witnesses": [
+          {
+            "source": "mufarrij-jdeita-farhat-municipal-1998",
+            "type": "text",
+            "locator": "ج ٨، ص ٩٢–٩٣، تشكيلة مجلس جديتا المنتخب"
+          },
+          {
+            "source": "assafir-jdeita-farhat-council-2004",
+            "type": "text",
+            "locator": "فقرة انتخاب رئيس بلدية جديتا ونائبه"
+          }
+        ]
+      }
     }
   ],
   "family-163": [
