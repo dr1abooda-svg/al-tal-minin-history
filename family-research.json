@@ -8060,6 +8060,38 @@
         "commons-1940",
         "town-families"
       ]
+    },
+    {
+      "id": "farhat-tahrir-401-places-1535",
+      "section": "places",
+      "text": "تظهر التل ومنين وبيت شاما في صور دفتر لواء دمشق رقم ٤٠١ لسنة ١٥٣٥، وتظهر أسماء أفراد في قيود القرى. يوثّق ذلك مواضع المقارنة قبل تاريخ القدوم المروي في القرن الثامن عشر.",
+      "assessment": {
+        "grade": "original",
+        "question": "farhat-family-records",
+        "gap": "تخص معاينة الأصل أسماء المواضع وعناوين القيود. لم يتعين فيها شاهد يصل بين فرحات التل وفرحات بيت شاما، وتظل قراءة كل اسم في الخط العثماني والتحقق من النسب مرحلة مستقلة.",
+        "witnesses": [
+          {
+            "source": "td401-tall-manin-facsimile",
+            "type": "original",
+            "locator": "ج٢، ص ١٢٠–١٢٢، لقطتا ٣٠١ و٣٠٠"
+          },
+          {
+            "source": "td401-bayt-shama-facsimile",
+            "type": "original",
+            "locator": "ج٢، ص ٢٠٦ و٢٣٨، لقطتا ٢٥٨ و٢٤٢"
+          },
+          {
+            "source": "farhat-zahle-ali-1841",
+            "type": "contextual",
+            "locator": "ص ١٤٩، الحاج علي فرحات، بيت شامة سنة ١٨٤١"
+          }
+        ]
+      },
+      "refs": [
+        "td401-tall-manin-facsimile",
+        "td401-bayt-shama-facsimile",
+        "farhat-zahle-ali-1841"
+      ]
     }
   ],
   "family-163": [
