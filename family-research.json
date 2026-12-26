@@ -4054,6 +4054,27 @@
         "gap": "تميّز مقابلة منير بين محطات دراسته وعمله، ويخص خبر الحرفة ياسر. يلزم شاهد آخر لتحديد انتقال أي فرع أسري بعينه.",
         "question": "family-itineraries"
       }
+    },
+    {
+      "id": "ghadban-farhat-name-distinction",
+      "section": "history",
+      "text": "تذكر شهادة عائلية أن حسن عوض فرحات اشتهر بالغضبان في التل. وتورد الشهادة رواية ضبط اللقب في السجل على اسم فرحات.",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "هذه شهرة بحسب أحد الأحفاد ونرى نطاقها داخل بيت حسن عوض في الشهادة. يلزم العثور على القيد الذي تجري المقارنة عليه لتمييز الأسماء المتقاربة في المصادر الأخرى.",
+        "witnesses": [
+          {
+            "source": "farhat-hassan-family-memo",
+            "type": "text",
+            "locator": "فقرة شهرة حسن عوض بالغضبان"
+          }
+        ]
+      },
+      "relatedFamily": "family-141",
+      "refs": [
+        "farhat-hassan-family-memo"
+      ]
     }
   ],
   "family-283": [
@@ -7475,7 +7496,7 @@
   "family-141": [
     {
       "section": "people",
-      "text": "يرد منذر فرحات بصفته مهندسًا ويظهر عبد اللطيف في المدونة بلفظ الأستاذ. تفيد الكنيتان المهنيتان في البحث عن الشهادة المناسبة، وتحتاجان إلى تواريخ من سجل العمل.",
+      "text": "يسمّي معجم التل منذر فرحات مهندسًا ويذكر عبد اللطيف بصفة الأستاذ. وتعيد المدونة الاسمَين والمهنتين في ترتيب مطابق.",
       "refs": [
         "family-dictionary",
         "family-blog"
@@ -7483,20 +7504,20 @@
       "id": "legacy-0",
       "assessment": {
         "grade": "single",
+        "question": "family-public-roles",
+        "gap": "تحتاج الصفتان إلى شاهد مهني مؤرخ. ولم تُحسم مطابقة عبد اللطيف للمدخل المروي عن بيت حسن عوض ولا صلة المهندس منذر بكنية أبي منذر في الشهادة.",
         "witnesses": [
           {
             "source": "family-dictionary",
             "type": "text",
-            "locator": "الفهرس الهجائي ثم مداخل «أصل بعض عائلات التل» ومداخل الأسر تحت أوائل أسمائها ثم خاتمة الأسماء القديمة. يُقابل الرسم والاسم المركب الواردان في القراءة."
+            "locator": "مدخل فرحات، الأسماء والمهن"
           },
           {
             "source": "family-blog",
             "type": "contextual",
-            "locator": "المداخل المرتبة على أسماء العائلات وتحتها الأصل والشخصيات يُقابل الرسم والاسم المركب الواردان في القراءة."
+            "locator": "حرف الفاء، مدخل فرحات، الشخصيات"
           }
-        ],
-        "gap": "تتكرر روايتا الهندسة والأستاذية في مصدرين متقاربين. يُطلب سجل العمل أو خبر مؤسسي مؤرخ لكل من منذر وعبد اللطيف.",
-        "question": "family-public-roles"
+        ]
       }
     },
     {
@@ -7506,25 +7527,415 @@
       "relatedFamily": "family-027",
       "refs": [
         "family-dictionary",
-        "commons-1940"
+        "commons-1940",
+        "town-families"
       ],
       "assessment": {
         "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "ينسب المعجم العمومة إلى الأُسرتين. يثبت كشف مجموعة النعيمي موضع فرحات وبلبل في القسمة، ويحتاج تعيين الجد المشترك ودرجة العمومة إلى حجة أو قيد عائلي مستقل.",
         "witnesses": [
           {
             "source": "family-dictionary",
             "type": "text",
-            "locator": "مدخل فرحات، فقرة القرابة"
+            "locator": "مدخل فرحات، عبارة أولاد عمومة"
           },
           {
             "source": "commons-1940",
             "type": "contextual",
-            "locator": "القسم المسند إلى أحمد النعيمي؛ ورود الاسمين في وصف القسم"
+            "locator": "قسم مجموعة أحمد النعيمي، أسماء فرحات وبلبل"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "صفا فرحات وبلبل برقمَي ٥٦ و٦٠"
           }
-        ],
-        "gap": "تظهر الأسماء في قسم النعيمي كما ينقل دفتر المشاع. يثبت ذلك ورود الاسمين في قسم واحد، ويُطلب شاهد يُعيّن الجد الذي تفترضه العمومة.",
-        "question": "kinship-type"
+        ]
       }
+    },
+    {
+      "id": "farhat-bekaa-arrival",
+      "section": "origins",
+      "text": "ينسب المعجم المحلي فرحات إلى البقاع ويضع القدوم إلى التل في القرن الثامن عشر. وتكرر مدونة الأسر الخبر بالإطار نفسه.",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "لم تسمّ الرواية قرية الانطلاق أو المهاجر الأول، ولم تظهر بعد حجة مؤرخة تصل الاسم من موطن البقاع إلى التل.",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "حرف الفاء، مدخل فرحات"
+          },
+          {
+            "source": "family-blog",
+            "type": "contextual",
+            "locator": "حرف الفاء، إعادة صياغة مدخل فرحات"
+          }
+        ]
+      },
+      "refs": [
+        "family-dictionary",
+        "family-blog"
+      ]
+    },
+    {
+      "id": "farhat-bekaa-comparisons",
+      "section": "places",
+      "text": "ترد فرحات في مادة بيت شاما في موسوعة قرى ومدن لبنان، وترد في مادة مستقلة عن جُب جنين. يضع الورودان اللقب في أكثر من موضع في نطاق البقاع الواسع.",
+      "assessment": {
+        "grade": "unresolved",
+        "question": "farhat-family-records",
+        "gap": "أي صلة بين أصحاب هذه الأسماء وفرحات التل تحتاج إلى قيد للشخص نفسه أو جيل مؤرخ يغطي الموطنين. دفاتر الطابو المشار إليها أحدث من موعد القدوم المروي.",
+        "witnesses": [
+          {
+            "source": "farhat-bayt-shama",
+            "type": "text",
+            "locator": "مادة بيت شاما، المخاتير"
+          },
+          {
+            "source": "farhat-bekaa-land-registers",
+            "type": "contextual",
+            "locator": "جُب جنين، الحاشية ٥ والإحالة إلى سجلي بعلبك والبقاع العزيز"
+          }
+        ]
+      },
+      "refs": [
+        "farhat-bayt-shama",
+        "farhat-bekaa-land-registers"
+      ]
+    },
+    {
+      "id": "farhat-roll-56",
+      "section": "history",
+      "text": "يسجل صف فرحات في النقل ٣٢ أنثى و٢٢ ذكرًا، ومجموعًا قدره ٥٤. ويورد ١١ في خانة الإناث من خارج العائلة وفق طريقة العد التي يشرحها الناقل.",
+      "assessment": {
+        "grade": "single",
+        "question": "roll-sum",
+        "gap": "الأعداد قراءة لصف ٥٦ في جدول إلكتروني منقول. وتحتاج تسمية الأشخاص الذين عُدّوا تحته إلى صورة الورقة ومنهج العد.",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "الصف ٥٦ بعد الحبشي وقبل عبيد، ومقدمة طريقة العد"
+          }
+        ]
+      },
+      "refs": [
+        "town-families"
+      ]
+    },
+    {
+      "id": "farhat-naimi-persons",
+      "section": "history",
+      "text": "يسمّي نقل المشاع عبد اللطيف فرحات ويوسف بن مصطفى فرحات ودرويش بن محمد فرحات في مجموعة أحمد النعيمي. يضبط النقل اسم أب يوسف ودرويش في صيغتيهما.",
+      "assessment": {
+        "grade": "single",
+        "question": "commons-original",
+        "gap": "تحتاج الأسماء الأولى المتجاورة التي لا تحمل لقبًا إلى أصل يبين حدود المداخل. ويبقى قيد الحصة الفردية مطلوبًا لكل شخص.",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "قسم أحمد النعيمي وشركائه، فقرة أسماء أصحاب الحصص"
+          }
+        ]
+      },
+      "refs": [
+        "commons-1940"
+      ]
+    },
+    {
+      "id": "farhat-khatib-mention",
+      "section": "history",
+      "text": "يرد «أحمد ديب فرحات» بهذه الصيغة في قسم محمد عبد القادر الخطيب، وهو موضع آخر للقب في القسمة المنقولة.",
+      "assessment": {
+        "grade": "single",
+        "question": "commons-original",
+        "gap": "تحتاج وظيفة الاسم الأوسط ديب في سلسلة النسب، وأي صلة بصاحب اسم آخر في مجموعة النعيمي، إلى صورة القيد أو حجة منفصلة.",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "قسم محمد عبد القادر الخطيب، سطر أحمد ديب فرحات"
+          }
+        ]
+      },
+      "refs": [
+        "commons-1940"
+      ]
+    },
+    {
+      "id": "farhat-land-places",
+      "section": "places",
+      "text": "ترد الرضايم وجرف المحب وطريق دوما وشعبة الزيتون في وصف مجموعتي النعيمي والخطيب. ويذكر النقل القواصر في الأولى وأرض الضيعة في الثانية.",
+      "assessment": {
+        "grade": "single",
+        "question": "commons-original",
+        "gap": "مقدار ١٧٢ حصة للنعيمي و١٧١٫٥ للخطيب يخص المجموعتين في النقل. يحتاج إسناد قطعة أو عدد حصص لأحد أفراد فرحات إلى الصف الفردي أو سند مطابق.",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "خاتمتا قسمي أحمد النعيمي ومحمد عبد القادر الخطيب، مواضع الأرض وإجمالي الحصص"
+          }
+        ]
+      },
+      "refs": [
+        "commons-1940"
+      ]
+    },
+    {
+      "id": "farhat-and-farhatiya",
+      "section": "branches",
+      "text": "يسجل النقل فرحات في الصف ٥٦ وكشف النعيمي والخطيب. ويضع فرحاتية في الصف ٩ ويورد اسمين بهذا الرسم في كشف مجموعة الطحان. يظهر الرسمان منفصلين في مواد القسمة.",
+      "assessment": {
+        "grade": "unresolved",
+        "question": "farhat-family-records",
+        "gap": "لم يعثر التحقيق على قيد يصرح بأن فرحاتية فرع من فرحات، أو يعيّن سلفًا مشتركًا بينهما. يبقى تبويب فرحاتية تحت الطحان خبرًا من المعجم وتعليق الجدول.",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "صفا ٩ و٥٦ وتعليق ضم صفوف الطحان"
+          },
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "أقسام الطحان والنعيمي والخطيب"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخلا فرحات والطحان"
+          }
+        ]
+      },
+      "relatedFamily": "family-200",
+      "refs": [
+        "town-families",
+        "commons-1940",
+        "family-dictionary"
+      ]
+    },
+    {
+      "id": "farhat-hasan-awad-line",
+      "section": "branches",
+      "text": "يسمّي كاتب شهادة عائلية جده حسن عوض فرحات المعروف بأبي عوض، ويذكر أن ابنه حسن حسن عوض فرحات أبو أحمد عاش بين ١٩١٥ و٢٠٠٩. ويضع وفاة الجد في ١٩٣٢.",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "الأبوة والتواريخ من الشهادة المنشورة بصيغة المتكلم. بقيت صورة القيد والوفاة مطلوبة قبل تثبيت السلسلة إلى أجيال أقدم.",
+        "witnesses": [
+          {
+            "source": "farhat-hassan-family-memo",
+            "type": "text",
+            "locator": "قسم سيرة والدي، مطلع اسم الأب وفقرة وفاة الجد"
+          }
+        ]
+      },
+      "refs": [
+        "farhat-hassan-family-memo"
+      ]
+    },
+    {
+      "id": "farhat-five-sons",
+      "section": "branches",
+      "text": "تسمي الشهادة عوضًا وعبد الباري وحسنًا وعبد اللطيف ومحمدًا أبناء حسن عوض فرحات. وتذكر لمحمد كنية أبي منذر ولعبد اللطيف كنية أبي وجيه.",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "تخصص الشهادة هذه السلسلة ببيت حسن عوض. يُطلب قيد أو نعي مؤرخ لكل حلقة حين يُراد وصل اسم وارد بالمشاع أو في المعجم بهذا الفرع.",
+        "witnesses": [
+          {
+            "source": "farhat-hassan-family-memo",
+            "type": "text",
+            "locator": "فقرة أسماء أبناء الجد الخمسة وذكر كناهم"
+          }
+        ]
+      },
+      "refs": [
+        "farhat-hassan-family-memo"
+      ]
+    },
+    {
+      "id": "farhat-ghadban-nickname",
+      "section": "branches",
+      "text": "يذكر كاتب سيرة والده أن حسن عوض فرحات اشتهر بالغضبان، ويورد رواية عن تسجيل اسم فرحات مدنيًا لابنه. وينفي الكاتب صلة النسب بآل الغضبان في سياق هذا الخبر.",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "قصة الشهرة من الذاكرة العائلية. لا يتوافر قيد التسمية الذي تصفه الرواية، ويظل سبب اللقب وتاريخ شيوعه غير معيّنين.",
+        "witnesses": [
+          {
+            "source": "farhat-hassan-family-memo",
+            "type": "text",
+            "locator": "فقرة لقب الغضبان والحديث عن التسجيل المدني"
+          }
+        ]
+      },
+      "relatedFamily": "family-136",
+      "refs": [
+        "farhat-hassan-family-memo"
+      ]
+    },
+    {
+      "id": "farhat-abdallatif-mundhir",
+      "section": "people",
+      "text": "يرد عبد اللطيف فرحات في كشف القسمة، وتسميه القوائم المحلية أستاذًا. وتذكر شهادة بيت حسن عوض عبد اللطيف أبا وجيه. وتضيف القوائم اسم المهندس منذر فرحات، في حين تذكر الشهادة محمدًا بكنية أبي منذر.",
+      "assessment": {
+        "grade": "unresolved",
+        "question": "farhat-family-records",
+        "gap": "تحتاج مطابقة عبد اللطيف بين مواضع الذكر إلى اسم الأب. ويحتاج تعيين والد المهندس منذر إلى وثيقة مهنية أو أسرية تذكره بالاسم، إذ لا تكفي الكنية وحدها.",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "قسم النعيمي، ورود عبد اللطيف فرحات"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل فرحات، المهندس منذر والأستاذ عبد اللطيف"
+          },
+          {
+            "source": "farhat-hassan-family-memo",
+            "type": "text",
+            "locator": "فقرة الإخوة، عبد اللطيف أبو وجيه ومحمد أبو منذر"
+          }
+        ]
+      },
+      "refs": [
+        "commons-1940",
+        "family-dictionary",
+        "farhat-hassan-family-memo"
+      ]
+    },
+    {
+      "id": "farhat-ahmad-researcher",
+      "section": "people",
+      "text": "تحدد ترجمة أحمد حسن فرحات مولده بالتل سنة ١٩٣٧ وتنقله في الدراسة والعمل. وتوثق فهارس الدوريات والجامعات اسمه مؤلفًا ومحققًا في الدراسات القرآنية.",
+      "assessment": {
+        "grade": "corroborated",
+        "question": "farhat-family-records",
+        "gap": "الإسناد المؤسسي يتعلق بعمله ونسبة منشوراته في فهارسها. وتحتاج صلته ببيت حسن عوض إلى تصريح باسم أبيه وجده في سجل أو شهادة مستقلة.",
+        "witnesses": [
+          {
+            "source": "farhat-ahmad-adab",
+            "type": "text",
+            "locator": "مطلع الترجمة وقسم المؤلفات والتحقيقات"
+          },
+          {
+            "source": "farhat-ahmad-kuwait-1989",
+            "type": "text",
+            "locator": "وصف المقال في العدد ١٤، اسم المؤلف"
+          },
+          {
+            "source": "farhat-ahmad-ju-work",
+            "type": "text",
+            "locator": "ص ٩٨، تحقيق الرعاية"
+          }
+        ]
+      },
+      "profile": "ahmad-hasan-farhat",
+      "refs": [
+        "farhat-ahmad-adab",
+        "farhat-ahmad-kuwait-1989",
+        "farhat-ahmad-ju-work"
+      ]
+    },
+    {
+      "id": "farhat-hassan-author",
+      "section": "people",
+      "text": "تسمي مكتبة أحباب التل حسن حسن فرحات أبا بلال وتفهرس له إحن ومحن والغناء وما إليه. ويذكر الكاتب في نص ذاتي تخرجه سنة ١٩٧٤ وسفره إلى ليبيا ثم زيارته مصر بشأن الدراسات العليا.",
+      "assessment": {
+        "grade": "unresolved",
+        "question": "farhat-family-records",
+        "gap": "تثبت البطاقتان التسمية والمؤلفات المعلنة، وتخص تواريخ الحركة رواية الكاتب. تُطلب سجلات الدراسة والعمل لتثبيت المدد، وتُراجع الشهادة العائلية على حدة من فهارس كتبه.",
+        "witnesses": [
+          {
+            "source": "farhat-hassan-ahbab",
+            "type": "catalogue",
+            "locator": "بطاقة المؤلف، الاسمان المفهرسان"
+          },
+          {
+            "source": "farhat-hassan-self-2025",
+            "type": "text",
+            "locator": "مطلع بداية الحكاية، السفر والدراسة"
+          }
+        ]
+      },
+      "profile": "hasan-hasan-farhat",
+      "refs": [
+        "farhat-hassan-ahbab",
+        "farhat-hassan-self-2025"
+      ]
+    },
+    {
+      "id": "farhat-maryam-identity",
+      "section": "people",
+      "text": "يذكر تقرير ٧ أيار ٢٠١٣ مريم بشير فرحات، طالبة الطب في التل، ويؤرخ وفاتها في ذلك اليوم. ويظهر الخبر أيضًا في مدخل يوم ٦ أيار في يوميات الذاكرة السورية.",
+      "assessment": {
+        "grade": "conflicting",
+        "question": "farhat-family-records",
+        "gap": "تثبت المادتان ورود اسمها في سياق التل. يُراجع نعي مؤرخ أو سجل وفاة لحسم تاريخ الواقعة وربط الاسم بفرع أسري إذا ظهر شاهد صريح.",
+        "witnesses": [
+          {
+            "source": "farhat-maryam-2013-document",
+            "type": "text",
+            "locator": "المدخل المسمى مريم بشير فرحات، ريف دمشق – التل"
+          },
+          {
+            "source": "farhat-maryam-chronology",
+            "type": "text",
+            "locator": "فقرة التل، مدخل يوم ٦ أيار"
+          }
+        ]
+      },
+      "refs": [
+        "farhat-maryam-2013-document",
+        "farhat-maryam-chronology"
+      ]
+    },
+    {
+      "id": "farhat-ahmad-2019-news",
+      "section": "people",
+      "text": "يذكر تقرير منشور في حزيران ٢٠١٩ تشييع أحمد فرحات في التل، ويصفه بأنه أقام في السعودية.",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "لا يورد التقرير اسم الأب أو الجد. يبقى هذا المدخل مفصولًا عن الباحث أحمد حسن فرحات، ولا تسند إليه صلة ببيت معين في هذه القراءة.",
+        "witnesses": [
+          {
+            "source": "farhat-ahmad-return-2019",
+            "type": "text",
+            "locator": "مطلع تقرير ٢٣ حزيران ٢٠١٩، الاسم والتل والإقامة السابقة"
+          }
+        ]
+      },
+      "refs": [
+        "farhat-ahmad-return-2019"
+      ]
+    },
+    {
+      "id": "farhat-plus-in-al-tal",
+      "section": "places",
+      "text": "يظهر الاسم التجاري فرحات بلاس في إعلانَي ٨٦٣ و٨٦٤ في النشرة السورية، ضمن نشاط مؤسسي في التل.",
+      "assessment": {
+        "grade": "original",
+        "question": "farhat-family-records",
+        "gap": "تثبت الخلاصتان التسمية التجارية في سياقهما. يحتاج إسناد الشركة إلى فرع عائلي أو تسمية أصحابها إلى قيد مستقل يبيّن تلك الصلة.",
+        "witnesses": [
+          {
+            "source": "farhat-plus-notice",
+            "type": "original",
+            "locator": "العدد ٥٣، ص ٣، خلاصتا العقدين ٨٦٣ و٨٦٤"
+          }
+        ]
+      },
+      "refs": [
+        "farhat-plus-notice"
+      ]
     }
   ],
   "family-163": [
@@ -13943,6 +14354,39 @@
         "gap": "تظهر الأسماء في قسم النعيمي كما ينقل دفتر المشاع. يثبت ذلك ورود الاسمين في قسم واحد، ويُطلب شاهد يُعيّن الجد الذي تفترضه العمومة.",
         "question": "kinship-type"
       }
+    },
+    {
+      "id": "bulbul-farhat-naimi-names",
+      "section": "branches",
+      "text": "ترد صيغتا خليل محمد بلبل ومحمد أحمد بلبل في قسم النعيمي، ومعهما ثلاثة مداخل تحمل فرحات صراحةً. وصف الجدول ٦٠ يعطي بلبل إجماليًا مستقلًا قدره ٤٢.",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "تعيين الجد المشترك لا يخرج من القسمة. تظل صلة العمومة روايةً من المعجم إلى أن يظهر قيد صريح.",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "قسم أحمد النعيمي"
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "صف بلبل ٦٠"
+          },
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل فرحات وصيغة العمومة"
+          }
+        ]
+      },
+      "relatedFamily": "family-141",
+      "refs": [
+        "commons-1940",
+        "town-families",
+        "family-dictionary"
+      ]
     }
   ],
   "family-030": [
@@ -16260,6 +16704,33 @@
         "gap": "ترد فرحاتية في قسم محمود دياب الطحان ويخصها الجدول بصف ٩. يحتاج الربط بين المدخلين وجميع أجيال الفرع إلى وثيقة عائلية مؤرخة.",
         "question": "family-branch-records"
       }
+    },
+    {
+      "id": "farhatiya-ismail-muhammad",
+      "section": "branches",
+      "text": "يذكر قسم محمود دياب الطحان إسماعيل بن محمود فرحاتية ومحمد بن إسماعيل فرحاتية. يظهر لقب فرحاتية بهاتين الصيغتين في موضع مسمى، ويرد صفه ٩ في العد.",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "يلزم شاهد يعيّن هل إسماعيل الوارد هو والد محمد نفسه، ويبين الصلة بفرع الطحان أو بأي بيت يحمل الرسم فرحات.",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "قسم محمود دياب الطحان، فقرة ورود فرحاتية مرتين"
+          },
+          {
+            "source": "town-families",
+            "type": "excerpt",
+            "locator": "صف ٩ وتعليق الطحان والعدس وفرحاتية"
+          }
+        ]
+      },
+      "relatedFamily": "family-141",
+      "refs": [
+        "commons-1940",
+        "town-families"
+      ]
     }
   ],
   "family-201": [
