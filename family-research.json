@@ -891,6 +891,70 @@
         "gap": "يذكر المعجم ملكة، ويأتي «ملكه» في الصف ٣٦ للمشاع. تُحفظ الصيغتان إلى حين مقابلة وثيقة تضبط الرسم وصلة الفرع.",
         "question": "family-branch-records"
       }
+    },
+    {
+      "id": "ahmar-two-sons-of-ahmad",
+      "section": "branches",
+      "text": "تتفق ترجمة سعيد الأحمر عند محمد فاروق الإمام وكتاب غرر الشام على اسم أبيه أحمد. ويسمي الإمام عبد اللطيف أخا سعيد، ويذكر عبد الكريم العبار أن أستاذه عبد اللطيف أخذ العلم عن أبيه أحمد.",
+      "assessment": {
+        "grade": "corroborated",
+        "question": "family-branch-records",
+        "gap": "الاتفاق يخص صلة سعيد وعبد اللطيف بأحمد، ولا يعيّن اسم والد أحمد أو صلته بجميع فروع الأحمر.",
+        "witnesses": [
+          {
+            "source": "said-ahmar-imam",
+            "type": "text",
+            "locator": "مطلع الترجمة، سعيد بن أحمد ورعاية أخيه عبد اللطيف"
+          },
+          {
+            "source": "said-ahmar-ghurar",
+            "type": "text",
+            "locator": "ج ٢، ص ٧٤٤، مطلع ترجمة سعيد"
+          },
+          {
+            "source": "daraya-kuttab",
+            "type": "oral",
+            "locator": "فقرة تعليم الشيخ عبد اللطيف عن والده أحمد"
+          }
+        ]
+      },
+      "refs": [
+        "said-ahmar-imam",
+        "said-ahmar-ghurar",
+        "daraya-kuttab"
+      ]
+    },
+    {
+      "id": "ahmar-grandfather-ali-husayn",
+      "section": "branches",
+      "text": "يورد الصواف أحمد بن علي بن علي الأحمر. ويترجم غرر الشام لسعيد بن أحمد بن حسين. يختلف النصان في اسم والد أحمد ضمن السلسلة القريبة من سعيد وعبد اللطيف.",
+      "assessment": {
+        "grade": "conflicting",
+        "question": "family-branch-records",
+        "gap": "يحتاج اسم الجد إلى مقابلة سجل عائلي معاصر أو حجة من قطنا أو داريا تورد الاسم كاملاً، وتبقى الصيغتان محفوظتين إلى حين ذلك.",
+        "witnesses": [
+          {
+            "source": "ahmar-house",
+            "type": "text",
+            "locator": "فقرتا أحمد بن علي بن علي وسعيد بن أحمد"
+          },
+          {
+            "source": "said-ahmar-ghurar",
+            "type": "text",
+            "locator": "ج ٢، ص ٧٤٤، صيغة سعيد بن أحمد بن حسين"
+          },
+          {
+            "source": "said-ahmar-imam",
+            "type": "contextual",
+            "locator": "الترجمة تسمي سعيد بن أحمد دون تفصيل الجد"
+          }
+        ]
+      },
+      "refs": [
+        "ahmar-house",
+        "said-ahmar-ghurar",
+        "said-ahmar-imam"
+      ]
     }
   ],
   "family-087": [
@@ -2136,6 +2200,38 @@
         "gap": "تكرر صياغة القرابة في قوائم متقاربة. ووجود تراجم لبريغش يساعد على تعيين أجيال بعينها، لكن توسيع السلسلة إلى الغالي يتطلب سندًا عائليًا مستقلاً.",
         "question": "kinship-type"
       }
+    },
+    {
+      "id": "breighish-ali-ancestry",
+      "section": "branches",
+      "text": "تسمي دراستان أدبيتان عليًا أبًا لمحمد حسن بريغش. وتذكر إحداهما اسم علي مرة واحدة، في حين تسوقه الأخرى مرتين فتسمي الأب والجد. وتحيل الدراسة الأولى في خبر مهنة الأب إلى حديث لبريغش في مجلة الفيصل.",
+      "assessment": {
+        "grade": "unresolved",
+        "question": "family-branch-records",
+        "gap": "يُطلب قيد مدني مؤرخ أو وثيقة عائلية تثبت اسم الجد. وتُراجع ص ٧٨ من العدد ٢٤٨ من الفيصل لضبط نص شهادة الأديب عن حرفة والده.",
+        "witnesses": [
+          {
+            "source": "breighish-family-analysis",
+            "type": "text",
+            "locator": "ص ١٦٥ والهوامش، صيغة الاسم الأقصر ومهنة الأب"
+          },
+          {
+            "source": "breighish-journal",
+            "type": "text",
+            "locator": "فقرة نبذة عن حياته، صيغة محمد حسن بن علي بن علي بريغش"
+          },
+          {
+            "source": "breighish-house",
+            "type": "contextual",
+            "locator": "مطلع الترجمة، خبر نحت الأب للحجر"
+          }
+        ]
+      },
+      "refs": [
+        "breighish-family-analysis",
+        "breighish-journal",
+        "breighish-house"
+      ]
     }
   ],
   "family-100": [
@@ -3728,6 +3824,96 @@
         "gap": "هذه معايَنة للنص المطبوع. اتصال المترجم بفرع معاصر يتطلب وثائق للأجيال التي تليه.",
         "question": "family-name-spellings"
       }
+    },
+    {
+      "id": "minini-ibn-asakir-reconciliation",
+      "section": "history",
+      "text": "أورد ابن عساكر رسمَي محمد بن عبيد الله بن أحمد ومحمد بن رزق الله بن عبيد الله، ورجّح أنهما للمقرئ المنيني نفسه مستندًا إلى اسم بخط الرجل في جزء من سماعاته. وتورد ترجمة الذهبي الصيغة الثانية.",
+      "assessment": {
+        "grade": "single",
+        "question": "family-name-spellings",
+        "gap": "المطابقة ترجيح صريح من ابن عساكر. لم تُعاين ورقة السماع التي وصفها، ولا تكفي مطابقة الاسمين لوصل المقرئ بفروع المنيني العثمانية أو الحديثة.",
+        "witnesses": [
+          {
+            "source": "asakir-ubayd-minini",
+            "type": "text",
+            "locator": "ج ٥٤، ص ١٦٧–١٦٨، الترجمة ٦٧٠٤، كلام ابن عساكر في ختامها"
+          },
+          {
+            "source": "dhahabi-minini",
+            "type": "contextual",
+            "locator": "ج ١٧، ص ٤٥٢–٤٥٣، صيغة الاسم في ترجمة خطيب منين"
+          }
+        ]
+      },
+      "refs": [
+        "asakir-ubayd-minini",
+        "dhahabi-minini"
+      ]
+    },
+    {
+      "id": "abi-rijal-and-jandal-kinship",
+      "section": "branches",
+      "text": "يصف ابن كثير أبا الرجال المنيني بأنه تلميذ الشيخ جندل، ويذكر الذهبي أنه زار قبر أبي الرجال إلى جانب قبر شيخه جندل. وفي توضيح المشتبه رجّح ابن ناصر الدين أن صاحبي القبرين أخوان على سبيل الظن.",
+      "assessment": {
+        "grade": "unresolved",
+        "question": "kinship-type",
+        "gap": "تشهد المصادر للتلمذة والجوار بين المدفنين. تبقى الأخوّة احتمالًا عند ابن ناصر الدين، وتحتاج إلى نص نسب أو وثيقة وقف تسمّي الأبوين وتعين العلاقة.",
+        "witnesses": [
+          {
+            "source": "ibn-kathir-abi-rijal",
+            "type": "text",
+            "locator": "ج ١٧، ص ٦٧٦، تلمذة أبي الرجال على جندل"
+          },
+          {
+            "source": "dhahabi-abi-rijal",
+            "type": "text",
+            "locator": "ترجمة أبي الرجال، فقرة زيارة الذهبي لقبره"
+          },
+          {
+            "source": "ibn-nasir-minin",
+            "type": "text",
+            "locator": "ج ٨، ص ٣٤–٣٥، موضع القبرين وظن الأخوّة"
+          }
+        ]
+      },
+      "refs": [
+        "ibn-kathir-abi-rijal",
+        "dhahabi-abi-rijal",
+        "ibn-nasir-minin"
+      ]
+    },
+    {
+      "id": "abi-rijal-father-grandfather",
+      "section": "history",
+      "text": "يورد الذهبي وابن كثير أبا الرجال بن مري بن بحتر في أخبار منين. ويورد الزوكاري صيغة عبد الرحمن بن مري بن بحير. يتفق الذكر على اسم الأب مري، ويختلف رسم اسم الجد بين بحتر وبحير في النصوص المقروءة.",
+      "assessment": {
+        "grade": "conflicting",
+        "question": "family-name-spellings",
+        "gap": "يُراجع رسم الجد في أقدم النسخ أو شاهد مستقل قريب من زمن أبي الرجال. يحتاج أي وصل مع عائلة تاريخية أخرى تحمل اسم بحتر أو بحير إلى قيد يصرّح بالقرابة.",
+        "witnesses": [
+          {
+            "source": "dhahabi-abi-rijal",
+            "type": "text",
+            "locator": "مطلع الترجمة، مري بن بحتر"
+          },
+          {
+            "source": "ibn-kathir-abi-rijal",
+            "type": "text",
+            "locator": "ج ١٧، ص ٦٧٦، مطلع ترجمة أبي الرجال"
+          },
+          {
+            "source": "zawkhari-abi-rijal",
+            "type": "text",
+            "locator": "فقرة أبي الرجال، صيغة عبد الرحمن بن مري بن بحير"
+          }
+        ]
+      },
+      "refs": [
+        "dhahabi-abi-rijal",
+        "ibn-kathir-abi-rijal",
+        "zawkhari-abi-rijal"
+      ]
     }
   ],
   "family-136": [
@@ -3991,19 +4177,25 @@
       "id": "tamim-sijill",
       "text": "ينقل عارض الكتاب اسم تميم بن الشيخ يوسف بن بساطة ضمن وثيقة سنة ١٠٤٧ هـ.",
       "refs": [
-        "alawi-review"
+        "alawi-review",
+        "court-register-five-khalil"
       ],
       "assessment": {
         "grade": "single",
+        "question": "court-originals",
+        "gap": "تؤيد دراسة مستقلة أن السجل الخامس يغطي ١٠٤٧–١٠٥١ هـ. ويظل اسم تميم ورقم ٢٥٦ من عرض العلاوي حتى تتاح صورة الورقة ورقم وجهها.",
         "witnesses": [
           {
             "source": "alawi-review",
             "type": "excerpt",
-            "locator": "عرض الفصل الثاني، ص ٤٤، السجل ٥، الوثيقة ٢٥٦"
+            "locator": "عرض الفصل الثاني من كتاب العلاوي، ص ٤٤، السجل ٥ والوثيقة ٢٥٦"
+          },
+          {
+            "source": "court-register-five-khalil",
+            "type": "contextual",
+            "locator": "صورة ١٦، الحاشية ٣، المدى ١٠٤٧–١٠٥١ هـ للسجل الخامس"
           }
-        ],
-        "gap": "تحتاج المطابقة إلى اسم المحكمة ورقم الورقة ووجهها ونص الاسم كما ورد فيها.",
-        "question": "court-originals"
+        ]
       }
     }
   ],
