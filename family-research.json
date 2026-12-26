@@ -8092,6 +8092,32 @@
         "td401-bayt-shama-facsimile",
         "farhat-zahle-ali-1841"
       ]
+    },
+    {
+      "id": "farhat-baalbek-civil-alternatives-1959",
+      "section": "places",
+      "text": "ظهر طريق لتعيين قيود بيت شاما حين يتحدد اسم جد تاريخي أو رقم قيد. يرتب مرسوم ١٩٣٢ الصحائف بحسب الأسر، ويعدد نص ١٩٥٩ في بعلبك بيانات الإحصاء وأفلام الوقوعات ونسخ المخاتير والسجل الخاص بقرارات إعادة التنظيم.",
+      "refs": [
+        "lebanon-census-1932-families",
+        "baalbek-civil-reconstruction-1959"
+      ],
+      "assessment": {
+        "grade": "original",
+        "question": "farhat-family-records",
+        "gap": "تحدد النصوص أنواع الأوراق ومواقع حفظها وقت صدورها. ما زال تعيين ورقة تاريخية باسم فرحات ومطابقتها بفرحات التل، وتعيين الجد والقرابة ببلبل وفرحاتية، قيد التحقيق.",
+        "witnesses": [
+          {
+            "source": "lebanon-census-1932-families",
+            "type": "original",
+            "locator": "المادتان ١٤ و١٥، سجل الأسرة والمهاجرون"
+          },
+          {
+            "source": "baalbek-civil-reconstruction-1959",
+            "type": "original",
+            "locator": "المواد ٦ و٧ و١٠، الأصول والنسخ وقرارات اللجنة"
+          }
+        ]
+      }
     }
   ],
   "family-163": [
