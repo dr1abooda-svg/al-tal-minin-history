@@ -2387,6 +2387,148 @@
         "gap": "تخلو صفحة الإهداء إلى الأمّ من اسمها. ويُطلب قيد مدنيّ لإثبات اسمها ووصلها بالبيت.",
         "question": "brighash-family-records"
       }
+    },
+    {
+      "section": "history",
+      "id": "abdo-in-local-mandate-list",
+      "text": "تذكر القائمة المحليّة عبدو بريغش بين شهداء التلّ في عهد الانتداب الفرنسي. ويعيّن دليل فانسان أضابير تقارير دمشق في 4 H 151 و4 H 156 و4 H 157.",
+      "refs": [
+        "brighash-abdo-tall-mandate-memory",
+        "shd-levant-damascus-4h-151-157"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "brighash-abdo-tall-mandate-memory",
+            "type": "text",
+            "locator": "فقرة عهد الاحتلال الفرنسي، «وقدمت التل كوكبة»، اسم عبدو بريغش بين أحمد أسعد الشبلي ويوسف ظاهر"
+          },
+          {
+            "source": "shd-levant-damascus-4h-151-157",
+            "type": "contextual",
+            "locator": "ص ٣٣–٣٥ المطبوعة، الحافظة 4 H 151، الأضابير ٢–٤، ثم 4 H 156، الأضبارة ٣، و4 H 157، الأضبارة ١"
+          }
+        ],
+        "gap": "لم يُعثر على قيد يسمّي عبدو في التقارير. يُطلب سند يعيّن اسم أبيه وتاريخ وفاته وموضعها.",
+        "question": "brighash-family-records"
+      }
+    },
+    {
+      "section": "people",
+      "id": "hassan-and-his-father-in-publishing",
+      "text": "وقّع حسن محمد حسن بريغش «ساعة من الزمن» باسمه الكامل، وصرّح فهمي قطب الدين نجّار بأنّ محمد حسن بريغش والد صاحب المجموعة التي ضمّت القصة. ويعرض فهرس الناشر المجموعة بعنوان «دموع من هذا الزمن».",
+      "refs": [
+        "hassan-brighash-hour-of-time-2003",
+        "fahmi-al-najjar-brighash-family-foreword",
+        "hassan-brighash-publisher-catalogue-1639"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "hassan-brighash-hour-of-time-2003",
+            "type": "original",
+            "locator": "ترويسة النصّ والسطر المثبت لاسم الكاتب قبل افتتاح القصة"
+          },
+          {
+            "source": "fahmi-al-najjar-brighash-family-foreword",
+            "type": "text",
+            "locator": "النصّ المفهرس في صفحة الباب، الفقرة التي تلي الافتتاح مباشرة، ثم فقرة «في القصة الأولى ــ ساعة من الزمن»"
+          },
+          {
+            "source": "hassan-brighash-publisher-catalogue-1639",
+            "type": "catalogue",
+            "locator": "ص ٧١ المطبوعة، الصورة ٧٢، البطاقة الوسطى في الصفّ الثاني"
+          }
+        ],
+        "gap": "تخصّ الشواهد صلة حسن بوالده. وتبقى مطابقة اسم علي بن علي الوارد في المشاع بقيد بيت الأديب قيد التحقيق.",
+        "question": "brighash-family-records"
+      }
+    },
+    {
+      "section": "places",
+      "id": "breigheche-from-tall-to-trentino",
+      "text": "يربط تعليق صورة أبي الخير بريغش سنة ٢٠١٠ بموضع Tall, Damasco. وتصف مقابلته انتقاله إلى إيطاليا سنة ١٩٦٦ وعمله في ترينتو. ويؤيّد قرار المجلس حضورَه العام في المقاطعة.",
+      "refs": [
+        "il-trentino-aboulkheir-breigheche-tall-2010",
+        "trentinomese-aboulkheir-breigheche-interview",
+        "trento-council-breigheche-appointment-2014"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "il-trentino-aboulkheir-breigheche-tall-2010",
+            "type": "text",
+            "locator": "ص ٥٠ لسياق معرض Enrico Fuochi، وص ٥٢، التعليق تحت الصورة ٧"
+          },
+          {
+            "source": "trentinomese-aboulkheir-breigheche-interview",
+            "type": "oral",
+            "locator": "افتتاح الحوار، من وصف الخروج من دمشق سنة ١٩٦٦ إلى افتتاح العمل في مِتسوكورونا سنة ١٩٧٦"
+          },
+          {
+            "source": "trento-council-breigheche-appointment-2014",
+            "type": "text",
+            "locator": "ص ١، الترويسة والتاريخ، وص ٤، بند Aboulkheir Breigheche ضمن قائمة التعيين"
+          }
+        ],
+        "gap": "يثبت اسم الموضع في التعليق، وبلد المولد في القرار. ويُطلب قيد يذكر اسم الأب لمقابلة هذا البيت بقيود التلّ الأقدم.",
+        "question": "brighash-family-records"
+      }
+    },
+    {
+      "section": "people",
+      "id": "nibras-daughter-of-breigheche",
+      "text": "يسمّي تعليق الصورة في دوريّة ترينتو، عدد تشرين الأول ٢٠١٠، نبراس ابنةً لأبي الخير بريغش. ويثبت دليل التعليم عملها في الوساطة الثقافية وتعليم اللغات.",
+      "refs": [
+        "il-trentino-two-breigheche-october-2010",
+        "trento-education-nibras-breigheche"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "il-trentino-two-breigheche-october-2010",
+            "type": "text",
+            "locator": "ص ٢٨، العنوان الفرعي «Islam in dialogo: la parola a “due” Breigheche» وتعليق صورة أبي الخير ونبراس"
+          },
+          {
+            "source": "trento-education-nibras-breigheche",
+            "type": "contextual",
+            "locator": "صورة ٦١، قائمة المساهمين، بند Nibras Breigheche"
+          }
+        ],
+        "gap": "ترد صلة الأب والبنت في مصدر واحد، ويشهد دليل التعليم للعمل المنشور.",
+        "question": "brighash-family-records"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "abu-al-khayr-teacher-and-commons",
+      "text": "في سالنامة ١٣١٨هـ يرد أبو الخير أفندي معلّمًا في التلّ من دون لقب الأسرة، وفي نقل قسمة ١٩٤٠ يرد قيد لأبي الخير بريغش من غير تسمية أولاده.",
+      "refs": [
+        "brighash-abu-al-khayr-tall-teacher-1900",
+        "brighash-tall-quarter-twelve-1940"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "brighash-abu-al-khayr-tall-teacher-1900",
+            "type": "original",
+            "locator": "ص ١٧٩ المطبوعة، الصورة ١٧٧، جدول «مكاتب ابتدائيّة»، العمود الأيمن، سطر تل بين حرستا ومَنِين"
+          },
+          {
+            "source": "brighash-tall-quarter-twelve-1940",
+            "type": "excerpt",
+            "locator": "قائمة الأرباع رقم ١٢، ثم قسم أحمد النعيمي وشركائه، قبل أسماء مصمص وطلب"
+          }
+        ],
+        "gap": "البحث عن تركة أو سجلّ نفوس أو ملفّ تعيين يعيّن اللقب والأب والأولاد هو سبيل مقابلة الاسمين.",
+        "question": "brighash-family-records"
+      }
     }
   ],
   "family-100": [
