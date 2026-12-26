@@ -8257,7 +8257,7 @@
       "assessment": {
         "grade": "single",
         "question": "farhat-family-records",
-        "gap": "الاسم من تفريغ واحد لوثيقة عثمانية، والجزء المصوّر يعرض أسماء من صفوف أخرى. نحتاج إلى صورة السطر ثم قيد يصرح باسم الأب والقرابة لمعرفة صلته بفرحاتية والطحان أو بفرحات وبلبل. ويعين جرد نانت مداخل لتنظيم التعداد، وتبقى تغطية التل في دفاتر النفوس ومعاينة القيد المطلوب قيد التحقق.",
+        "gap": "الاسم من تفريغ واحد لوثيقة عثمانية، والجزء المصوّر يعرض أسماء من صفوف أخرى. نحتاج إلى صورة السطر ثم قيد يصرح باسم الأب والقرابة لمعرفة صلته بفرحاتية والطحان أو بفرحات وبلبل. ويعين جرد نانت مداخل لتنظيم التعداد، وتبقى تغطية التل في دفاتر النفوس ومعاينة القيد المطلوب قيد التحقق. يساعد كشف عربين المرقم 003_001 في الحافظة نفسها على طلب رقم الصورة الخاصة بكشف التل.",
         "witnesses": [
           {
             "source": "tall-school-ottoman-1895-mf-ibt-46-66",
@@ -8288,6 +8288,16 @@
             "source": "nantes-census-763-register-custody",
             "type": "contextual",
             "locator": "1SL/202/7، اللقطة ٥٠٤، مواضع حفظ نسخ التعداد في لبنان الكبير"
+          },
+          {
+            "source": "ottoman-harasta-primary-mf-ibt-46-66",
+            "type": "contextual",
+            "locator": "كشف إبتدائية حرستا في MF.İBT.46/66"
+          },
+          {
+            "source": "ottoman-arbin-primary-mf-ibt-46-66-003-001",
+            "type": "contextual",
+            "locator": "رقم صورة كشف عربين 003_001 في حافظة ٤٦/٦٦"
           }
         ]
       },
@@ -8297,7 +8307,9 @@
         "commons-1940",
         "nantes-damascus-census-1921-1sl-250-27",
         "nantes-damascus-bekaa-census-1sl-250-63",
-        "nantes-census-763-register-custody"
+        "nantes-census-763-register-custody",
+        "ottoman-harasta-primary-mf-ibt-46-66",
+        "ottoman-arbin-primary-mf-ibt-46-66-003-001"
       ]
     },
     {
@@ -8356,6 +8368,92 @@
         "farhat-najib-bayt-shama-akhbar-2017",
         "farhat-najib-bayt-shama-index",
         "farhat-bayt-shama"
+      ]
+    },
+    {
+      "id": "farhat-jdeita-bayt-shama-1915",
+      "section": "places",
+      "text": "أورد المعلوف قرابة ببيت فرحات في بيت شاما ضمن مخطط أسر جديتا المؤرخ في تموز ١٩١٥. وذكر بيت الشيخ فرحات في خانة أخرى.",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "القرابة منقولة من مخطط واحد. بقيت أسماء الأقارب ونوع القرابة وصلتهم بفرحات التل بحاجة إلى قيد.",
+        "witnesses": [
+          {
+            "source": "maalouf-jdeita-bayt-shama-1915",
+            "locator": "ج ٧، ص ٢٠٣، عمود الأسر المسلمة",
+            "type": "text"
+          }
+        ]
+      },
+      "refs": [
+        "maalouf-jdeita-bayt-shama-1915"
+      ]
+    },
+    {
+      "id": "farhat-jdeita-hasroun-1921",
+      "section": "places",
+      "text": "نسب المعلوف بيت فرحات المذكور في مادة جديتا لسنة ١٩٢١ إلى حصرون.",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "تبقى صلة هذا الخبر بفرحات بيت شاما والفرزل والتل وبالسطر المجاور عن البويضة بحاجة إلى شاهد يعيّن أصحاب الاسم.",
+        "witnesses": [
+          {
+            "source": "maalouf-jdeita-hasroun-1921",
+            "locator": "ج ٧، ص ٢٠٧، خبر ٣٠ نيسان ١٩٢١",
+            "type": "text"
+          }
+        ]
+      },
+      "refs": [
+        "maalouf-jdeita-hasroun-1921"
+      ]
+    },
+    {
+      "id": "farhat-jdeita-independent-presence",
+      "section": "places",
+      "text": "ورد آل فرحات في جديتا في «السفير» سنة ١٩٩٥ ودليل المدارس الرسمي لسنة ٢٠١٣–٢٠١٤.",
+      "assessment": {
+        "grade": "corroborated",
+        "question": "farhat-family-records",
+        "gap": "يوثق الشاهدان الاسم والبلدة في زمنين. يبقى تسلسل النسب وصلة أصحاب الاسم بأسر ١٩١٥ بحاجة إلى قيود.",
+        "witnesses": [
+          {
+            "source": "assafir-jdeita-farhat-1995",
+            "locator": "العدد ٧٢٤٦، سطر توقيع الكتاب المفتوح",
+            "type": "text"
+          },
+          {
+            "source": "crdp-jdeita-school-guide-2013",
+            "locator": "صفحة PDF ٩٠، حقل المالك",
+            "type": "text"
+          }
+        ]
+      },
+      "refs": [
+        "assafir-jdeita-farhat-1995",
+        "crdp-jdeita-school-guide-2013"
+      ]
+    },
+    {
+      "id": "farhat-mallaqa-matn-najm",
+      "section": "places",
+      "text": "يسمّي المعلوف نجم موسى فرحات في معلقة زحلة ويذكر المتين في تعريفه.",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "موضعا ذكر نجم في الكتاب نفسه شاهدٌ واحد. بقيت صلته بأصحاب اللقب في بيت شاما وجديتا والفرزل والتل بحاجة إلى قرائن مستقلة.",
+        "witnesses": [
+          {
+            "source": "maalouf-mallaqa-najm-farhat",
+            "locator": "ج ٧، ص ١٦٨ و٣٤١",
+            "type": "text"
+          }
+        ]
+      },
+      "refs": [
+        "maalouf-mallaqa-najm-farhat"
       ]
     }
   ],
@@ -17161,7 +17259,7 @@
       "assessment": {
         "grade": "single",
         "question": "farhat-family-records",
-        "gap": "الاسم من تفريغ واحد لوثيقة عثمانية، والجزء المصوّر يعرض أسماء من صفوف أخرى. نحتاج إلى صورة السطر ثم قيد يصرح باسم الأب والقرابة لمعرفة صلته بفرحاتية والطحان أو بفرحات وبلبل. ويعين جرد نانت مداخل لتنظيم التعداد، وتبقى تغطية التل في دفاتر النفوس ومعاينة القيد المطلوب قيد التحقق.",
+        "gap": "الاسم من تفريغ واحد لوثيقة عثمانية، والجزء المصوّر يعرض أسماء من صفوف أخرى. نحتاج إلى صورة السطر ثم قيد يصرح باسم الأب والقرابة لمعرفة صلته بفرحاتية والطحان أو بفرحات وبلبل. ويعين جرد نانت مداخل لتنظيم التعداد، وتبقى تغطية التل في دفاتر النفوس ومعاينة القيد المطلوب قيد التحقق. يساعد كشف عربين المرقم 003_001 في الحافظة نفسها على طلب رقم الصورة الخاصة بكشف التل.",
         "witnesses": [
           {
             "source": "tall-school-ottoman-1895-mf-ibt-46-66",
@@ -17192,6 +17290,16 @@
             "source": "nantes-census-763-register-custody",
             "type": "contextual",
             "locator": "1SL/202/7، اللقطة ٥٠٤، مواضع حفظ نسخ التعداد في لبنان الكبير"
+          },
+          {
+            "source": "ottoman-harasta-primary-mf-ibt-46-66",
+            "type": "contextual",
+            "locator": "كشف إبتدائية حرستا في MF.İBT.46/66"
+          },
+          {
+            "source": "ottoman-arbin-primary-mf-ibt-46-66-003-001",
+            "type": "contextual",
+            "locator": "رقم صورة كشف عربين 003_001 في حافظة ٤٦/٦٦"
           }
         ]
       },
@@ -17201,7 +17309,9 @@
         "commons-1940",
         "nantes-damascus-census-1921-1sl-250-27",
         "nantes-damascus-bekaa-census-1sl-250-63",
-        "nantes-census-763-register-custody"
+        "nantes-census-763-register-custody",
+        "ottoman-harasta-primary-mf-ibt-46-66",
+        "ottoman-arbin-primary-mf-ibt-46-66-003-001"
       ]
     }
   ],
