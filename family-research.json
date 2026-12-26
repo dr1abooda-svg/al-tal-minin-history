@@ -2013,6 +2013,110 @@
   "family-019": [
     {
       "section": "history",
+      "id": "register-two-lead",
+      "text": "ينقل «تاريخ عائلات وسكان التل» ورود بريغش سنة ١٦٢٦. ويغطّي السجلّ الثاني في سلسلة محاكم دمشق لدى إسام السنتين ١٠٣٥–١٠٣٦هـ.",
+      "refs": [
+        "town-families",
+        "brighash-isam-damascus-register-two"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "town-families",
+            "type": "text",
+            "locator": "مجموعة ١٦٢٦، أول الأسماء"
+          },
+          {
+            "source": "brighash-isam-damascus-register-two",
+            "type": "catalogue",
+            "locator": "صف السجل الثاني، ٢٨٤ صفحة و١٤٧ لقطة"
+          }
+        ],
+        "gap": "يدلّ التاريخ على سجلّ جدير بالفحص، وتبقى حجة بريغش وصفحتها خارج الشواهد المعاينة.",
+        "question": "brighash-family-records"
+      }
+    },
+    {
+      "section": "origins",
+      "id": "utaybah-story",
+      "text": "يروي المعجم المحليّ قدوم بريغش من العتيبة في القرن السابع عشر. وتظهر بلدة بهذا الاسم في خريطة ناحية حرّان العواميد بريف دمشق.",
+      "refs": [
+        "family-dictionary",
+        "ocha-utaybah-harran-awamid-map"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل بريغش"
+          },
+          {
+            "source": "ocha-utaybah-harran-awamid-map",
+            "type": "contextual",
+            "locator": "موضع Otayba – العتيبة في خريطة الناحية"
+          }
+        ],
+        "gap": "لم تتعيّن بلدة القدوم المقصودة ولا أسماء المنتقلين، وتبقى العمومة بالغالي رواية تحتاج إلى قيد يعيّن الجدّ.",
+        "question": "brighash-family-records"
+      }
+    },
+    {
+      "section": "places",
+      "id": "quarter12-name-forms",
+      "text": "في الربع الثاني عشر من مشاع التلّ ترد أربعة مواضع صريحة للقب بريغش: أحمد، وأولاد أبو الخير، وعلي بن علي، ومصطفى. ويذكر صفّ بريغش في عدّ البيوت ٣٨ شخصًا.",
+      "refs": [
+        "brighash-tall-quarter-twelve-1940",
+        "brighash-tall-households-1940"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "brighash-tall-quarter-twelve-1940",
+            "type": "excerpt",
+            "locator": "قسم أحمد النعيمي وشركائه"
+          },
+          {
+            "source": "brighash-tall-households-1940",
+            "type": "excerpt",
+            "locator": "صفّ بريغش ٦٢ وشرح الأعمدة"
+          }
+        ],
+        "gap": "العدّ وتوزيع الأرباع طريقان منقولان عن القسمة. تُطلب أسماء الأولاد وتفاصيل الحصص من أصلها.",
+        "question": "brighash-family-records"
+      }
+    },
+    {
+      "section": "people",
+      "id": "faisal-stone-and-work",
+      "text": "في أصل «وقفات وذكريات» وصف محمد حسن بريغش نحت أبيه للحجر وسفره، وتحدّث عن العمل في مدن بلاد الشام والخليج وشمال أفريقيا في سياق أبيه ورجال بلدته. وذكر إهداء باكورته إلى أبيه، وهو موجود في ص ٧ من الطبعة السادسة.",
+      "refs": [
+        "brighash-faisal-248-stone-and-family",
+        "brighash-musab-dedication-and-editions"
+      ],
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "brighash-faisal-248-stone-and-family",
+            "type": "original",
+            "locator": "العدد ٢٤٨، ص ٧٨–٧٩ والحواشي ص ٨٢"
+          },
+          {
+            "source": "brighash-musab-dedication-and-editions",
+            "type": "original",
+            "locator": "ص ٧، الإهداء"
+          }
+        ],
+        "gap": "لا تعيّن الشهادة في كلّ مدينة مبنى عمل فيه الأب وحده، ولا تثبت إقامة فروع الأسرة في تلك المدن.",
+        "question": "brighash-family-records"
+      }
+    },
+    {
+      "section": "history",
       "id": "ottoman-name",
       "text": "يضع كاتب تاريخ عائلات وسكان التل اسم بريغش أول اسم في قائمة سنة ١٦٢٦.",
       "refs": [
@@ -2202,13 +2306,18 @@
       }
     },
     {
-      "id": "breighish-ali-ancestry",
       "section": "branches",
-      "text": "تسمي دراستان أدبيتان عليًا أبًا لمحمد حسن بريغش. وتذكر إحداهما اسم علي مرة واحدة، في حين تسوقه الأخرى مرتين فتسمي الأب والجد. وتحيل الدراسة الأولى في خبر مهنة الأب إلى حديث لبريغش في مجلة الفيصل.",
+      "id": "breighish-ali-ancestry",
+      "text": "تسمي الدراستان عليًّا أبًا لمحمد حسن بريغش، وتسمّي إحداهما الجدّ عليًّا أيضًا. وقُرئت شهادة الأديب في أصل «الفيصل» عن صنعة والده. ويوافق تركيب علي بن علي الاسم المنقول في ربع أحمد النعيمي سنة ١٩٤٠.",
+      "refs": [
+        "breighish-family-analysis",
+        "breighish-journal",
+        "breighish-house",
+        "brighash-faisal-248-stone-and-family",
+        "brighash-tall-quarter-twelve-1940"
+      ],
       "assessment": {
         "grade": "unresolved",
-        "question": "family-branch-records",
-        "gap": "يُطلب قيد مدني مؤرخ أو وثيقة عائلية تثبت اسم الجد. وتُراجع ص ٧٨ من العدد ٢٤٨ من الفيصل لضبط نص شهادة الأديب عن حرفة والده.",
         "witnesses": [
           {
             "source": "breighish-family-analysis",
@@ -2224,14 +2333,21 @@
             "source": "breighish-house",
             "type": "contextual",
             "locator": "مطلع الترجمة، خبر نحت الأب للحجر"
+          },
+          {
+            "source": "brighash-faisal-248-stone-and-family",
+            "type": "original",
+            "locator": "ص ٧٨، شهادة المؤلف عن أبيه"
+          },
+          {
+            "source": "brighash-tall-quarter-twelve-1940",
+            "type": "excerpt",
+            "locator": "الربع ١٢، اسم علي بن علي بريغش"
           }
-        ]
-      },
-      "refs": [
-        "breighish-family-analysis",
-        "breighish-journal",
-        "breighish-house"
-      ]
+        ],
+        "gap": "تتوافق صيغة الاسم والبلدة، وتبقى هوية صاحب قيد المشاع واسم الجدّ بحاجة إلى قيد نفوس أو تركة يصل الشخصين.",
+        "question": "brighash-family-records"
+      }
     }
   ],
   "family-100": [
