@@ -7936,6 +7936,118 @@
       "refs": [
         "farhat-plus-notice"
       ]
+    },
+    {
+      "id": "farhat-ferzol-yusuf-example",
+      "section": "places",
+      "text": "يذكر تاريخ زحلة يوسف فرحات في أسقفية الفرزل سنة ١٧٧٥، مع خبر وفاته في ١٧٩٣. هذا ورود مستقل للاسم في البقاع في القرن المروي لقدوم أهل التل.",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "الموضع المسمّى في النص مقر العمل الكنسي. بقي مكان الولادة ونسبه أو صلته بفرحات التل خارج ما يصرح به الشاهد.",
+        "witnesses": [
+          {
+            "source": "farhat-zahle-yusuf-1775",
+            "type": "text",
+            "locator": "فقرتا سنتَي ١٧٧٥ و١٧٩٣"
+          }
+        ]
+      },
+      "refs": [
+        "farhat-zahle-yusuf-1775"
+      ]
+    },
+    {
+      "id": "farhat-bayt-shama-1841",
+      "section": "places",
+      "text": "يسمّي المعلوف الحاج علي فرحات من بيت شامة في خبر سنة ١٨٤١. وتشهد مصادر محلية مستقلة عن كتابه لاستعمال اللقب في البلدة في فترات لاحقة.",
+      "assessment": {
+        "grade": "corroborated",
+        "question": "farhat-family-records",
+        "gap": "تتضافر المصادر على ورود اللقب في بيت شاما. تعيين السلف المشترك، والقول إن الأسماء المتشابهة لشخص واحد، أو إن البلدة هي موضع قدوم أسرة التل، تحتاج إلى قيد آخر.",
+        "witnesses": [
+          {
+            "source": "farhat-zahle-ali-1841",
+            "type": "text",
+            "locator": "خبر وقائع ١٨٤١، ص ١٤٩"
+          },
+          {
+            "source": "farhat-bayt-shama",
+            "type": "text",
+            "locator": "مادة بيت شاما، فقرة المخاتير"
+          },
+          {
+            "source": "farhat-bayt-shama-manateq",
+            "type": "contextual",
+            "locator": "الشهادة المنشورة عن بناء الكنيسة"
+          }
+        ]
+      },
+      "refs": [
+        "farhat-zahle-ali-1841",
+        "farhat-bayt-shama",
+        "farhat-bayt-shama-manateq"
+      ]
+    },
+    {
+      "id": "farhat-bulbul-proof-of-ancestry",
+      "section": "branches",
+      "relatedFamily": "family-027",
+      "text": "ترد رواية عمومة فرحات وبلبل في المعجم. ويساند كشف القسمة معرفة موضع اجتماعهما في قسم واحد، بينما يفرد الجدول صفًا لكل منهما.",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "لتوثيق درجة القرابة تُطلب وثيقة نسب أو حجة تركة تعيّن الأب أو الجد باسمه وتصرّح بقرابة الطرفين.",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل فرحات"
+          },
+          {
+            "source": "commons-1940",
+            "type": "contextual",
+            "locator": "مجموعة أحمد النعيمي"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "الصفان ٥٦ و٦٠"
+          }
+        ]
+      },
+      "refs": [
+        "family-dictionary",
+        "commons-1940",
+        "town-families"
+      ]
+    },
+    {
+      "id": "farhat-farhatiya-spellings",
+      "section": "branches",
+      "relatedFamily": "family-200",
+      "text": "تستقل فرحاتية بصفّ ٩ وترد في قسم محمود دياب الطحان باسمي إسماعيل بن محمود ومحمد بن إسماعيل، بينما ترد فرحات في قسمي النعيمي والخطيب.",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "تُقابل صورة المداخل مع التعليق على صف ٩، ويُطلب نص يعين صلة فرحاتية بالطحان والعدس أو بفرحات. يبقى تعيين إسماعيل والدًا لمحمد احتمالًا.",
+        "witnesses": [
+          {
+            "source": "commons-1940",
+            "type": "excerpt",
+            "locator": "قسم محمود دياب الطحان وقسما النعيمي والخطيب"
+          },
+          {
+            "source": "town-families",
+            "type": "contextual",
+            "locator": "صف فرحاتية ٩ والتعليق عليه"
+          }
+        ]
+      },
+      "refs": [
+        "commons-1940",
+        "town-families"
+      ]
     }
   ],
   "family-163": [
