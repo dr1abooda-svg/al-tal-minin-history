@@ -8211,12 +8211,16 @@
         "zahle-1841-bishop-letter-abc-146",
         "zahle-1841-gaceta-de-madrid",
         "missionary-herald-zahle-bishop-extract",
-        "vanves-rpo-eastern-mission-archives"
+        "vanves-rpo-eastern-mission-archives",
+        "arsi-syr-1002-planchet-correspondence",
+        "farah-planchet-january-1842-references",
+        "vailhe-goudard-zahle-423-438",
+        "bnf-goudard-zeghorta-1908-excerpt"
       ],
       "assessment": {
         "grade": "unresolved",
         "question": "farhat-family-records",
-        "gap": "المراسلة البريطانية والمقتطف المطبوع عن أسقف زحلة لا يسمّيان الحاج علي. تبقى صور أوراق بيروت ومخطوط المرفق واسم الأب مطلوبة. وتحتاج صلته بفرحات التل أو بلبل أو فرحاتية إلى مستند يصرح بالقرابة. يعيّن دليل فانف الرصيد RPO للبعثات بعد ١٨١٤. لم يتعين رقم رسالة بلانشيه.",
+        "gap": "المراسلة البريطانية والمقتطف المطبوع عن أسقف زحلة لا يسمّيان الحاج علي. تبقى صور أوراق بيروت ومخطوط المرفق واسم الأب مطلوبة. وتحتاج صلته بفرحات التل أو بلبل أو فرحاتية إلى مستند يصرح بالقرابة. يعيّن دليل فانف الرصيد RPO للبعثات بعد ١٨١٤. لم يتعين رقم رسالة بلانشيه. يشمل Syr 1002 مراسلات سنوات ١٨٣٩–١٨٤٧. عُيّنت ص ٤٢٣–٤٣٨ في طبعة غودار لمسار زحلة. اقتصر المقتطف المصوّر في أيار ١٩٠٨ على زغرتا.",
         "witnesses": [
           {
             "source": "farhat-zahle-ali-1841",
@@ -8257,6 +8261,26 @@
             "source": "vanves-rpo-eastern-mission-archives",
             "type": "contextual",
             "locator": "ص ١٨، قسم البعثات، RPO"
+          },
+          {
+            "source": "arsi-syr-1002-planchet-correspondence",
+            "type": "contextual",
+            "locator": "ص ١٤٢ من الملف، رصيد Syr 1002"
+          },
+          {
+            "source": "farah-planchet-january-1842-references",
+            "type": "contextual",
+            "locator": "الحاشيتان ٥٢ و٥٦، مراسلات بيروت، ١٥ كانون الثاني ١٨٤٢"
+          },
+          {
+            "source": "vailhe-goudard-zahle-423-438",
+            "type": "contextual",
+            "locator": "مادة زحلة والفرزل، إحالة إلى ص ٤٢٣–٤٣٨ من غودار"
+          },
+          {
+            "source": "bnf-goudard-zeghorta-1908-excerpt",
+            "type": "contextual",
+            "locator": "ص ٦١٤–٦١٨ من الدورية، مقتطف زغرتا"
           }
         ]
       }
