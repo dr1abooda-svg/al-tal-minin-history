@@ -8156,6 +8156,44 @@
           }
         ]
       }
+    },
+    {
+      "id": "farhat-zahle-1841-consular-comparison",
+      "section": "places",
+      "text": "يسمّي المعلوف الحاج علي فرحات من بيت شاما في خبره عن زحلة سنة ١٨٤١. وتؤيد مراسلة بانكهيد وقوع الهجوم من مصدر مستقل معاصر، وتعيّن الأوراق الفرنسية من الحافظة 42CCC/3 للتحقق من أسماء وردت في مراسلات الفترة.",
+      "refs": [
+        "farhat-zahle-ali-1841",
+        "zahle-1841-bankhead-dispatch",
+        "zahle-1841-beirut-42ccc-3",
+        "zahle-1841-arboit-archival-notes"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "question": "farhat-family-records",
+        "gap": "المراسلة البريطانية لا تسمّي الحاج علي. وتبقى صور أوراق بيروت واسم أبيه مطلوبين لمطابقة شخص الروايتين. وتحتاج صلته بفرحات التل أو بلبل أو فرحاتية إلى مستند يصرح بالقرابة.",
+        "witnesses": [
+          {
+            "source": "farhat-zahle-ali-1841",
+            "type": "contextual",
+            "locator": "خبر موقعة العريان وأسماء المشاركين"
+          },
+          {
+            "source": "zahle-1841-bankhead-dispatch",
+            "type": "contextual",
+            "locator": "الرسالة ٣٠، ص ٤٣، عن وقوع الحادثة"
+          },
+          {
+            "source": "zahle-1841-beirut-42ccc-3",
+            "type": "contextual",
+            "locator": "بطاقة حفظ مجلد 42CCC/3"
+          },
+          {
+            "source": "zahle-1841-arboit-archival-notes",
+            "type": "contextual",
+            "locator": "ص ٦٤–٦٥، أرقام أوراق تشرين الأول وتشرين الثاني وكانون الأول ١٨٤١"
+          }
+        ]
+      }
     }
   ],
   "family-163": [
