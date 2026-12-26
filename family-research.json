@@ -8878,6 +8878,26 @@
   "family-061": [
     {
       "section": "history",
+      "id": "school-1895",
+      "text": "أقدم شاهد مباشر عُوين في هذا البحث اسم مصطفى أفندي دخان في صفّ السنة الرابعة في مدرسة التلّ للبنين سنة ١٨٩٥.",
+      "refs": [
+        "tall-school-1895-mustafa-dukhan"
+      ],
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "tall-school-1895-mustafa-dukhan",
+            "type": "original",
+            "locator": "MF.İBT.46/66، الصورة 006_001، يمين الصورة، سطر طالب السنة الرابعة الثاني"
+          }
+        ],
+        "gap": "يبقى اسم الأب والموطن السابق مجهولَين من هذا الكشف.",
+        "question": "dukhan-family-records"
+      }
+    },
+    {
+      "section": "history",
       "text": "تظهر أسماء هذه المجموعة في رواية قرابة محلية. ويحفظ جدول الأسر صفوفًا مختلفة، ثم يذكر وصف لقاء إرث صالحًا ودعبول ودخان ضمن موضوعات الحلقة. لدينا تداول للأسماء والسؤال عن قرابتها، وتبقى صيغة النسب التفصيلية رهن أصل إضافي.",
       "refs": [
         "family-dictionary",
@@ -8959,6 +8979,119 @@
         ],
         "gap": "يذكر اللقاء صلة دخان بصالح مع الشيخ صالح العداس. ويحتاج التحقق إلى الاسم الكامل للشيخ في حجة وذِكر ابن أو حفيد يصل الجيلين.",
         "question": "kinship-type"
+      }
+    },
+    {
+      "section": "origins",
+      "id": "harasta-origin",
+      "text": "ينسب المعجم المحليّ حرستا والقدوم في القرن الثامن عشر إلى آل صالح، ويذكر في مدخلهم عمومة لدخان ودعبول ولولو. وفي لقاء «إرث» رواية عن دخان وصالح والشيخ صالح العدّاس.",
+      "relatedFamily": "family-110",
+      "refs": [
+        "family-dictionary",
+        "erth-saleh"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "family-dictionary",
+            "type": "text",
+            "locator": "مدخل صالح في القسم الموضوعيّ"
+          },
+          {
+            "source": "erth-saleh",
+            "type": "contextual",
+            "locator": "٧:٣٩–٨:٤١؛ حكاية لقب صالح وصلته بدخان"
+          }
+        ],
+        "gap": "يحتاج تعميم رواية القدوم إلى دخان، وتعيين الجدّ المشترك، إلى قيد يسمّي الطرفين.",
+        "question": "dukhan-family-records"
+      }
+    },
+    {
+      "section": "history",
+      "id": "household-1940",
+      "text": "في صفّ دخان في جدول مشاع ١٩٤٠ المنقول ٢٨ شخصًا، منهم ١٥ ذكرًا و١٣ أنثى. وتدخل في عدّ الإناث خمس نساء من خارج الأسرة بحسب طريقة الجامع.",
+      "refs": [
+        "tall-commons-dukhan-1940-roll"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "tall-commons-dukhan-1940-roll",
+            "type": "excerpt",
+            "locator": "صفّ دخان ٥١ وعناوين الأعمدة وشرح معيار إلحاق النساء"
+          }
+        ],
+        "gap": "تُطلب صورة أصل الدفتر لمعرفة أسماء أفراد البيوت.",
+        "question": "dukhan-family-records"
+      }
+    },
+    {
+      "section": "places",
+      "id": "quarters-1940",
+      "text": "يسمّي الناقل مصطفى عبد الله دخان في ربع علي صالح جاموس، وعلي علي دخان وبدوي عبد الله دخان وحسن بن محمد خالد دخان في ربع مصطفى محي الدين صالح.",
+      "refs": [
+        "tall-commons-dukhan-1940-names"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "tall-commons-dukhan-1940-names",
+            "type": "excerpt",
+            "locator": "ربع علي صالح جاموس رقم ١١، وربع مصطفى محي الدين صالح رقم ١٥"
+          }
+        ],
+        "gap": "تفيد القائمتان في تعيين مجموعات القسمة. وتبقى حصّة كلّ فرد وبيته وحصص التابعين بحاجة إلى الأصل.",
+        "question": "dukhan-family-records"
+      }
+    },
+    {
+      "section": "people",
+      "id": "brothers-2012",
+      "text": "تسمّي «الذاكرة السورية» وسيم وزاهر دخان شقيقين، وتؤرّخ تشييعهما في التلّ في ١١ حزيران ٢٠١٢. ويسمّيهما جدول رصد آخر وسيم عبد الله دخان وزاهر عبد الله دخان.",
+      "refs": [
+        "syrian-memory-dukhan-june-2012",
+        "syrianoor-dukhan-victims-table-2012"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "syrian-memory-dukhan-june-2012",
+            "type": "text",
+            "locator": "خبر التشييع في فقرة مدينة التلّ"
+          },
+          {
+            "source": "syrianoor-dukhan-victims-table-2012",
+            "type": "contextual",
+            "locator": "ص ٢١، السطران ٨٣٧ و٨٣٨ للاسمين الثلاثيّين"
+          }
+        ],
+        "gap": "يبقى وصل عبد الله المذكور هنا بآباء أصحاب الحصص في المشاع بحاجة إلى قيد يصل الأجيال.",
+        "question": "dukhan-family-records"
+      }
+    },
+    {
+      "section": "people",
+      "id": "aziza-2025",
+      "text": "نشرت «سانا» في آذار ٢٠٢٥ شهادة عزيزة دخان عن أبنائها نذير وسالم وماهر ومنير وحبيب الطحان في حفل التكريم بمدينة التلّ.",
+      "refs": [
+        "sana-aziza-dukhan-al-tal-2025"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "sana-aziza-dukhan-al-tal-2025",
+            "type": "text",
+            "locator": "فقرة عزيزة دخان في تقرير حفل صالة مسجد الدعوة"
+          }
+        ],
+        "gap": "يبقى تعيين فرع عزيزة في أسرة دخان محتاجًا إلى مصدر يذكر طرفي الصلة.",
+        "question": "dukhan-family-records"
       }
     }
   ],
