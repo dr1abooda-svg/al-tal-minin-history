@@ -8257,7 +8257,7 @@
       "assessment": {
         "grade": "single",
         "question": "farhat-family-records",
-        "gap": "الاسم من تفريغ واحد لوثيقة عثمانية، والجزء المصوّر يعرض أسماء من صفوف أخرى. نحتاج إلى صورة السطر ثم قيد يصرح باسم الأب والقرابة لمعرفة صلته بفرحاتية والطحان أو بفرحات وبلبل.",
+        "gap": "الاسم من تفريغ واحد لوثيقة عثمانية، والجزء المصوّر يعرض أسماء من صفوف أخرى. نحتاج إلى صورة السطر ثم قيد يصرح باسم الأب والقرابة لمعرفة صلته بفرحاتية والطحان أو بفرحات وبلبل. ويعين جرد نانت مداخل لتنظيم التعداد، وتبقى تغطية التل في دفاتر النفوس ومعاينة القيد المطلوب قيد التحقق.",
         "witnesses": [
           {
             "source": "tall-school-ottoman-1895-mf-ibt-46-66",
@@ -8273,13 +8273,31 @@
             "source": "commons-1940",
             "type": "contextual",
             "locator": "كشف الطحان وذكر فرحاتية في ١٩٤٠"
+          },
+          {
+            "source": "nantes-damascus-census-1921-1sl-250-27",
+            "type": "contextual",
+            "locator": "1SL/250/27، تنظيم تعداد دولة دمشق سنة ١٩٢١"
+          },
+          {
+            "source": "nantes-damascus-bekaa-census-1sl-250-63",
+            "type": "contextual",
+            "locator": "1SL/250/63، مذكرة دمشق وتعداد لبنان الكبير"
+          },
+          {
+            "source": "nantes-census-763-register-custody",
+            "type": "contextual",
+            "locator": "1SL/202/7، اللقطة ٥٠٤، مواضع حفظ نسخ التعداد في لبنان الكبير"
           }
         ]
       },
       "refs": [
         "tall-school-ottoman-1895-mf-ibt-46-66",
         "tall-school-1895-published-fragment",
-        "commons-1940"
+        "commons-1940",
+        "nantes-damascus-census-1921-1sl-250-27",
+        "nantes-damascus-bekaa-census-1sl-250-63",
+        "nantes-census-763-register-custody"
       ]
     }
   ],
@@ -17085,7 +17103,7 @@
       "assessment": {
         "grade": "single",
         "question": "farhat-family-records",
-        "gap": "الاسم من تفريغ واحد لوثيقة عثمانية، والجزء المصوّر يعرض أسماء من صفوف أخرى. نحتاج إلى صورة السطر ثم قيد يصرح باسم الأب والقرابة لمعرفة صلته بفرحاتية والطحان أو بفرحات وبلبل.",
+        "gap": "الاسم من تفريغ واحد لوثيقة عثمانية، والجزء المصوّر يعرض أسماء من صفوف أخرى. نحتاج إلى صورة السطر ثم قيد يصرح باسم الأب والقرابة لمعرفة صلته بفرحاتية والطحان أو بفرحات وبلبل. ويعين جرد نانت مداخل لتنظيم التعداد، وتبقى تغطية التل في دفاتر النفوس ومعاينة القيد المطلوب قيد التحقق.",
         "witnesses": [
           {
             "source": "tall-school-ottoman-1895-mf-ibt-46-66",
@@ -17101,13 +17119,31 @@
             "source": "commons-1940",
             "type": "contextual",
             "locator": "كشف الطحان وذكر فرحاتية في ١٩٤٠"
+          },
+          {
+            "source": "nantes-damascus-census-1921-1sl-250-27",
+            "type": "contextual",
+            "locator": "1SL/250/27، تنظيم تعداد دولة دمشق سنة ١٩٢١"
+          },
+          {
+            "source": "nantes-damascus-bekaa-census-1sl-250-63",
+            "type": "contextual",
+            "locator": "1SL/250/63، مذكرة دمشق وتعداد لبنان الكبير"
+          },
+          {
+            "source": "nantes-census-763-register-custody",
+            "type": "contextual",
+            "locator": "1SL/202/7، اللقطة ٥٠٤، مواضع حفظ نسخ التعداد في لبنان الكبير"
           }
         ]
       },
       "refs": [
         "tall-school-ottoman-1895-mf-ibt-46-66",
         "tall-school-1895-published-fragment",
-        "commons-1940"
+        "commons-1940",
+        "nantes-damascus-census-1921-1sl-250-27",
+        "nantes-damascus-bekaa-census-1sl-250-63",
+        "nantes-census-763-register-custody"
       ]
     }
   ],
