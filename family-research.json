@@ -8299,6 +8299,64 @@
         "nantes-damascus-bekaa-census-1sl-250-63",
         "nantes-census-763-register-custody"
       ]
+    },
+    {
+      "id": "farhat-bayt-shama-election-1998",
+      "section": "places",
+      "text": "قُرن اسم محمد مخيبر فرحات بمنصب مختار بيت شاما في إعلان انتخابات حزيران ١٩٩٨، ويوافق ذلك ما ذكرته موسوعة طوني مفرّج.",
+      "assessment": {
+        "grade": "corroborated",
+        "question": "farhat-family-records",
+        "gap": "يتعلق التوثيق بهوية المختار ومنصبه. تبقى علاقته بسائر أصحاب اللقب في بيت شاما وبفرحات التل بحاجة إلى قيود قرابة.",
+        "witnesses": [
+          {
+            "source": "farhat-bayt-shama-assafir-1998",
+            "type": "text",
+            "locator": "١٩ حزيران ١٩٩٨، إعلان نتائج قضاء بعلبك، سطر بيت شاما"
+          },
+          {
+            "source": "farhat-bayt-shama",
+            "type": "text",
+            "locator": "ج ٥، ص ١٩٦، فقرة المجلس الاختياري"
+          }
+        ]
+      },
+      "refs": [
+        "farhat-bayt-shama-assafir-1998",
+        "farhat-bayt-shama"
+      ]
+    },
+    {
+      "id": "farhat-najib-tawfiq-parentage",
+      "section": "branches",
+      "text": "يذكر نعي نجيب توفيق فرحات موطن منزله في بيت شاما، ويحيل كشاف خاص باسمه إلى قيد في البلدة. وتورد موسوعة القرى اسم توفيق حمد فرحات بين مخاتيرها.",
+      "assessment": {
+        "grade": "unresolved",
+        "question": "farhat-family-records",
+        "gap": "يحتاج إثبات أن مختار بيت شاما توفيق حمد فرحات هو الأب المذكور باسم نجيب إلى قيد يسمي الأب والجد. لا يثبت الكشاف الخاص تاريخ القيد أو إدراجه في تعداد ١٩٢١.",
+        "witnesses": [
+          {
+            "source": "farhat-najib-bayt-shama-akhbar-2017",
+            "type": "text",
+            "locator": "ص ١٧، إعلان النعي المؤرخ ١٥ تموز ٢٠١٧"
+          },
+          {
+            "source": "farhat-najib-bayt-shama-index",
+            "type": "contextual",
+            "locator": "بطاقة نجيب توفيق فرحات في كشاف عيلة"
+          },
+          {
+            "source": "farhat-bayt-shama",
+            "type": "text",
+            "locator": "ج ٥، ص ١٩٦، ترجمة توفيق حمد فرحات"
+          }
+        ]
+      },
+      "refs": [
+        "farhat-najib-bayt-shama-akhbar-2017",
+        "farhat-najib-bayt-shama-index",
+        "farhat-bayt-shama"
+      ]
     }
   ],
   "family-163": [
