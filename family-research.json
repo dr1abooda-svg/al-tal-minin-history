@@ -8563,6 +8563,38 @@
           }
         ]
       }
+    },
+    {
+      "id": "farhat-zahle-1841-arabic-source-comparison",
+      "section": "places",
+      "text": "يسمّي المعلوف الحاج علي فرحات من بيت شامة في أحداث زحلة سنة ١٨٤١. قوبلت إحالته إلى الشدياق وأبي سمرا في خبر الإمداد إلى زحلة.",
+      "refs": [
+        "farhat-zahle-ali-1841",
+        "shidyaq-zahle-1841-akbar-490",
+        "princeton-ghanim-1841-zahle-115"
+      ],
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "الصفحتان المقابلتان تتناولان سياق أحداث زحلة، ويحيل أبو سمرا إلى الشدياق. بقي تعيين شاهد اسمي ثان للحاج علي، ووثيقة تربط بيته في البقاع بفرحات التل.",
+        "witnesses": [
+          {
+            "source": "farhat-zahle-ali-1841",
+            "type": "text",
+            "locator": "مدينة زحلة، فصل موقعة العريان، فقرة الأسماء"
+          },
+          {
+            "source": "shidyaq-zahle-1841-akbar-490",
+            "type": "contextual",
+            "locator": "ص ٤٩٠، دخول جماعة الأمير أسعد قعدان"
+          },
+          {
+            "source": "princeton-ghanim-1841-zahle-115",
+            "type": "contextual",
+            "locator": "ص ١١٥–١١٧، وإحالة إلى الشدياق ص ٦٣٨"
+          }
+        ]
+      }
     }
   ],
   "family-163": [
