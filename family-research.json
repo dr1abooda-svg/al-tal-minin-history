@@ -8165,12 +8165,14 @@
         "farhat-zahle-ali-1841",
         "zahle-1841-bankhead-dispatch",
         "zahle-1841-beirut-42ccc-3",
-        "zahle-1841-arboit-archival-notes"
+        "zahle-1841-arboit-archival-notes",
+        "zahle-1841-bishop-letter-abc-146",
+        "zahle-1841-gaceta-de-madrid"
       ],
       "assessment": {
         "grade": "unresolved",
         "question": "farhat-family-records",
-        "gap": "المراسلة البريطانية لا تسمّي الحاج علي. وتبقى صور أوراق بيروت واسم أبيه مطلوبين لمطابقة شخص الروايتين. وتحتاج صلته بفرحات التل أو بلبل أو فرحاتية إلى مستند يصرح بالقرابة.",
+        "gap": "المراسلة البريطانية لا تسمّي الحاج علي. وتبقى صور أوراق بيروت واسم أبيه مطلوبين لمطابقة شخص الروايتين. وتحتاج صلته بفرحات التل أو بلبل أو فرحاتية إلى مستند يصرح بالقرابة. تعيّن كذلك مرفق أسقف زحلة في رسالة سميث ١٤٦، وتبقى صورة خطابه للقرى مطلوبة.",
         "witnesses": [
           {
             "source": "farhat-zahle-ali-1841",
@@ -8191,6 +8193,16 @@
             "source": "zahle-1841-arboit-archival-notes",
             "type": "contextual",
             "locator": "ص ٦٤–٦٥، أرقام أوراق تشرين الأول وتشرين الثاني وكانون الأول ١٨٤١"
+          },
+          {
+            "source": "zahle-1841-bishop-letter-abc-146",
+            "type": "contextual",
+            "locator": "حاشية ٦٠، إحالة إلى مرفق رسالة سميث رقم ١٤٦"
+          },
+          {
+            "source": "zahle-1841-gaceta-de-madrid",
+            "type": "contextual",
+            "locator": "العدد ٢٦٢١، ص ٢، خبر عن محيط زحلة"
           }
         ]
       }
