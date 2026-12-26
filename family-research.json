@@ -8248,6 +8248,39 @@
           }
         ]
       }
+    },
+    {
+      "id": "tall-farhati-school-1895",
+      "section": "branches",
+      "text": "في تفريغ فارس الأتاسي لكشف مدرسة التل لسنة ١٨٩٤–١٨٩٥، يظهر علي أفندي الفرحاتي بالرقم ١٧ في صف الملازمين. يظهر عنوان السنة الثانية في الجزء المصوّر المنشور ويقع سطر علي خارجه. يسبق التفريغ المؤرخ كشف قسمة ١٩٤٠ بنحو ٤٥ سنة من حيث تاريخ الوثيقة. وتبقى هوية الأب وسلسلة القرابة مع فرحات أو فرحاتية وبلبل بحاجة إلى قيد مستقل.",
+      "relatedFamily": "family-200",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "الاسم من تفريغ واحد لوثيقة عثمانية، والجزء المصوّر يعرض أسماء من صفوف أخرى. نحتاج إلى صورة السطر ثم قيد يصرح باسم الأب والقرابة لمعرفة صلته بفرحاتية والطحان أو بفرحات وبلبل.",
+        "witnesses": [
+          {
+            "source": "tall-school-ottoman-1895-mf-ibt-46-66",
+            "type": "excerpt",
+            "locator": "MF.İBT.46/66، صف الملازمين، الاسم ١٧"
+          },
+          {
+            "source": "tall-school-1895-published-fragment",
+            "type": "contextual",
+            "locator": "صورة جزئية من صفوف الكشف، لا يظهر فيها السطر"
+          },
+          {
+            "source": "commons-1940",
+            "type": "contextual",
+            "locator": "كشف الطحان وذكر فرحاتية في ١٩٤٠"
+          }
+        ]
+      },
+      "refs": [
+        "tall-school-ottoman-1895-mf-ibt-46-66",
+        "tall-school-1895-published-fragment",
+        "commons-1940"
+      ]
     }
   ],
   "family-163": [
@@ -17042,6 +17075,39 @@
       "refs": [
         "commons-1940",
         "town-families"
+      ]
+    },
+    {
+      "id": "tall-farhati-school-1895",
+      "section": "branches",
+      "text": "في تفريغ فارس الأتاسي لكشف مدرسة التل لسنة ١٨٩٤–١٨٩٥، يظهر علي أفندي الفرحاتي بالرقم ١٧ في صف الملازمين. يظهر عنوان السنة الثانية في الجزء المصوّر المنشور ويقع سطر علي خارجه. يسبق التفريغ المؤرخ كشف قسمة ١٩٤٠ بنحو ٤٥ سنة من حيث تاريخ الوثيقة. وتبقى هوية الأب وسلسلة القرابة مع فرحات أو فرحاتية وبلبل بحاجة إلى قيد مستقل.",
+      "relatedFamily": "family-141",
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "الاسم من تفريغ واحد لوثيقة عثمانية، والجزء المصوّر يعرض أسماء من صفوف أخرى. نحتاج إلى صورة السطر ثم قيد يصرح باسم الأب والقرابة لمعرفة صلته بفرحاتية والطحان أو بفرحات وبلبل.",
+        "witnesses": [
+          {
+            "source": "tall-school-ottoman-1895-mf-ibt-46-66",
+            "type": "excerpt",
+            "locator": "MF.İBT.46/66، صف الملازمين، الاسم ١٧"
+          },
+          {
+            "source": "tall-school-1895-published-fragment",
+            "type": "contextual",
+            "locator": "صورة جزئية من صفوف الكشف، لا يظهر فيها السطر"
+          },
+          {
+            "source": "commons-1940",
+            "type": "contextual",
+            "locator": "كشف الطحان وذكر فرحاتية في ١٩٤٠"
+          }
+        ]
+      },
+      "refs": [
+        "tall-school-ottoman-1895-mf-ibt-46-66",
+        "tall-school-1895-published-fragment",
+        "commons-1940"
       ]
     }
   ],
