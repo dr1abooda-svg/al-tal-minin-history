@@ -8210,12 +8210,13 @@
         "zahle-1841-arboit-archival-notes",
         "zahle-1841-bishop-letter-abc-146",
         "zahle-1841-gaceta-de-madrid",
-        "missionary-herald-zahle-bishop-extract"
+        "missionary-herald-zahle-bishop-extract",
+        "vanves-rpo-eastern-mission-archives"
       ],
       "assessment": {
         "grade": "unresolved",
         "question": "farhat-family-records",
-        "gap": "المراسلة البريطانية والمقتطف المطبوع عن أسقف زحلة لا يسمّيان الحاج علي. تبقى صور أوراق بيروت ومخطوط المرفق واسم الأب مطلوبة. وتحتاج صلته بفرحات التل أو بلبل أو فرحاتية إلى مستند يصرح بالقرابة.",
+        "gap": "المراسلة البريطانية والمقتطف المطبوع عن أسقف زحلة لا يسمّيان الحاج علي. تبقى صور أوراق بيروت ومخطوط المرفق واسم الأب مطلوبة. وتحتاج صلته بفرحات التل أو بلبل أو فرحاتية إلى مستند يصرح بالقرابة. يعيّن دليل فانف الرصيد RPO للبعثات بعد ١٨١٤. لم يتعين رقم رسالة بلانشيه.",
         "witnesses": [
           {
             "source": "farhat-zahle-ali-1841",
@@ -8251,6 +8252,11 @@
             "source": "missionary-herald-zahle-bishop-extract",
             "type": "contextual",
             "locator": "المجلد ٣٨، ص ٢٠٠، مقتطف الأسقف في العمودين"
+          },
+          {
+            "source": "vanves-rpo-eastern-mission-archives",
+            "type": "contextual",
+            "locator": "ص ١٨، قسم البعثات، RPO"
           }
         ]
       }
@@ -8484,6 +8490,52 @@
             "source": "assafir-jdeita-farhat-council-2004",
             "type": "text",
             "locator": "فقرة انتخاب رئيس بلدية جديتا ونائبه"
+          }
+        ]
+      }
+    },
+    {
+      "id": "farhat-melhem-brothers-bayt-shama",
+      "section": "branches",
+      "text": "توافق نعي الدكتور أحمد ملحم فرحات ونعي علي ملحم فرحات على صلة الأخوة في بيت شاما، ويظهر كمال في الإعلانين.",
+      "refs": [
+        "akhbar-2245-ahmad-melhem-farhat",
+        "khoolood-ali-melhem-farhat-2016"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "question": "farhat-family-records",
+        "gap": "توافق مصدرين عائليين على الصلة القريبة. يظل اسم الجد والربط بمخاتير بيت شاما أو بفرحات التل قيد التحقيق.",
+        "witnesses": [
+          {
+            "source": "akhbar-2245-ahmad-melhem-farhat",
+            "type": "text",
+            "locator": "الأخبار، ع ٢٢٤٥، ص ٢٤، ذكر كمال بصفة شقيق أحمد"
+          },
+          {
+            "source": "khoolood-ali-melhem-farhat-2016",
+            "type": "text",
+            "locator": "قسم الأقارب، ذكر الدكتور أحمد وكمال بين أشقاء علي"
+          }
+        ]
+      }
+    },
+    {
+      "id": "farhat-jdita-two-names-1998",
+      "section": "places",
+      "text": "أوردت لوريان لوجور اسمَي علي فرحات وسامي فرحات في خبر مؤرخ عن جديتا سنة ١٩٩٨.",
+      "refs": [
+        "orient-le-jour-jdita-farhat-1998"
+      ],
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "يحتاج تعيين أي صلة بينهما، أو صلة باسم عدنان سامي، أو صلة بفرحات بيت شاما والتل، إلى الاسم الكامل وقيد نسب.",
+        "witnesses": [
+          {
+            "source": "orient-le-jour-jdita-farhat-1998",
+            "type": "text",
+            "locator": "١٨ آب ١٩٩٨، فقرة جديتا Jdita"
           }
         ]
       }
