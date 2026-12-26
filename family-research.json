@@ -8118,6 +8118,44 @@
           }
         ]
       }
+    },
+    {
+      "id": "farhat-beit-shama-ali-1813-1841",
+      "section": "places",
+      "text": "يظهر الحاج علي فرحات في رواية بناء كنيسة بيت شاما المنسوبة إلى كتاب الوفاء، ويظهر الاسم نفسه في خبرٍ عن بيت شاما سنة ١٨٤١. توافق تاريخ الكنيسة في جرد جامعة البلمند مع الرواية على سنة ١٨١٤ يفيد في تعيين المبنى وتاريخ البحث.",
+      "refs": [
+        "farhat-bayt-shama-manateq",
+        "farhat-zahle-ali-1841",
+        "farhat-al-wafa-catalogue",
+        "beit-shama-dormition-balamand"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "question": "farhat-family-records",
+        "gap": "بقي اسم أب الحاج علي وقرينة وصل الروايتين قيد التعيين. ويخص الجرد مبنى الكنيسة. ما زال ربط أي من الشاهدين بفرحات التل أو بفروع بلبل وفرحاتية بحاجة إلى مستند يحدد القرابة.",
+        "witnesses": [
+          {
+            "source": "farhat-bayt-shama-manateq",
+            "type": "excerpt",
+            "locator": "رواية بلال فرحات المنسوبة إلى كتاب الوفاء عن بناء الكنيسة"
+          },
+          {
+            "source": "farhat-zahle-ali-1841",
+            "type": "contextual",
+            "locator": "الجزء المتعلق بموقعة العريان، PDF ١٤٩"
+          },
+          {
+            "source": "farhat-al-wafa-catalogue",
+            "type": "contextual",
+            "locator": "بطاقة الطبعة الأولى، دار ابن هاني"
+          },
+          {
+            "source": "beit-shama-dormition-balamand",
+            "type": "contextual",
+            "locator": "تاريخ البناء ١٨١٤ في بطاقة الجرد"
+          }
+        ]
+      }
     }
   ],
   "family-163": [
