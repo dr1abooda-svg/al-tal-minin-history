@@ -8595,6 +8595,50 @@
           }
         ]
       }
+    },
+    {
+      "id": "farhat-zahle-1841-laurent-wood-corroboration",
+      "section": "places",
+      "text": "يذكر المعلوف الحاج علي فرحات من بيت شاما في أخبار زحلة سنة ١٨٤١. وتضيف ترجمة لوران ورسالتا وود المخطوطتان تواريخ وأماكن لمقارنة رواية المعركة.",
+      "refs": [
+        "farhat-zahle-ali-1841",
+        "laurent-tome-one-zahle-letter-1841",
+        "durham-wood-zahle-1841-folio-628v",
+        "durham-wood-zahle-1841-folio-635v",
+        "laurent-tome-one-zahle-diwan-1842"
+      ],
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "ورد اسم الحاج علي وبلدته في نص المعلوف وحده في هذه المقارنة. بقي شاهد اسمي معاصر، ووثيقة نسب أو إقامة تصل بين فروع البقاع والتل وبلبل وفرحاتية، مطلوبين.",
+        "witnesses": [
+          {
+            "source": "farhat-zahle-ali-1841",
+            "type": "text",
+            "locator": "مدينة زحلة، فصل موقعة العريان، فقرة الأسماء"
+          },
+          {
+            "source": "laurent-tome-one-zahle-letter-1841",
+            "type": "contextual",
+            "locator": "المجلد الأول، ص ٣٣٩، كتاب ١٦ تشرين الثاني ١٨٤١"
+          },
+          {
+            "source": "durham-wood-zahle-1841-folio-628v",
+            "type": "contextual",
+            "locator": "GRE/E693/628v، خبر التهديد في رسالة ٤ تشرين الثاني"
+          },
+          {
+            "source": "durham-wood-zahle-1841-folio-635v",
+            "type": "contextual",
+            "locator": "GRE/E693/635v، خبر هجومين على زحلة في رسالة ٢٦ تشرين الثاني"
+          },
+          {
+            "source": "laurent-tome-one-zahle-diwan-1842",
+            "type": "contextual",
+            "locator": "المجلد الأول، ص ٣٦٦، ذكر أعيان زحلة بصيغة جماعية"
+          }
+        ]
+      }
     }
   ],
   "family-163": [
