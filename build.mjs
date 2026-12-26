@@ -14,6 +14,7 @@ const places = JSON.parse(readFileSync(resolve(root, "places.json"), "utf8"));
 const events = JSON.parse(readFileSync(resolve(root, "events.json"), "utf8"));
 const entities = JSON.parse(readFileSync(resolve(root, "entities.json"), "utf8"));
 const documents = JSON.parse(readFileSync(resolve(root, "documents.json"), "utf8"));
+const documentsBySource = new Map(documents.map(document => [document.source, document]));
 const institutions = JSON.parse(readFileSync(resolve(root,"institutions.json"),"utf8"));
 const institutionPath = id=>"institution-"+id+".html";
 const comparisons = JSON.parse(readFileSync(resolve(root, "comparisons.json"), "utf8"));
@@ -39,6 +40,8 @@ const questionPath = id => `question-${id}.html`;
 const placePath = id => `place-${id}.html`;
 const entityPath = id => `profile-${id}.html`;
 const documentPath = id => `document-${id}.html`;
+const documentTitle = source => documentsBySource.get(source.id)?.title ?? source.title;
+const citedTitle = source => source.workTitle ?? source.title;
 const periodsById = new Map(periods.map(period => [period.id, period]));
 const sourcesById = new Map(sources.map(source => [source.id, source]));
 
@@ -278,6 +281,10 @@ function validateContent() {
   }
   assert.equal(new Set(documents.map(entry => entry.source)).size, documents.length, "Duplicate document");
   const documentIds = new Set(documents.map(entry => entry.source));
+  assert.equal(documentIds.size, documents.length, "Duplicate document source ID");
+  for (const source of sources) {
+    if (source.workTitle !== undefined) assert.ok(typeof source.workTitle === "string" && source.workTitle.trim(), source.id);
+  }
   for (const org of institutions) {
     for (const [key,group] of Object.entries({places,articles,people:entities,events})) {
       for (const ref of org[key]) assert.ok(group.some(e=>e.id===ref),org.id+" "+ref);
@@ -286,6 +293,7 @@ function validateContent() {
   }
   for (const document of documents) {
     assert.ok(sourcesById.has(document.source) && document.reading, document.source);
+    if (document.title !== undefined) assert.ok(typeof document.title === "string" && document.title.trim(), document.source);
     if (document.columns) assert.ok(document.rows?.every(row => row.length === document.columns.length), document.source);
     if (document.image) assert.ok(existsSync(resolve(root, document.image.path)), document.image.path);
   }
@@ -396,8 +404,8 @@ const orderedEvents = [...events].sort((a, b) => a.sort - b.sort || a.id.localeC
 
 function citationLine(source) {
   const edition = source.edition ? "، " + source.edition : "";
-  const original = source.original ? " " + source.relation + " «" + sourcesById.get(source.original).title + "»." : "";
-  return `${source.by}، «${source.title}»، ${source.year}${edition}، ${source.locator}.${original} ${source.url}`;
+  const original = source.original ? " " + source.relation + " «" + citedTitle(sourcesById.get(source.original)) + "»." : "";
+  return `${source.by}، «${citedTitle(source)}»، ${source.year}${edition}، ${source.locator}.${original} ${source.url}`;
 }
 
 function sourceRelations(source) {
@@ -481,7 +489,7 @@ page("memory.html", "ذاكرة المدينة", "خرائط وصور مرخّص
 
 function compareColumn(entry) {
   const source = sourcesById.get(entry.source);
-  return `<div class="compare-col"><h3><a href="${documentPath(source.id)}">${html(source.title)}</a></h3>
+  return `<div class="compare-col"><h3><a href="${documentPath(source.id)}">${html(documentTitle(source))}</a></h3>
     <p class="record-meta">${html(source.year)} · ${html(source.type)}</p>
     <p>${html(entry.finding)}</p><p class="record-meta">${html(source.locator)}</p>
     <p><a href="${sourcePath(source.id)}">بطاقة المصدر وحدود الشاهد</a></p></div>`;
@@ -512,7 +520,7 @@ for(const org of institutions){
       </aside>
       <article class="reading">
         <h2>من مكتبة الوثائق</h2>
-        <ul class="citations">${org.docs.map(id=>`<li><a href="${documentPath(id)}">${html(sourcesById.get(id).title)}</a> · ${html(sourcesById.get(id).year)}</li>`).join("")}</ul>
+        <ul class="citations">${org.docs.map(id=>`<li><a href="${documentPath(id)}">${html(documentTitle(sourcesById.get(id)))}</a> · ${html(sourcesById.get(id).year)}</li>`).join("")}</ul>
         <h2>على الخط الزمني</h2>
         <ul class="citations">${trail.map(e=>`<li><a href="explore.html#event-${e.id}">${html(e.date)} · ${html(e.title)}</a><p>${html(e.description)}</p></li>`).join("")}</ul>
         ${periods.filter(p=>linked.some(a=>a.period===p.id)).map(p=>`<section id="era-${p.id}"><h2>${html(p.name)}</h2>${list(linked.filter(a=>a.period===p.id),articlePath)}</section>`).join("")}
@@ -525,6 +533,7 @@ page("library.html", "مكتبة الوثائق", "الوثائق والخرائ
   <p><a class="primary-link" href="institutions.html">تصفّح مسارات المؤسسات</a></p>
   <section><div class="section-heading"><h2>الوثائق المتاحة</h2></div>
     ${list(documents.map(document => ({ ...sourcesById.get(document.source),
+      title: documentTitle(sourcesById.get(document.source)),
       type: `${document.collection} · ${document.access}`, summary: document.reading,
     })), documentPath)}
   </section>
@@ -541,9 +550,9 @@ page("library.html", "مكتبة الوثائق", "الوثائق والخرائ
 for (const document of documents) {
   const source = sourcesById.get(document.source);
   const related = comparisons.filter(comparison => [comparison.left.source, comparison.right.source].includes(source.id));
-  page(documentPath(source.id), source.title, document.reading, `
+  page(documentPath(source.id), documentTitle(source), document.reading, `
     <div class="breadcrumbs"><a href="library.html">مكتبة الوثائق</a><span>${html(document.collection)}</span></div>
-    ${heading(source.title, `${source.year} · ${document.access}`)}
+    ${heading(documentTitle(source), `${source.year} · ${document.access}`)}
     <article class="reading">
       ${institutionLinks("docs",source.id)}
       <h2>قراءة الشاهد</h2><p>${html(document.reading)}</p>
@@ -1064,7 +1073,7 @@ const searchRecords = [
   ...documents.map(entry => {
     const related = articles.filter(article => article.sections.some(section => section.refs.includes(entry.source)));
     const source = sourcesById.get(entry.source);
-    return { path: documentPath(entry.source), title: source.title, text: entry.reading, group: "الوثائق",
+    return { path: documentPath(entry.source), title: documentTitle(source), text: entry.reading, group: "الوثائق",
       periods: [...new Set(related.map(article => article.period))],
       places: places.filter(place => place.sources.includes(entry.source) || place.articles.some(id => related.some(article => article.id === id))).map(place => place.id),
       keywords: `${entry.collection} ${source.year} ${source.locator}` };
