@@ -8639,6 +8639,50 @@
           }
         ]
       }
+    },
+    {
+      "id": "jdeita-farhat-names-1924-1934",
+      "section": "places",
+      "text": "ذكرت صور الصحف فرحات محمد مصطفى فرحات وحسين علي فرحات من جديتا في ١٩٢٤ و١٩٢٥، وقاسم مصطفى فرحات في نتائج انتخابات البلدة المنشورة في ١٩٣٤.",
+      "refs": [
+        "hoda-jdeita-farhat-1924-12-24",
+        "mirat-jdeita-farhat-1925-01-07",
+        "mirat-jdeita-election-qasim-farhat-1934",
+        "hoda-jdeita-election-qasim-farhat-1934",
+        "lacourneuve-50cpcom-500-municipal-elections"
+      ],
+      "assessment": {
+        "grade": "single",
+        "question": "farhat-family-records",
+        "gap": "وردت الأخبار في صحيفتين لكل واقعة، ويحتمل النقل عن أصل إداري واحد لكل خبر. بقيت صلة الأسماء ببعضها وبفرحات التل وأُسر بلبل وفرحاتية بحاجة إلى قيود اسمية تحدد الأجيال.",
+        "witnesses": [
+          {
+            "source": "hoda-jdeita-farhat-1924-12-24",
+            "type": "text",
+            "locator": "٢٤ كانون الأول ١٩٢٤، ص ٥، خبر الدرك وتتمته"
+          },
+          {
+            "source": "mirat-jdeita-farhat-1925-01-07",
+            "type": "text",
+            "locator": "٧ كانون الثاني ١٩٢٥، ص ٧، فقرة حادثة في جديتا"
+          },
+          {
+            "source": "mirat-jdeita-election-qasim-farhat-1934",
+            "type": "text",
+            "locator": "٢٠ حزيران ١٩٣٤، ص ٦، سطر جديتا"
+          },
+          {
+            "source": "hoda-jdeita-election-qasim-farhat-1934",
+            "type": "text",
+            "locator": "٢٢ حزيران ١٩٣٤، ص ٤، نتيجة انتخاب البلديات"
+          },
+          {
+            "source": "lacourneuve-50cpcom-500-municipal-elections",
+            "type": "contextual",
+            "locator": "الحافظة 50CPCOM/500، موعد الانتخابات في لبنان"
+          }
+        ]
+      }
     }
   ],
   "family-163": [
