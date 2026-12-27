@@ -81,7 +81,7 @@
         }
       }
     }
-    status.textContent = allowed ? "القياس مسموح به." : "القياس غير مسموح به.";
+    status.textContent = allowed ? "قياس الزيارات عبر Google Analytics مفعّل." : "قياس الزيارات عبر Google Analytics معطّل.";
   }
 
   function choose(choice) {

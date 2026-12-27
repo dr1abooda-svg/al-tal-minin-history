@@ -23,7 +23,7 @@
   }
   const key="al-tal-minin:reading:v1", toggle=byId("save-file"),info=byId("saved-info"),saved=byId("saved");
   let ids=[],available=true;
-  const blocked="يتعذّر استخدام التخزين المحلي. يظلّ تصفّح الملفات متاحًا.";
+  const blocked="تعذّر حفظ المفضّلة في هذا المتصفّح. يمكنك متابعة قراءة الأرشيف.";
   function read(){
     try{
       const value=JSON.parse(localStorage.getItem(key)||"[]");
@@ -44,7 +44,7 @@
   }
   function render(){
     if(!info)return;
-    info.textContent=available?"محفوظة على هذا المتصفح فقط.":blocked;
+    info.textContent=available?"تُحفظ المفضّلة في هذا المتصفّح.":blocked;
     if(toggle){
       const on=ids.includes(toggle.dataset.save);
       toggle.parentElement.hidden=false;
@@ -58,12 +58,12 @@
     const list=byId("saved-items");
     list.replaceChildren();
     byId("saved-count").textContent="· "+ids.length.toLocaleString("ar-EG");
-    if(available && !ids.length)info.textContent="اختر «أضف إلى المفضّلة» من أيّ ملف لقراءته لاحقًا على هذا المتصفح.";
+    if(available && !ids.length)info.textContent="من صفحة الدراسة، اختر «أضف إلى المفضّلة» لتعود إليها من هذا المتصفّح.";
     for(const id of ids){
       const row=document.createElement("li");
       const link=document.querySelector('.period .record-title[href="article-'+id+'.html"]');
       if(link)row.append(link.cloneNode(true));
-      else row.textContent="هذا الملف غير متاح في الإصدار الحالي.";
+      else row.textContent="هذه الدراسة غير متاحة في الإصدار الحاليّ.";
       const remove=document.createElement("button");
       remove.className="map-event";
       remove.type="button";

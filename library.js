@@ -16,7 +16,7 @@
         node.hidden = Boolean(kind.value && node.dataset.type !== kind.value) || !words.every(w=>text.includes(w));
         if (!node.hidden) n++;
       }
-      document.getElementById("ref-count").textContent = n ? "عدد البطاقات · " + n.toLocaleString("ar-EG") : "لم تظهر مراجع. جرّب رقمًا أو اسمًا آخر.";
+      document.getElementById("ref-count").textContent = n ? "عدد البطاقات · " + n.toLocaleString("ar-EG") : "لم تظهر بطاقاتٌ مطابقة. جرّب رقمًا أو اسمًا آخر.";
     }
     input.oninput = kind.onchange = filter;
     document.getElementById("ref-clear").onclick=()=>{input.value=kind.value="";filter();input.focus()};
@@ -30,11 +30,11 @@
       const status = button.parentElement.querySelector(".copy-status");
       try {
         await navigator.clipboard.writeText(field.value);
-        status.textContent = "نُسخت الإحالة العلمية.";
+        status.textContent = "نُسخت الإحالة إلى الحافظة.";
       } catch {
         field.focus();
         field.select();
-        status.textContent = "حُدّد نص الإحالة. يمكنك نسخه من حقل النص.";
+        status.textContent = "حُدّد نصّ الإحالة لتنسخه من الحقل.";
       }
     });
   }

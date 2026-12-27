@@ -5,7 +5,7 @@
   function render(all=false) {
     for (const pair of list) pair.hidden=!all && pair.id!==select.value;
     toggle.setAttribute("aria-pressed",String(all));
-    toggle.textContent=all?"عرض المحددة":"عرض الكل";
+    toggle.textContent=all?"اعرض المقارنة المختارة":"اعرض جميع المقارنات";
   }
   function sync(){
     const active=list.find(p=>"#"+p.id===location.hash);

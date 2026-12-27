@@ -64,10 +64,10 @@
       button.setAttribute("aria-pressed", String(active));
       place.chip.classList.toggle("selected", active);
     }
-    status.textContent = count ? `عدد الأحداث ${fmt.format(count)}` : "لا توجد أحداث بهذه المرشّحات. جرّب توسيع المكان أو الفترة.";
+    status.textContent = count ? `عدد الأحداث ${fmt.format(count)}` : "لم تظهر أحداث بهذه المرشّحات. جرّب توسيع نطاق المكان أو الفترة.";
     setSelection();
     const choice = places.get(placeFilter.value);
-    byId("point-note").textContent = choice && !choice.point ? choice.name+" · لا تتوافر إحداثيات موثّقة. تُراجع بطاقة المكان." : "";
+    byId("point-note").textContent = choice && !choice.point ? choice.name+" · موضعٌ غير معيّن. اقرأ بطاقة المكان." : "";
     if (map) selectMapPlaces(choice ? [placeFilter.value] : []);
     if (focus) {
       placeFilter.focus({ preventScroll: true });
@@ -120,7 +120,7 @@
     }).addTo(map);
     tiles.on("tileerror", () => {
       mapStatus.hidden = false;
-      mapStatus.textContent = "تعذّر تحميل جزء من خريطة الأساس. يمكن اختيار علامات الأرشيف وقائمة الأماكن.";
+      mapStatus.textContent = "تعذّر تحميل جزء من خريطة الأساس. يمكنك اختيار موضع من قائمة الأماكن.";
     });
     for (const [id, place] of places) {
       if (!place.point) continue;

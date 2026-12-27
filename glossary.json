@@ -1,0 +1,2379 @@
+[
+  {
+    "id": "dhikr",
+    "lemma": "ذِكْر",
+    "category": "historical-writing",
+    "definition": "إيراد اسم أو خبر في سياق الكلام على موضوع أوسع.",
+    "usage": "يُستعمل «ذِكر» في عنوان قراءةٍ تعيّن موضع ورود اسم أو خبرٍ في مصدر. ومن أمثلته «ذِكر مَنِين» عند الإحالة إلى المادّة التي سمّى فيها ياقوت القرية.",
+    "links": [
+      {
+        "path": "document-yaqut-manin.html",
+        "relation": "editorial",
+        "locator": "عنوان قراءة الشاهد"
+      },
+      {
+        "path": "article-manin-in-yakut.html#section-1",
+        "relation": "related",
+        "locator": "وصف القرية عند ياقوت"
+      }
+    ]
+  },
+  {
+    "id": "date-of-publication",
+    "lemma": "تاريخ النشر",
+    "category": "historical-writing",
+    "definition": "زمن صدور الكتاب أو الخبر أو إتاحة المادّة في النسخة التي يُحال إليها.",
+    "usage": "يُذكر إلى جانب زمن الواقعة إذا افترقا. فنشرت مقابلة أبي جمال سنة ٢٠٢٥، وأوردت سنة ٢٠١٣ زمنًا لانتقاله.",
+    "links": [
+      {
+        "path": "article-craftsman-in-al-tal.html#section-2",
+        "relation": "editorial",
+        "locator": "زمن الانتقال وزمن الرواية"
+      },
+      {
+        "path": "source-sy24-craftsman.html",
+        "relation": "related",
+        "locator": "تاريخ المقابلة"
+      }
+    ]
+  },
+  {
+    "id": "qila",
+    "lemma": "قِيلَ",
+    "category": "evidence",
+    "definition": "صيغة يُحكى بها قول تَرِد به الرواية، وقد يقع القائل مبهمًا.",
+    "usage": "إذا ورَدَت في المصدر حُفظت دلالتها عند تلخيصه. ففي مادّة ياقوت يَرِد إلحاق مَنِين بأعمال دمشق على سبيل حكاية القول.",
+    "links": [
+      {
+        "path": "source-yaqut-manin.html",
+        "relation": "witness",
+        "locator": "مادّة مَنِين في «معجم البلدان»",
+        "form": "وقيل"
+      },
+      {
+        "path": "article-manin-in-yakut.html#section-1",
+        "relation": "editorial",
+        "locator": "القرية في جبل سنير"
+      }
+    ]
+  },
+  {
+    "id": "muqabala",
+    "lemma": "مُقابَلَة",
+    "category": "evidence",
+    "definition": "عرض نصّ أو قراءة على أصلها أو على نسخة أخرى وبيان ما يوافقها وما يخالفها.",
+    "usage": "يُسمّى ما قوبل صراحة، كالنقل بالنسخة المصوّرة أو إحدى النُّسخ الرقمية بالأخرى. وتقابلُ نسختين من كتاب واحد لا يثبت استقلال شهادتيهما.",
+    "links": [
+      {
+        "path": "source-yakut-vol5.html",
+        "relation": "editorial",
+        "locator": "ما أمكن التحقّق منه"
+      },
+      {
+        "path": "source-transfer-219.html",
+        "relation": "related",
+        "locator": "موضع الأصل المطلوب"
+      }
+    ]
+  },
+  {
+    "id": "nahiyah",
+    "lemma": "ناحِيَة",
+    "category": "administration",
+    "definition": "اسم لموضع أو جهة، ويرد في سجلات الإدارة اسمًا لوحدة تابعة ضمن تقسيم معيّن.",
+    "usage": "تُعيّن الناحية باسمها وعصرها ومركزها والجهة التي تتبعها، بحسب ما يصرّح به الشاهد. ويَذكر محمد كرد علي «تل منين» ودير سلمان ناحيتين في قضاء دومة.",
+    "links": [
+      {
+        "path": "source-khitat-three.html",
+        "relation": "witness",
+        "locator": "ج ٣، ص ٢٣٠، فقرة «دولة سورية»",
+        "form": "ناحيتان"
+      },
+      {
+        "path": "source-transfer-219.html",
+        "relation": "related",
+        "locator": "سطر زكي البرهاني في النقل الإلكتروني للقرار"
+      }
+    ]
+  },
+  {
+    "id": "qada",
+    "lemma": "قَضاء",
+    "category": "administration",
+    "definition": "وحدة في التقسيم الإداري في السياقات التي تستعمله بهذا المعنى.",
+    "usage": "يُذكر القضاء وما يعلوه وما يتبعه بحسب تقسيم زمنه. ففي «خطط الشام» تَرِد دومة في أقضية لواء دمشق. ويُفهم من سياق كتب القضاء والمحاكم متى يُراد باللفظ الحكم أو ولايته.",
+    "links": [
+      {
+        "path": "source-khitat-three.html",
+        "relation": "witness",
+        "locator": "ج ٣، ص ٢٣٠، تقسيم لواء دمشق",
+        "form": "قضاء دومة"
+      }
+    ]
+  },
+  {
+    "id": "kunya",
+    "lemma": "كُنْيَة",
+    "category": "biography",
+    "definition": "ما يُدعى به الشخص ممّا صُدّر في الغالب بأب أو أمّ.",
+    "usage": "تُذكر الكنية كما جاءت في الخبر. وقد تَرِد في شخص كنيتان، كما جاء في ترجمة مقرئ مَنِين، فيُنسب كلّ وجه إلى موضعه.",
+    "links": [
+      {
+        "path": "article-manin-in-yakut.html#section-chain",
+        "relation": "editorial",
+        "locator": "كنية المقرئ وطريق الخبر"
+      }
+    ]
+  },
+  {
+    "id": "nisbah",
+    "lemma": "نِسْبَة",
+    "category": "biography",
+    "definition": "وصف يُلحق بالاسم للدلالة على انتساب إلى بلد أو أب أو قوم أو صنعة، ويُعيّن مدلوله بالسياق.",
+    "usage": "تُقرأ نسبة «المنيني» إلى مَنِين في ترجمة مقرئها من اجتماع الاسم وضبطه ووصفه. واشتراك رجلين في رسم النسبة وحده لا يعيّن بينهما قرابة.",
+    "links": [
+      {
+        "path": "source-ansab.html",
+        "relation": "witness",
+        "form": "المنيني",
+        "locator": "ج ١١، ص ٥١١، نسبة المقرئ إلى مَنِين"
+      },
+      {
+        "path": "article-reader-manini.html#section-p1",
+        "relation": "related",
+        "locator": "التمييز بين النسبتين"
+      }
+    ]
+  },
+  {
+    "id": "amal",
+    "lemma": "أَعْمال",
+    "category": "geography",
+    "definition": "النواحي أو البلاد التابعة لمركز أو إقليم في اصطلاح كتب البلدان وسجلات بعض العصور.",
+    "usage": "إذا جاء اللفظ في مصدر قديم، يُنقل على اصطلاحه ويُشرح بحسب مقامه. ولا تُستنبط منه حدود وحدة إدارية حديثة بمجرد اللفظ.",
+    "links": [
+      {
+        "path": "source-yaqut-manin.html",
+        "relation": "witness",
+        "locator": "مادّة مَنِين، وصف القرية من أعمال الشام",
+        "form": "أعمال الشام"
+      }
+    ]
+  },
+  {
+    "id": "map-scale",
+    "lemma": "مَقياس الخَريطة",
+    "category": "geography",
+    "definition": "بيان العلاقة بين المسافة المرسومة على الخريطة والمسافة التي تمثّلها.",
+    "usage": "يُقرأ المقياس من اللوحة بعينها قبل المقارنة بين خرائط مختلفة. وتظهر في أسفل خريطة محيط دمشق المنشورة سنة ١٩١٩ مسطرة بالأميال البريطانية.",
+    "links": [
+      {
+        "path": "article-damascus-map-1919.html#section-read",
+        "relation": "editorial",
+        "locator": "قراءة الحافة الشمالية"
+      },
+      {
+        "path": "source-damascus-map-1919.html",
+        "relation": "related",
+        "locator": "اللوحة السادسة"
+      }
+    ]
+  },
+  {
+    "id": "uddah",
+    "lemma": "عُدَّة",
+    "category": "local-life",
+    "definition": "ما يعدّه صاحب الصنعة من آلات وأدوات يستعين بها على عمله.",
+    "usage": "يقال «عدّة الحرفي» في وصف ما يملكه من أدوات الصنعة. وإذا اقتصر الشاهد على وصف آلة بعينها سُمّيت تلك الآلة.",
+    "links": [
+      {
+        "path": "article-craftsman-in-al-tal.html#section-tools",
+        "relation": "editorial",
+        "locator": "العدّة وخشب الزان"
+      }
+    ]
+  },
+  {
+    "id": "mafroushat",
+    "lemma": "مَفروشات عَرَبيّة",
+    "category": "local-life",
+    "definition": "اسم استعملته المقابلة المنشورة مع أبي جمال للأثاث العربي الذي كان يجدّد كسوته في ورشته.",
+    "usage": "يُحفظ الاسم في وصف الصنعة بحسب سياق الشهادة. ويُفصل وصف ترميم القطعة عن صناعة أثاث جديد.",
+    "links": [
+      {
+        "path": "source-sy24-craftsman.html",
+        "relation": "witness",
+        "locator": "وصف العمل في مستهلّ المقابلة",
+        "form": "المفروشات العربية"
+      },
+      {
+        "path": "article-craftsman-in-al-tal.html#section-lead",
+        "relation": "editorial",
+        "locator": "تجديد المفروشات العربية"
+      }
+    ]
+  },
+  {
+    "id": "tam-verb",
+    "lemma": "تَمَّت مُراجَعة",
+    "category": "usage",
+    "definition": "صيغة صحيحة من حيث التركيب، يكثر ورودها بلا تسمية الفاعل أو تعيين وجه المراجعة.",
+    "usage": "يُختار الفعل المباشر عند تيسّره. فيقال «قوبل النصّ بصورته» عند حصول المقابلة، أو «عُوين النقل الإلكتروني» إذا وقف المحرّر على النقل وحده.",
+    "links": [
+      {
+        "path": "source-transfer-219.html",
+        "relation": "editorial",
+        "locator": "بيان ما عُوين من القرار"
+      }
+    ]
+  },
+  {
+    "id": "yuthbit",
+    "lemma": "يُثْبِت",
+    "category": "usage",
+    "definition": "فعل يدلّ في سياق التحقيق على قيام الدليل على الخبر المعيّن.",
+    "usage": "عند حكاية خبرٍ عن مصدر واحد يقال «يذكر» أو «يروي» بحسب المقام. وعند اتّفاق مصدرين في السنة واختلافهما في الشهر يُذكر موضع الاتّفاق والخلاف.",
+    "links": [
+      {
+        "path": "article-manin-in-yakut.html#section-variant",
+        "relation": "editorial",
+        "locator": "الخلاف في شهر الوفاة"
+      }
+    ]
+  },
+  {
+    "id": "manin",
+    "lemma": "مَنِين",
+    "category": "names",
+    "definition": "اسم قرية في جبل سنير في «معجم البلدان»، ولها مدخل مستقلّ في فهرس مواضع الأرشيف.",
+    "usage": "ضبط ياقوت الميم بالفتح والنون الأولى بالكسر. ويُحفظ رسم الاسم بحروفه في كلّ خريطة أو دليل عند حكاية الشاهد.",
+    "variants": [
+      {
+        "text": "منين",
+        "note": "الرسم بغير تشكيل"
+      },
+      {
+        "text": "Menin",
+        "note": "رسمها في خريطة محيط دمشق المنشورة سنة ١٩١٩ وفي النص الرقمي لدليل الطريق"
+      }
+    ],
+    "links": [
+      {
+        "path": "document-yaqut-manin.html",
+        "relation": "witness",
+        "locator": "مادّة مَنِين",
+        "form": "مَنِين"
+      },
+      {
+        "path": "article-damascus-map-1919.html#section-1",
+        "relation": "editorial",
+        "locator": "تسميات اللوحة المنشورة سنة ١٩١٩"
+      },
+      {
+        "path": "place-manin.html",
+        "relation": "related",
+        "locator": "بطاقة الموضع المعاصر"
+      }
+    ]
+  },
+  {
+    "id": "tall-manin",
+    "lemma": "تل منين",
+    "category": "names",
+    "definition": "صيغة مركّبة سمّى بها محمد كرد علي ناحيةً في قضاء دومة، ووردت كذلك في نقل إلكتروني لقرار إداري مؤرّخ سنة ١٩٥٠.",
+    "usage": "يُعيّن المراد بالصيغة في كلّ شاهد. وتُعامل الصيغ المدرجة في البحث على قدر ما تدلّ عليه الشواهد المؤرّخة.",
+    "links": [
+      {
+        "path": "source-khitat-three.html",
+        "relation": "witness",
+        "locator": "ج ٣، ص ٢٣٠، ذكر ناحيتي قضاء دومة",
+        "form": "تل منين"
+      },
+      {
+        "path": "source-transfer-219.html",
+        "relation": "witness",
+        "locator": "النقل الإلكتروني للقرار، وصورة الأصل قيد المقابلة",
+        "form": "تل منين"
+      },
+      {
+        "path": "place-al-tal.html",
+        "relation": "related",
+        "locator": "صلة اسم التلّ بالبحث"
+      }
+    ]
+  },
+  {
+    "id": "manini-reciter",
+    "lemma": "المَنِينيّ، المقرئ",
+    "category": "names",
+    "definition": "محمد بن رزق الله بن عبيد الله، مقرئ مَنِينَ وخطيبها في ترجمة الذهبي، وتوفّي سنة ٤٢٦ هـ بحسب أخبار وفاته.",
+    "usage": "تُفتح الميم في نسبته عند السمعاني. ويرد له عند ابن عساكر رسم آخر للاسم، جمعه المصنّف إلى هذه الترجمة بما قال إنّه رآه بخطّ المقرئ.",
+    "variants": [
+      {
+        "text": "محمد بن عبيد الله بن أحمد",
+        "note": "الاسم في صدر الترجمة ٦٧٠٤ من «تاريخ مدينة دمشق»"
+      }
+    ],
+    "links": [
+      {
+        "path": "source-ansab.html",
+        "relation": "witness",
+        "form": "المنيني",
+        "locator": "ج ١١، ص ٥١١، مادّة المنيني بفتح الميم"
+      },
+      {
+        "path": "source-dhahabi-minini.html",
+        "relation": "witness",
+        "form": "خطيب منين",
+        "locator": "ترجمة المنيني في «سير أعلام النبلاء»"
+      },
+      {
+        "path": "source-asakir-ubayd-minini.html",
+        "relation": "witness",
+        "form": "مُحَمَّد بن عُبَيْد اللّه بن أَحْمَد",
+        "locator": "ج ٥٤، ص ١٦٧، صدر الترجمة ٦٧٠٤"
+      },
+      {
+        "path": "article-reader-manini.html#section-other-medieval-readings",
+        "relation": "editorial",
+        "locator": "رسم الاسم في ترجمتَي ابن عساكر"
+      },
+      {
+        "path": "profile-muhammad-rizqallah-al-manini.html",
+        "relation": "related",
+        "locator": "بطاقة المقرئ في فهرس الأعلام"
+      },
+      {
+        "path": "question-manini-month.html",
+        "relation": "related",
+        "locator": "اختلاف روايات شهر الوفاة"
+      }
+    ]
+  },
+  {
+    "id": "manini-nisba",
+    "lemma": "المُنينيّ",
+    "category": "names",
+    "definition": "نسبة إلى مُنينة، اسم جدّة في ترجمة أحد أعيان نيسابور عند السمعاني.",
+    "usage": "تُضمّ الميم في هذه النسبة. ويبين ضبط الحرف الأوّل واسم المنتسب إليه اختلافها عن نسبة المقرئ إلى مَنِين.",
+    "links": [
+      {
+        "path": "source-ansab.html",
+        "relation": "related",
+        "locator": "بطاقة «الأنساب» وبيان اختلاف النسبتين"
+      },
+      {
+        "path": "article-reader-manini.html#section-p1",
+        "relation": "editorial",
+        "locator": "المَنِينيّ والمُنينيّ"
+      }
+    ]
+  },
+  {
+    "id": "sama",
+    "lemma": "سَماع",
+    "category": "biography",
+    "definition": "تلقّي الخبر أو الكتاب عن شيخ سماعًا، ويُراد بقيد السماع ما يُكتب لإثبات من شهد القراءة.",
+    "usage": "يُقال «ورد اسمه في قيد سماع» عند تعيين القيد. ويُعزى خبر القيد إلى ناقله حين لا يكون الأصل قد عُوين.",
+    "links": [
+      {
+        "path": "source-ibn-asakir.html",
+        "relation": "related",
+        "locator": "الترجمة ٦٣٤٥، ما حكاه المقرئ عن كتبه وسماعه"
+      },
+      {
+        "path": "source-asakir-ubayd-minini.html",
+        "relation": "related",
+        "locator": "الترجمة ٦٧٠٤، الجزء الذي احتجّ به ابن عساكر"
+      },
+      {
+        "path": "article-reader-manini.html#section-p2",
+        "relation": "editorial",
+        "locator": "سماع المقرئ واحتراق كتبه"
+      }
+    ]
+  },
+  {
+    "id": "qarinah",
+    "lemma": "قَرينَة",
+    "category": "evidence",
+    "definition": "أمارة تؤيّد وجهًا من وجوه فهم الخبر أو تعيين الأثر.",
+    "usage": "تُسمّى القرينة ويُذكر ما تُعين على ترجيحه. ففي وصف بورتر كان اتّساع الحجرات وافتقارها إلى تجاويف إيداع الجثامين من أمارات ترجيحه وظيفةً دينية.",
+    "links": [
+      {
+        "path": "article-ain-manin-antiquities.html#section-why",
+        "locator": "قرائن بورتر في ترجيح الوظيفة",
+        "relation": "editorial"
+      },
+      {
+        "path": "source-porter-1855.html",
+        "locator": "ج ١، ص ٣٢٧، وصف وظيفة المنشآت",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "tarjih",
+    "lemma": "تَرْجيح",
+    "category": "evidence",
+    "definition": "اختيار الوجه الذي تسنده القرائن الأقوى عند تعدّد أوجه القراءة أو التفسير.",
+    "usage": "يُذكر صاحب الترجيح ووجهه وما بقي قابلًا للمراجعة. يرجّح المصوّر في وصف المنظر العامّ جهة النظر، ويورد تعليقُه على الزخرفة وجه تأريخ المجمّع.",
+    "links": [
+      {
+        "path": "article-heiske-approach.html#section-p1",
+        "locator": "جهة النظر في وصف المصوّر",
+        "relation": "editorial"
+      },
+      {
+        "path": "article-heiske-approach.html#section-p3",
+        "locator": "وجه التأريخ المعماري",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "sahrig",
+    "lemma": "صِهْريج",
+    "category": "geography",
+    "definition": "مستودع تُجمع فيه المياه. وقد يكون مبنيًّا أو محفورًا في الصخر.",
+    "usage": "وصف بورتر صهريجًا منحوتًا في أعلى الجرف في مَنِين، مكسوًّا من داخله بطبقة ملاط. ويُميَّز وصف بنائه من تأريخه وتعيين مورد مائه.",
+    "links": [
+      {
+        "path": "source-porter-1855.html",
+        "locator": "ج ١، ص ٣٢٧، وصف الصهريج في أعلى الجرف",
+        "relation": "related"
+      },
+      {
+        "path": "article-ain-manin-antiquities.html#section-stone",
+        "locator": "الحجرتان والبناء والصهريج",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "riwaq",
+    "lemma": "رِواق",
+    "category": "geography",
+    "definition": "مساحة مسقوفة مفتوحة على ناحية، قد يحمل سقفها صفٌّ من الأعمدة، وترد أمام المداخل أو بمحاذاة ساحات الأبنية.",
+    "usage": "يُضبط موضع الرواق ونسبته إلى المبنى. وصف بورتر في مَنِين أثر رواق عند الحجرة، وذكر رواقًا بأربعة أعمدة أمام البناء المستقلّ.",
+    "links": [
+      {
+        "path": "source-porter-1855.html",
+        "locator": "ج ١، ص ٣٢٦–٣٢٧، الرواقان في الوصف",
+        "relation": "related"
+      },
+      {
+        "path": "source-halbun-site.html",
+        "locator": "المعبد ذو الرواق في مادة حلبون",
+        "relation": "witness",
+        "form": "الرواق"
+      }
+    ]
+  },
+  {
+    "id": "atab",
+    "lemma": "عَتَبُ البَاب",
+    "category": "geography",
+    "definition": "في وصف البناء، الحجر أو العنصر الممتدّ فوق فتحة الباب.",
+    "usage": "يُقال «عتب الباب العلويّ» عند إرادة الجزء الحامل فوق الفتحة وتمييزه من العتبة التي يُوطأ عليها في أسفل المدخل. من أمثلته تفصيل مدخل القاعة الصغيرة في صور هايسكة.",
+    "links": [
+      {
+        "path": "source-heiske-lintel.html",
+        "locator": "البطاقة رقم ٥٨٩١٨، وصف تفصيل العتب",
+        "relation": "related"
+      },
+      {
+        "path": "article-heiske-approach.html#section-p3",
+        "locator": "زخرفة المدخل وتأريخ المجمّع",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "madhbah",
+    "lemma": "مَذْبَح",
+    "category": "geography",
+    "definition": "موضع تُقدَّم عليه القرابين أو التقديمات في طقس دينيّ، ويرد في أوصاف العمارة واللُّقى الأثرية.",
+    "usage": "ذكر خبر موسم سنة ٢٠١٠ ثلاثة مذابح في إحدى قاعات مَنِين. ويُعزى تعيين وظيفتها إلى رئيس البعثة، وتبقى مطابقة موضع القاعة للصور بحاجة إلى مخطّط.",
+    "links": [
+      {
+        "path": "source-excavations-2010.html",
+        "locator": "موضع التصريح عن ثلاثة مذابح في القاعة",
+        "relation": "witness",
+        "form": "مذابح"
+      },
+      {
+        "path": "article-altar-hall.html#section-p1",
+        "locator": "قاعة الموسم والمعبد المجاور",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "naqd-taqdima",
+    "lemma": "نَقْشُ تَقْدِمَة",
+    "category": "evidence",
+    "definition": "كتابةٌ على أثر تُسجِّل تقديم شيء في سياق دينيّ. وقد تذكر المُقدِّم أو الجهة المُقدَّم لها أو تاريخ الفعل.",
+    "usage": "تُحفظ الصيغة المنشورة ويُذكر موضع الأثر. ومثال ذلك نصّ مذبح في حلبون تنسب الموسوعة فيه تقدمة إلى سيلاس وتذكر اسم الجهة المقدَّم لها.",
+    "links": [
+      {
+        "path": "source-halbun-site.html",
+        "locator": "مادة حلبون، النصّ المقروء على المذبح",
+        "relation": "related"
+      },
+      {
+        "path": "article-four-temples.html#section-p3",
+        "locator": "مثال النقش من حلبون",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "mukhattat-hafr",
+    "lemma": "مُخَطَّطُ الحَفْر",
+    "category": "evidence",
+    "definition": "رسمٌ يعيّن مواضع الأبنية والوحدات والحُفَر كما تُسجّل في عمل التنقيب.",
+    "usage": "يُرجع إلى المخطّط لمقابلة أوصاف الغرف والواجهات ومواضع اللّقى. فلا يتعيّن موضع قاعة المذابح من صورتين لقاعتين بمجرد تشابه الأوصاف.",
+    "links": [
+      {
+        "path": "article-altar-hall.html#section-p3",
+        "locator": "موضع قاعة المذابح من القاعتين المصوّرتين",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "ain-manin",
+    "lemma": "عَيْنُ مَنِين",
+    "category": "names",
+    "definition": "عين ماء عند سفح الجرف الذي وصفه بورتر، ويستعمل الاسم كذلك للبلدة المتّصلة بها في المراجع المعاصرة.",
+    "usage": "يُبيّن في كلّ استعمال هل المراد النبع أو البلدة أو موقع المنشآت قربها. ويصف بورتر العين ومجرى الماء، فيما تُعرّف بطاقات هايسكة موقع مجمّع المنشآت المنحوتة.",
+    "links": [
+      {
+        "path": "document-porter-1855.html",
+        "locator": "ج ١، ص ٣٢٦، وصف العين",
+        "relation": "related"
+      },
+      {
+        "path": "source-sha-ain-manin.html",
+        "locator": "عنوان بطاقة الدرج والمداخل وصيغته الأجنبية",
+        "relation": "witness",
+        "form": "(‘Ain) Manîn"
+      },
+      {
+        "path": "article-porter-tall-manin.html#section-2",
+        "locator": "العين والمنشآت المنحوتة",
+        "relation": "editorial"
+      },
+      {
+        "path": "place-manin.html",
+        "locator": "بطاقة موضع مَنِين",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "hellbun",
+    "lemma": "حَلْبون",
+    "category": "names",
+    "definition": "بلدة من القلمون، ويَرِد اسم واديها في وصف اتصال مجراه بوادي مَنِين أسفل معربا.",
+    "usage": "يرد في طبعة بورتر الرسم Helbôn، وفي دراسة الآثار صيغ أخرى. ويُحفظ الرسم الذي ورد به الاسم في كلّ شاهد.",
+    "links": [
+      {
+        "path": "source-porter-1855.html",
+        "locator": "ج ١، ص ٣٢٤، التقاء الواديين",
+        "relation": "witness",
+        "form": "Helbôn"
+      },
+      {
+        "path": "source-halbun-site.html",
+        "locator": "مادة حلبون في موسوعة الآثار",
+        "relation": "related"
+      },
+      {
+        "path": "article-porter-tall-manin.html#section-1",
+        "locator": "مسار معربا والتلّ وحلبون",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "mouchaa",
+    "lemma": "مَشاع",
+    "category": "administration",
+    "definition": "أرض تتعلّق بها حصص مشتركة قبل تعيين نصيب كلّ صاحب حقّ في قطعة مفرَزة. وتنوّعت أوضاع أراضي المشاع في الوثائق باختلاف الموضع والعرف والتسجيل.",
+    "usage": "يرد في المطبوع العربي «الأراضي المشاع»، ويَرِد Moucha في عنوان قرار سنة ١٩٢٦. ويُعيَّن في قراءة القيد وجه الاشتراك وطريق الانتفاع والسند إن وُجد.",
+    "links": [
+      {
+        "path": "source-syrian-mouchaa-law-june-1933.html",
+        "locator": "عنوان قانون التعديل، ص ١٦٣",
+        "relation": "witness",
+        "form": "الاراضي المشاع"
+      },
+      {
+        "path": "source-nantes-order-171-mouchaa-1926.html",
+        "locator": "عنوان القرار الفرنسي، اللقطة ٦٤",
+        "relation": "witness",
+        "form": "MOUCHA"
+      },
+      {
+        "path": "article-tall-commons-division-1926-and-1933.html#section-order-171",
+        "locator": "قسمة أصحاب الشيوع",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "ifraz",
+    "lemma": "إِفْرازُ المَشاع",
+    "category": "administration",
+    "definition": "قسمة الأرض الشائعة بتعيين قطعة أو قطع في مقابل الحصص التي أُثبتت لأصحاب الحقوق.",
+    "usage": "يَرِد «مشروع الإفراز» في قانون التعديل سنة ١٩٣٣، وتُعيَّن مرحلة الوثيقة عند الاستشهاد بكشفٍ أو مخطّط أو محضر.",
+    "links": [
+      {
+        "path": "source-syrian-mouchaa-law-june-1933.html",
+        "locator": "المادة الأولى، ص ١٦٣",
+        "relation": "witness",
+        "form": "مشروع الافراز"
+      },
+      {
+        "path": "article-tall-commons-division-1926-and-1933.html#section-amendment-1933",
+        "locator": "إحالة المحاضر إلى المساحة",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "tajmil-land",
+    "lemma": "تَجْميلُ الأَراضي",
+    "category": "administration",
+    "definition": "في مطبوعات المساحة في هذه الحقبة، إعادة جمع القطع المتفرّقة وتنظيمها تيسيرًا للانتفاع بها.",
+    "usage": "يذكر قانون سنة ١٩٣٣ «مشروع تجميل عام» عند الإفراط في تجزئة الأرض. ويُعيّن النصّ الذي استُعمل فيه اللفظ، فقد تتّصل العملية بالإفراز أو تَرِد في أحكام أخرى للتحسين العقاري.",
+    "links": [
+      {
+        "path": "source-syrian-mouchaa-law-june-1933.html",
+        "locator": "المادة الثانية، ص ١٦٤",
+        "relation": "witness",
+        "form": "مشروع تجميل عام"
+      },
+      {
+        "path": "source-nantes-order-37lr-land-improvement-1934.html",
+        "locator": "المادة الأولى من قرار التحسين، اللقطة ٢٠",
+        "relation": "related"
+      },
+      {
+        "path": "article-tall-commons-land-files-and-37lr-1934.html#section-date-and-scope",
+        "locator": "إعادة التجميع وتعادل القيم",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "tahdid-wa-tahrir",
+    "lemma": "تَحْديدٌ وتَحْرير",
+    "category": "administration",
+    "definition": "في العمل العقاري، ضبط حدود العقارات وتدوين أوصافها وما يُثبت أو يُدّعى من حقوق تتعلّق بها.",
+    "usage": "تَرِد «محاضر التحديد والتحرير» ضمن أوراق القرية التي يحيلها نصّ سنة ١٩٣٣ إلى إدارة المساحة. ويُبيّن عند الاستشهاد رقم المحضر وموضعه من مراحل المعاملة.",
+    "links": [
+      {
+        "path": "source-syrian-mouchaa-law-june-1933.html",
+        "locator": "المادة الأولى، ص ١٦٣",
+        "relation": "witness",
+        "form": "محاضر التحديد والتحرير"
+      },
+      {
+        "path": "article-tall-commons-division-1926-and-1933.html#section-amendment-1933",
+        "locator": "إحالة محاضر التحديد والتحرير",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "qayd-nufus",
+    "lemma": "قَيْدُ النُّفوس",
+    "category": "administration",
+    "definition": "ما تكتبه دائرة النفوس في سجلّها عن شخص أو واقعة من وقائع الأحوال المدنية.",
+    "usage": "تُذكر حقول القيد بحسب نظامه والبلد الذي وُضع فيه، فيُضبط محلّ الولادة والإقامة إذا أفرد السجلّ كلًّا منهما. ومن أمثلة فصل الحقلين المادّة الثالثة من قانون سنة ١٩٢٣.",
+    "links": [
+      {
+        "path": "source-syria-federation-civil-registration-176-1923.html",
+        "locator": "المادة الثالثة، ص ٥–٦",
+        "relation": "related"
+      },
+      {
+        "path": "article-farhat-civil-registers-and-corrections-1923-1931.html#section-roster-1923",
+        "locator": "بيانات الوالدين والولادة والإقامة",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "waqiat-register",
+    "lemma": "سِجِلُّ الوُقوعات",
+    "category": "administration",
+    "definition": "دفتر قيد الوقائع التي تُثبتها دائرة النفوس. ويُفهم نوع الوقوعات من عنوان السجلّ وتقسيمه في كلّ مجموعة.",
+    "usage": "يذكر نظام النفوس سنة ١٩٣١ تسجيل الولادة والزواج والوفاة وإلحاق وقائع الطلاق بسجلّات الزواج. ويُعيّن عند التوثيق وجه القيد ورقمه ونسخة السجلّ التي عُوينت.",
+    "links": [
+      {
+        "path": "source-syria-civil-registration-3633-1931.html",
+        "locator": "الفصل الثاني، المواد ٥–٨، ص ١٠٠–١٠١",
+        "relation": "witness",
+        "form": "سجلات الوقوعات"
+      },
+      {
+        "path": "article-farhat-civil-registers-and-corrections-1923-1931.html#section-copies-1931",
+        "locator": "نسختا سجلّ الوقوعات",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "tadhkira-counterfoil",
+    "lemma": "أَرُومَةُ التَّذْكِرَة",
+    "category": "administration",
+    "definition": "الجزء الباقي في الدفتر لدى الجهة التي أصدرت تذكرة الهوية.",
+    "usage": "ذكرت تعليمات سنة ١٩٣١ تأشير تذكرة الهوية عند التصريح بنقل المسكن وإبلاغ من أصدرها ليؤشّر على الأرومة. وتُعيّن الوثيقة التي عُوينت عند الاستشهاد بتغيير الإقامة.",
+    "links": [
+      {
+        "path": "source-syria-civil-registration-circular-6576.html",
+        "locator": "باب السكن والإقامة، ص ١٣٥",
+        "relation": "witness",
+        "form": "الارومة"
+      },
+      {
+        "path": "article-farhat-civil-registers-and-corrections-1923-1931.html#section-census-and-mobility",
+        "locator": "التصريح بالمسكن والوجود يوم التعداد",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "mahall-iqama-mukhtar",
+    "lemma": "مَحَلُّ الإِقامَةِ المُخْتار",
+    "category": "administration",
+    "definition": "عنوان يختاره صاحب الشأن لتبليغه في المعاملة، ويقيد في محضر التحديد ضمن البيانات التي نصّت عليها المادة ١٦ المعدّلة سنة ١٩٣٢.",
+    "usage": "يُشار إلى العنوان بصفته محلّ التبليغ. ويُستدلّ على محلّ الولادة أو القدوم بقيد يعيّنه صراحةً.",
+    "links": [
+      {
+        "path": "source-mashhour-amended-survey-text-1945.html",
+        "locator": "ص ٢٣، المادة ١٦",
+        "relation": "witness",
+        "form": "محل الاقامة المختار"
+      },
+      {
+        "path": "article-farhat-inheritance-and-land-documents.html#section-owner-and-predecessor",
+        "locator": "أسماء أصحاب الحقوق وأسباب انتقالها",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "hujjat-wiratha",
+    "lemma": "حُجَّةُ الوِراثَة",
+    "category": "evidence",
+    "definition": "سند قضائي يُثبت الوراثة، ويُرجع إليه لتعيين من تسمّيهم الحجّة من الورثة.",
+    "usage": "يذكر قرار ٢٠ نيسان ١٩٣٢ الحجّة أو شهادة الإرث في سياق الأمر بقسمة العقار. وإذا جُمعت أسماء الورثة في القيد تحت اسم المورّث، طُلِب السند المسمّي لهم.",
+    "links": [
+      {
+        "path": "source-mashhour-inheritance-survey-1945.html",
+        "locator": "ص ٣٨، المادة ٣٦",
+        "relation": "witness",
+        "form": "حجج الوراثة"
+      },
+      {
+        "path": "article-farhat-inheritance-and-land-documents.html#section-inheritance-record",
+        "locator": "القسمة الإرثية وإثبات أسماء الورثة",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "sahifat-al-aqar",
+    "lemma": "صَحِيفَةُ العَقار",
+    "category": "administration",
+    "definition": "صفحة العقار في دفتر الملكيّة، يُعرّف فيها العقار بالمنطقة والرقم وتُقيّد حقوقه.",
+    "usage": "يُراعى عند الإحالة إلى النموذج السوري تعيين رقم الصحيفة ورقم القطعة على حدة، وذكر رقم المخطّط أو المعاملة عند وروده.",
+    "links": [
+      {
+        "path": "source-nantes-order-189-syrian-title-folio-model.html",
+        "locator": "النموذج الأوّل، اللقطة ٧٠",
+        "relation": "witness",
+        "form": "N° d'ordre du feuillet"
+      },
+      {
+        "path": "article-tall-cadastral-records-1926-1932.html#section-syria-forms",
+        "locator": "صحيفة العقار وقيد المعاملة في السجلّ اليومي",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "al-sijill-al-yawmi",
+    "lemma": "السِّجِلُّ اليَوْمِيّ",
+    "category": "administration",
+    "definition": "دفتر تُقيّد فيه معاملات التسجيل العقاري. وتدلّ الإحالة إليه في صحيفة العقار على رقم المعاملة.",
+    "usage": "يُستعان برقم المعاملة مع رقم الدفتر والصحيفة في تعقّب سند القيد. ويُعزى ترتيب الحقول إلى نموذج السجلّ الذي عُوين وتاريخه.",
+    "links": [
+      {
+        "path": "source-nantes-order-189-land-journal-model.html",
+        "locator": "النموذج الثاني، اللقطة ٧٥",
+        "relation": "witness",
+        "form": "REGISTRE JOURNAL"
+      },
+      {
+        "path": "source-nantes-order-189-syrian-title-folio-model.html",
+        "locator": "النموذج الأوّل، اللقطة ٧١",
+        "relation": "witness",
+        "form": "N° au registre journal"
+      },
+      {
+        "path": "article-tall-cadastral-records-1926-1932.html#section-syria-forms",
+        "locator": "صحيفة العقار وقيد المعاملة في السجلّ اليومي",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "mahdar-taslim",
+    "lemma": "مَحْضَرُ التَّسْلِيم",
+    "category": "evidence",
+    "definition": "بيان الأوراق التي سُلّمت عند إحالة ملفّات التحديد إلى القاضي وفق المادة ١٨ المعدّلة سنة ١٩٣٢.",
+    "usage": "يُستدلّ من لائحته على المرفقات المسلّمة في تلك المعاملة، ويُحقّق موضع حفظ كلّ مرفق على حدة.",
+    "links": [
+      {
+        "path": "source-nantes-order-44lr-property-record-and-owner-index.html",
+        "locator": "اللقطة ١٥، المادة ١٨",
+        "relation": "related"
+      },
+      {
+        "path": "article-tall-cadastral-records-1926-1932.html#section-survey-papers",
+        "locator": "محضر العقار وجدول التحرير وبيان تسليم الأوراق",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "ikhtitam-muwaqqat",
+    "lemma": "الاخْتِتامُ المُؤَقَّت",
+    "category": "administration",
+    "definition": "مرحلة في نظام التحديد المعدّل سنة ١٩٣٢ يُحرّر فيها محضر اختتام الأعمال ويُعلّق في قلم المحكمة، ويبدأ من تعليقه ميعاد الاعتراض.",
+    "usage": "يُعيّن في التأريخ أهو تاريخ محضر الاختتام المؤقّت أم إعلان الاختتام النهائي أم أمر القاضي بتصديق محضر العقار.",
+    "links": [
+      {
+        "path": "source-nantes-order-44lr-opening-and-closing-notices.html",
+        "locator": "اللقطات ١٥–١٦ و١٨–١٩، المواد ١٩–٢٠ و٢٢",
+        "relation": "related"
+      },
+      {
+        "path": "article-tall-cadastral-records-1926-1932.html#section-opening-and-closure",
+        "locator": "إعلان الافتتاح والاختتام وتصديق محضر العقار",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "hanut-rural-estate",
+    "lemma": "حَانُوت",
+    "category": "geography",
+    "definition": "لفظ يرد في بعض حجج ريف دمشق في القرن التاسع عشر بمعنى ضيعة زراعيّة واسعة، قد تشتمل على مزارع وبساتين وما يقوم عليها من مرافق.",
+    "usage": "تُعيّن دلالة اللفظ من موضوع القيد وما صُرّح به من مكوّنات الحانوت. وفي إحالة حجّتَي البقاع قرأه رايلي بهذا المعنى الريفيّ.",
+    "links": [
+      {
+        "path": "source-reilly-damascus-312-bekaa-inheritance-1828.html",
+        "locator": "ص ٢١٢، ذكر حصص الحانوتين",
+        "relation": "witness",
+        "form": "ḥānūt-s"
+      },
+      {
+        "path": "source-reilly-properties-around-damascus-mill-registers.html",
+        "locator": "ص ١٠٢، وصف الأملاك الزراعية",
+        "relation": "related"
+      },
+      {
+        "path": "article-farhat-bekaa-inheritance-in-damascus-courts.html#section-bekaa-deeds",
+        "locator": "بيع حصص موروثة في حانوتين بقاعيين",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "waqf-mutawalli",
+    "lemma": "مُتَوَلِّي الوَقْف",
+    "category": "administration",
+    "definition": "مَن يُعهَد إليه بالنظر في شؤون الوقف وإدارة منافعه. وتُقرأ حدود عمله على ما يورده شرط الوقف أو حجّة المعاملة.",
+    "usage": "يُعيّن مع اسم المتولّي اسم الوقف وصفة المتولّي في المعاملة. وفي إحالة طواحين مَنِين يرد متولٍّ استأجر للوقف ومتولٍّ أجر عنه.",
+    "links": [
+      {
+        "path": "source-reilly-manin-312-and-marj-mill-cases.html",
+        "locator": "ص ١٤–١٥، إحالة الحجّة ١٦١",
+        "relation": "related"
+      },
+      {
+        "path": "article-tall-manin-mills-in-damascus-court-references.html#section-manin-1828",
+        "locator": "إجارة عشر طواحين على نهر مَنِين سنة ١٨٢٨",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "ijara",
+    "lemma": "إِجارَة",
+    "category": "administration",
+    "definition": "عقد يُمكّن المستأجر من الانتفاع بشيء أو عمل لقاء عوض. ويُقرأ محلّ الانتفاع ومدّته وأجره من ألفاظ العقد.",
+    "usage": "في إحالة طواحين مَنِين يُعزى وصف العقد إلى الباحث إلى حين مقابلة حجّة الإجارة وقراءة شروطها وأعيانها.",
+    "links": [
+      {
+        "path": "source-reilly-manin-312-and-marj-mill-cases.html",
+        "locator": "الحاشيتان ٣٦ و٥٧",
+        "relation": "related"
+      },
+      {
+        "path": "article-tall-manin-mills-in-damascus-court-references.html#section-manin-1828",
+        "locator": "إجارة عشر طواحين على نهر مَنِين سنة ١٨٢٨",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "archive-reference-code",
+    "lemma": "رَقْمُ الحِفْظ",
+    "category": "evidence",
+    "definition": "مُعرِّف تُثبته الجهة الحافظة لتمييز مادّة أو مجموعة في فهرسها وطلبها.",
+    "usage": "يُذكر اسم الجهة ورقم الحفظ. ويُلحق به رقم الورقة أو الحجّة حين يعيّن الفهرس حافظةً أو سجلًّا مجموعًا.",
+    "links": [
+      {
+        "path": "source-lacourneuve-damascus-98ccc-7-1890-1894.html",
+        "locator": "بطاقة 98CCC/7",
+        "relation": "witness",
+        "form": "Cote de commande"
+      },
+      {
+        "path": "source-bnf-duraffourd-cadastre-notice-8-sg-mel-5808.html",
+        "locator": "ريشيليو، 8-SG MEL-5808",
+        "relation": "related"
+      },
+      {
+        "path": "article-damascus-court-registers-current-access.html#section-commons-map-and-file",
+        "locator": "كراسة المساحة وحافظة نزاع التلّ ومعرونة",
+        "relation": "editorial"
+      },
+      {
+        "path": "article-fath-manuscripts.html#section-p2",
+        "locator": "رقما حفظ نسختَي راغب باشا",
+        "relation": "editorial"
+      },
+      {
+        "path": "article-damascus-isam-registers-five-ten-sixtythree.html#section-record-five",
+        "relation": "editorial",
+        "locator": "رقمُ حفظ السجلّ الخامس في إسام"
+      }
+    ]
+  },
+  {
+    "id": "qassam-askari",
+    "lemma": "القَسَّامُ العَسْكَرِيّ",
+    "category": "administration",
+    "definition": "من يتولّى حصر التركات وقسمتها وتقييد ما يتّصل بها من حسابات في نطاق القسمة العسكريّة. وشمل هذا النطاق، في السجلّ العاشر لدمشق، أهل وظائف الدولة المدنيّة والعسكريّة.",
+    "usage": "يُذكر اسم جهة القسمة والمحكمة أو السلسلة عند طلب الوثيقة. وتُراعى دلالة الصفة في كلّ سجلّ وزمنه.",
+    "links": [
+      {
+        "path": "source-ifpo-qassam-register-10-scope.html",
+        "locator": "الفصل الأوّل، الفقرات ١–٤",
+        "relation": "witness",
+        "form": "qassām ‘askarī"
+      },
+      {
+        "path": "article-tall-manin-damascus-register-ten-inventories.html#section-dates-and-coverage",
+        "locator": "مدّة سجلّ القسمة وأنواع قيوده",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "mukhallafat",
+    "lemma": "مُخَلَّفات",
+    "category": "administration",
+    "definition": "ما خلّفه المتوفّى من أعيان وأموال وحقوق. ويطلق اللفظ في فهرسة بعض سجلات دمشق على وثائق حصرها وجردها.",
+    "usage": "تُذكر وثيقة الحصر مع اسم المتوفّى ورقم ترتيبها. وعند ورود حساب وصاية لاحق يُعيّن رقمه وتاريخه في الإحالة.",
+    "links": [
+      {
+        "path": "source-ifpo-qassam-register-10-scope.html",
+        "locator": "الفصل الأوّل، الفقرة ٤",
+        "relation": "witness",
+        "form": "muḫallafāt"
+      },
+      {
+        "path": "article-tall-manin-damascus-register-ten-inventories.html#section-inventory-60",
+        "locator": "ذكر مَنِين في حصر تركة عثمان آغا سنة ١٦٨٠",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "hisab-wisaya",
+    "lemma": "حِسابُ الوِصايَة",
+    "category": "evidence",
+    "definition": "بيان يُظهر ما تولّى الوصيّ قبضه أو إنفاقه من حقوق من هم تحت وصايته.",
+    "usage": "يُقابل بحصر التركة المعنيّ وباسم الوصيّ وتاريخ الحساب. وفي تركة عثمان آغا ترد وثيقتا حساب في التاريخ نفسه، إحداهما تتناول إيرادات الزعامة.",
+    "links": [
+      {
+        "path": "source-ifpo-qassam-register-10-scope.html",
+        "locator": "الفصل الأوّل، الفقرات ٤١–٥٢",
+        "relation": "witness",
+        "form": "muḥāsaba"
+      },
+      {
+        "path": "source-ifpo-register-10-uthman-manin-1680.html",
+        "locator": "الفصل السابع، الفقرتان ٢٢ و٢٤",
+        "relation": "related"
+      },
+      {
+        "path": "article-tall-manin-damascus-register-ten-inventories.html#section-inventory-60",
+        "locator": "ذكر مَنِين في حصر تركة عثمان آغا سنة ١٦٨٠",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "kunnash",
+    "lemma": "كُنّاش",
+    "category": "evidence",
+    "definition": "دفتر تُجمع فيه ملاحظات صاحبه وأخباره أو موادّه المتفرّقة. وقد يُتداول جزء منه في طبعة منتخبة من المخطوط.",
+    "usage": "عند الاستشهاد بخبر في كنّاش تُعيّن صفحة الطبعة أو ورقة المخطوط، ويُراجع تاريخ المدخل ونسبته إذا ظهر اختلاف في النقل.",
+    "links": [
+      {
+        "path": "source-munajjid-mahasini-cairo-adab-677.html",
+        "locator": "ص ٣٢٩، ترجمة المحاسنيّ",
+        "relation": "witness",
+        "form": "كنّاش"
+      },
+      {
+        "path": "article-tall-manin-damascus-register-ten-inventories.html#section-mahasini-note",
+        "locator": "تاريخ النزهة المنسوبة إلى كنّاش المحاسنيّ",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "qirat-share",
+    "lemma": "قِيراط",
+    "category": "administration",
+    "definition": "جزء يُعبّر به عن الحصّة في مال أو عقار. ويرد مقام أربعة وعشرين قيراطًا في أمثلة من التركات والأراضي في سجلات دمشق.",
+    "usage": "يُذكر المقام بحسب نصّ الوثيقة. وفي قراءة حصّة صفية خاتون وردت ثلاثة قراريط من فدّان دون تحويلها إلى مساحة.",
+    "links": [
+      {
+        "path": "source-ifpo-qassam-register-10-scope.html",
+        "locator": "الفصل الأوّل، الفقرة ٢٠، قسمة تركة",
+        "relation": "witness",
+        "form": "qīrāṭ"
+      },
+      {
+        "path": "source-ifpo-register-10-bekaa-estates.html",
+        "locator": "الفصل السادس، الفقرة ١، حصّة صفية",
+        "relation": "related"
+      },
+      {
+        "path": "article-farhat-bekaa-succession-register-ten.html#section-barr-ilyas-104",
+        "locator": "حصة صفية خاتون الموروثة في برّ إلياس",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "faddan-agrarian-term",
+    "lemma": "فَدّان",
+    "category": "geography",
+    "definition": "لفظ يرد في سجلات الزراعة لعدّ أرض الفلاحة أو تقديرها. وتُعرف مساحته أو دلالته في المعاملة من اصطلاح الموضع والزمن.",
+    "usage": "يُحفظ العدد بالفدّان عند قراءة القيد. ويُطلب شاهدٌ من نظام القياس أو عرف الموضع لتعيين مقداره. ففي حصرٍ من برّ إلياس يرد الفدّان عند بيان الحصّة الموروثة.",
+    "links": [
+      {
+        "path": "source-ifpo-register-10-bekaa-estates.html",
+        "locator": "الفصل السادس، الفقرة ١، حصّة في فدّان",
+        "relation": "witness",
+        "form": "faddān"
+      },
+      {
+        "path": "article-farhat-bekaa-succession-register-ten.html#section-barr-ilyas-104",
+        "locator": "حصة صفية خاتون الموروثة في برّ إلياس",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "archive-series",
+    "lemma": "سِلْسِلَةٌ أَرْشِيفِيَّة",
+    "category": "evidence",
+    "definition": "مجموعة منتظمة من الوحدات الأرشيفية تربطها جهة إنتاج أو وظيفة أو نظام ترتيب. ويدلّ اسم السلسلة على موضع السجلّ في الفهرس.",
+    "usage": "يُقرأ رقم السجلّ مقرونًا بالسلسلة والمحكمة حين يضمّ الأرشيف سجلاتٍ متعدّدة تتكرّر فيها الأرقام.",
+    "links": [
+      {
+        "path": "source-alzoabi-damascus-archive-series-and-microfilms.html",
+        "locator": "ص ٨١، جدول أنواع السجلّات",
+        "relation": "related"
+      },
+      {
+        "path": "source-alzoabi-aleppo-firmans-colophons.html",
+        "locator": "ص ١٨٩، الصور ١٨٤–١٨٦",
+        "relation": "related"
+      },
+      {
+        "path": "article-damascus-microfilm-and-tall-commons-search.html#section-matching-series-and-date",
+        "locator": "السلسلة والسجلّ والورقة في إحالة الحجّة",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "scan-number",
+    "lemma": "رَقْمُ اللَّقْطَة",
+    "category": "evidence",
+    "definition": "رقم الصورة في تسلسل المصوَّر أو الشريط. ويُذكر مع رقم صفحة المطبوع أو ورقة المخطوط عند اختلافهما.",
+    "usage": "في ملحق الزعبي توافق اللقطة ٤٦٨ من الملفّ الصفحة المطبوعة ١٨٩. وتحمل تلك الصفحة ثلاث لوحات، لكلّ واحدة منها رقم في الملحق.",
+    "links": [
+      {
+        "path": "source-alzoabi-aleppo-firmans-colophons.html",
+        "locator": "اللقطة ٤٦٨، الصفحة المطبوعة ١٨٩",
+        "relation": "related"
+      },
+      {
+        "path": "article-damascus-microfilm-and-tall-commons-search.html#section-matching-series-and-date",
+        "locator": "السلسلة والسجلّ والورقة في إحالة الحجّة",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "al-radayim",
+    "lemma": "الرضايم",
+    "category": "names",
+    "definition": "اسم موضع من أراضي التلّ، يَرِد في رواية قسمة المشاع وفي وصف محلّيّ لمواضع الأرض.",
+    "usage": "يُحفظ رسم الاسم كما ورد في النقل. وتُطلب خريطة التحديد أو محضر العقار لتعيين حدوده وصلته بالأوراق التي قد تسمّيه.",
+    "links": [
+      {
+        "path": "source-commons-1940.html",
+        "locator": "قسم أحمد النعيمي وغيره من أقسام القسمة",
+        "relation": "witness",
+        "form": "الرضايم"
+      },
+      {
+        "path": "source-tall-local-places-radaim-and-maarouna.html",
+        "locator": "فقرة مواضع الأرض",
+        "relation": "witness",
+        "form": "الرضايم"
+      },
+      {
+        "path": "article-damascus-microfilm-and-tall-commons-search.html#section-state-archives-and-local-names",
+        "locator": "وثائق الدولة وموضع الرضايم في البحث عن المشاع",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "rub-tall-shares",
+    "lemma": "رُبْع",
+    "category": "local-life",
+    "definition": "اسم يُطلق في رواية قسمة التلّ المنشورة على قسم من الأرض المشاع جُمع له أصحاب حصص. وتُفصّل الرواية أربعةً وعشرين قسمًا.",
+    "usage": "يُستعمل اللفظ بهذا المعنى في خبر قسمة التلّ. ويُذكر اسم المجموعة وإجماليّ حصصها من الكشف المنقول. وإذا ورد «الرُّبع» في بلدٍ آخر، يُطلب ما يعيّن مدلوله في قيد ذلك البلد.",
+    "links": [
+      {
+        "path": "source-commons-1940.html",
+        "locator": "المقدّمة، وصف تقسيم الأرض",
+        "relation": "witness",
+        "form": "ربعا"
+      },
+      {
+        "path": "article-counting-shares.html#section-p2",
+        "locator": "الحصّة ونصف الحصّة في حساب القسمة",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "mulazimin-school",
+    "lemma": "المُلازِمُون",
+    "category": "administration",
+    "definition": "اسم فئة في تفريغ كشف امتحانات ابتدائيّة التلّ للبنين للسنة الدراسيّة ١٨٩٤–١٨٩٥. ويشرح الناشر وصفها بالمستمعين والاحتياط.",
+    "usage": "يُحفظ عنوان الصفّ مع رقم ترتيب الطالب في التفريغ، ويُرجع إلى صورة الورقة لضبط اللفظ العثمانيّ وأسماء أصحاب الأسطر.",
+    "links": [
+      {
+        "path": "source-tall-school-ottoman-1895-mf-ibt-46-66.html",
+        "locator": "عنوان الفئة والاسم رقم ١٧",
+        "relation": "witness",
+        "form": "صف الملازمين"
+      },
+      {
+        "path": "family-200.html#claim-tall-farhati-school-1895",
+        "locator": "موضع الفرحاتي في صفحة فرحاتية",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "lawha-topografiyya",
+    "lemma": "لَوْحَة طُبوغرافيّة",
+    "category": "geography",
+    "definition": "خريطة لرقعةٍ معيّنة تُمثّل معالم سطحها وعمرانها وطرقها ومياهها. وقد تُنظّم اللوحات في سلسلة، فيُخصَّص لكلّ رقعة رقمٌ يُعرف به موضعها من السلسلة.",
+    "usage": "يُذكر عنوان اللوحة ورقمها ومقياسها وتاريخ طبعها إذا عُرف. ويُعزى تاريخ الرسم أو الإنشاء إلى ما يعيّنه الهامش أو الفهرس.",
+    "links": [
+      {
+        "path": "article-tall-commons-damas-nord-map-editions.html#section-sheet-three-versions",
+        "locator": "تواريخ لوحة شمال دمشق في أربعة فهارس",
+        "relation": "editorial"
+      },
+      {
+        "path": "source-awm-damas-nord-1943-topographic-sheet.html",
+        "locator": "قيد مجموعة أستراليا، LIB100042390",
+        "relation": "witness",
+        "form": "Levant topographical map series"
+      },
+      {
+        "path": "document-ube-damas-nord-1937-topographic-sheet.html",
+        "locator": "مقابلة قيود اللوحة في الفهارس",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "hujja-shariyya",
+    "lemma": "حُجَّةٌ شَرْعِيَّة",
+    "category": "evidence",
+    "definition": "وثيقة تحرّرها المحكمة الشرعيّة لإثبات معاملةٍ كبيع أو وكالة. وترد نصوص الحجج في سجلات المحاكم.",
+    "usage": "تُعيّن الحجّة باسم المحكمة ورقم السجلّ والورقة أو الصفحة ورقم الوثيقة متى ورد. وإذا اختلف تاريخها في الجدول عن المدة الواردة في الفهرس، يُذكر كلٌّ منهما بمصدره وتُقابل صورة القيد.",
+    "links": [
+      {
+        "path": "source-obeid-damascus-court-register-dates.html",
+        "locator": "ص ٥٢٩، خانة نوع القيود في صفّ السجلّ ٥",
+        "relation": "witness",
+        "form": "حجج"
+      },
+      {
+        "path": "article-douma-court-photo-and-tall-deed-identifiers.html#section-table-variations",
+        "locator": "تاريخا معاملتَي دوما ومدّتا السجلّين السادس والسابع",
+        "relation": "editorial"
+      },
+      {
+        "path": "document-khalil-douma-court-register-facsimile.html",
+        "locator": "مقابلة الصورة والجدول وقائمة السجلّات",
+        "relation": "related"
+      }
+    ]
+  },
+  {
+    "id": "tashabuh-al-asma",
+    "lemma": "تَشَابُهُ الأَسْمَاءِ",
+    "category": "evidence",
+    "definition": "اتّفاق اسمين في الرسم أو تقاربهما بحيث يحتاج تعيين الشخص في كلّ خبر إلى قرينة أخرى.",
+    "usage": "يُحفظ الاسم بحسب رسمه في مصدره، وتُقابل معه أسماء الوالدين والموطن والتاريخ. وقد يتكرّر الاسم الثلاثيّ في خبرين ويبقى اتّحاد صاحبهما قيد التحقيق.",
+    "links": [
+      {
+        "path": "source-bayan-khalil-muhammad-farhat-cleveland-1924.html",
+        "locator": "ص ٧، توقيع الرسالة من كليفلاند",
+        "relation": "witness",
+        "form": "خليل محمد فرحات"
+      },
+      {
+        "path": "source-bayan-khalil-muhammad-farhat-lifta-1925.html",
+        "locator": "ص ٤، مدخل قائمة التبرّعات وموضع لفتا",
+        "relation": "witness",
+        "form": "خليل محمد فرحات"
+      },
+      {
+        "path": "article-farhat-jubb-jannine-branch-and-damascus.html#section-press-namesakes",
+        "locator": "اسم خليل محمّد فرحات في كليفلاند ولفتا في «البيان»",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "khana-salname",
+    "lemma": "خَانَة",
+    "category": "administration",
+    "definition": "وحدة لعدّ البيوت أو الأسر في بعض الجداول العثمانيّة. ويُعيّن مدلولها بحسب نوع الدفتر والمفتاح الوارد فيه.",
+    "usage": "في جدول سنة ١٢٨٨ هـ يرد عدد الخانات أسفل اسم القرية. يُحفظ العدد بوحدته، ويُنسب أيّ تقدير للسكان إلى مصدره وطريقة حسابه.",
+    "links": [
+      {
+        "path": "source-salname-1288-qalamoun-village-totals.html",
+        "locator": "ص ١٤٠، سطر إجمال قرى جبل القلمون",
+        "relation": "witness",
+        "form": "عدد خانه"
+      },
+      {
+        "path": "article-tall-manin-maarouna-salname-1288.html#section-heading-and-households",
+        "locator": "المسافة إلى مركز القضاء وعدد الخانات وإجمال الناحية",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "salnama",
+    "lemma": "سَالْنَامَة",
+    "category": "administration",
+    "definition": "كتاب سنويّ صدر في العهد العثمانيّ للتعريف بأحوال الدولة أو إحدى ولاياتها أو مصالحها، ويضمّ بيانات تختلف بحسب الجهة والسنة.",
+    "usage": "تُذكر مع الإحالة إلى سالنامة الولاية سنة الإصدار والدفعة والصفحة، ويُبيّن اسم الجدول ووحدة الأعداد الواردة فيه.",
+    "links": [
+      {
+        "path": "source-salname-1288-village-cell-key.html",
+        "locator": "الدفعة الثالثة، ص ١٢٨، مفتاح جدول القرى",
+        "relation": "related"
+      },
+      {
+        "path": "article-tall-manin-maarouna-salname-1288.html#section-four-villages",
+        "locator": "مواضع القرى الأربع في جدول ناحية جبل القلمون",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "maqsam-land-division",
+    "lemma": "مَقْسَم",
+    "category": "administration",
+    "definition": "جزءٌ من عقار أو من جملة عقارات يُعيَّن في مخطّط القسمة. وقد يُربط نصيب صاحب الحقّ فيه بحصص سبق قيدها في محاضر التحديد.",
+    "usage": "في وثائق القسمة العقاريّة يُذكر رقم المقسم بحسب المخطّط وأرقام محاضر الحصص بحسب القيد. ومن أمثلته قضيّة قسمة في دمشق. ويُقرأ لفظ «المقسم» في جداول التنظيم والسقي بحسب وظيفة الجدول.",
+    "links": [
+      {
+        "path": "source-hanbali-case-1072-shares-and-plan.html",
+        "locator": "ص ٤٥٩، موضع تعيين المقسم في تفريغ القضية ١٠٧٢",
+        "relation": "witness",
+        "form": "بالمقسم"
+      },
+      {
+        "path": "article-damascus-1934-division-plans-and-heir-proofs.html#section-shared-parcels-1072",
+        "locator": "المقاسم الثلاثة ومحاضر حصصها في القضية ١٠٧٢",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "madbata-ikhtiyariyya",
+    "lemma": "مَضْبَطَة",
+    "category": "evidence",
+    "definition": "وثيقة تُثبت ما قرّرته أو شهدت به هيئةٌ أو جهةٌ مختصّة. ويُعيّن وجه دلالتها بما ورد فيها وبصفة الجهة المصدرة.",
+    "usage": "تُذكر الجهة والتاريخ والموضع الذي حُفظت فيه المضبطة. وفي تفريغ حصر إرث من سجلّ الأسطواني أُشير إلى إيداع مضبطة الهيئة الاختياريّة بقلم المحكمة وإثبات حاشية النفوس عليها.",
+    "links": [
+      {
+        "path": "source-hanbali-case-1201-civil-register-annotation.html",
+        "locator": "ص ٥٩٨، ذكر المضبطة في متن حصر الإرث",
+        "relation": "witness",
+        "form": "المضبطة"
+      },
+      {
+        "path": "article-damascus-1934-division-plans-and-heir-proofs.html#section-kinship-1201",
+        "locator": "مضبطة هيئة الصالحية وحاشية النفوس في حصر الإرث",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "khuula",
+    "lemma": "خُؤُولَة",
+    "category": "names",
+    "definition": "قرابة من جهة الأمّ، ويُراد بها هنا صلة الرجل بولد أخته.",
+    "usage": "يُذكر اسم الخال ومن نُسبت إليه الخؤولة، ويُعيّن ما تسمّيه الرواية أو الوثيقة من الأمّ والفرع.",
+    "links": [
+      {
+        "path": "source-taleb-khalil-farhat-nasser-marriage-sultan-yacoub.html",
+        "locator": "الفصل الخامس، موضع تسمية صلة مصطفى بخليل",
+        "relation": "witness",
+        "form": "ابن شقيقته"
+      },
+      {
+        "path": "article-farhat-jubb-jannine-nasser-marriage-and-registers.html#section-maternal-line-nasser",
+        "locator": "خؤولة خليل فرحات لمصطفى ناصر في رواية أحمد طالب",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "sijill-al-muhajirin",
+    "lemma": "سِجِلُّ المُهاجِرِينَ",
+    "category": "administration",
+    "definition": "دفتر خُصّص لقيد فئات من المهاجرين في سياق الإحصاء، وتُعيّن القواعد الناظمة للإحصاء من تُدرج بياناتهم فيه.",
+    "usage": "في مرسوم إحصاء لبنان سنة ١٩٣٢ تُراجع شروط قيد المهاجر في صحيفة عائلته أو في السجلّ الخاصّ. ويُطلب القيد من الدائرة بحسب بيانات الأسرة وتاريخ الهجرة.",
+    "links": [
+      {
+        "path": "source-lebanon-census-8837-family-and-emigrant-registers.html",
+        "locator": "المادّة ١٥، موضع ذكر الدفتر الخاصّ",
+        "relation": "witness",
+        "form": "سجل المهاجرين الخاص"
+      },
+      {
+        "path": "article-farhat-jubb-jannine-nasser-marriage-and-registers.html#section-resident-emigrant-registers",
+        "locator": "دفاتر المقيمين والمهاجرين وصحائف العائلات في إحصاء سنة ١٩٣٢",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "harna",
+    "lemma": "حرنة",
+    "category": "names",
+    "definition": "موضع يَرِد بين معربا والتلّ في دليل بيديكر لسنة ١٨٧٦، وتذكره نشرة مديرية الإحصاء لسنة ١٩٥٢ في ناحية التلّ بقضاء دوما.",
+    "usage": "تُكتب «حرنة» في نصّ الأرشيف. ويُحفظ رسم Herneh في دليل الطريق ورسم «حرنه» في الخبر الذي ورد به، وتُذكر الجهة الشرقيّة متى عيّنها الشاهد.",
+    "variants": [
+      {
+        "text": "Herneh",
+        "note": "في طبعة بيديكر سنة ١٨٧٦، ص ٤٩٣"
+      },
+      {
+        "text": "حرنه",
+        "note": "في خبر سانا عن مبادرة كفو"
+      }
+    ],
+    "links": [
+      {
+        "path": "source-baedeker-1876-route-thirty.html",
+        "locator": "ص ٤٩٣، أوّل فقرة الفرع الشماليّ من معربا",
+        "relation": "witness",
+        "form": "Herneh"
+      },
+      {
+        "path": "source-syria-admin-1952.html",
+        "locator": "ص ١٠، الموضع ٤ في ناحية التلّ",
+        "relation": "witness",
+        "form": "حرنة"
+      },
+      {
+        "path": "article-harna-road.html#section-harna-admin-name",
+        "locator": "حرنة في ناحية التلّ بحسب نشرة سنة ١٩٥٢",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "al-derej",
+    "lemma": "الدريج",
+    "category": "names",
+    "definition": "اسم قرية يذكرها دليل بيديكر في طريق مَنِين إلى حلبون، ويذكر وادي الدريج في المسار نفسه. وتورد النشرة الإداريّة سنة ١٩٥٢ القرية في ناحية التلّ.",
+    "usage": "يُعيّن المراد من الاسم بحسب موضعه من وصف الطريق أو جدول القرى. ويُذكر العدد الوارد في التعداد عند الكلام على سكان القرية.",
+    "variants": [
+      {
+        "text": "Derêj",
+        "note": "في طبعة بيديكر سنة ١٨٧٦، ص ٤٩٣"
+      },
+      {
+        "text": "Deréjy",
+        "note": "في نقل الفقرة الإلكترونيّ"
+      }
+    ],
+    "links": [
+      {
+        "path": "source-baedeker-1876-route-thirty.html",
+        "locator": "ص ٤٩٣، الفقرة التي تبدأ بوصف الخروج من عين مَنِين",
+        "relation": "witness",
+        "form": "Derêj"
+      },
+      {
+        "path": "article-derej-valley.html#section-p2",
+        "locator": "رسم اسم قرية الدريج في المطبوع والنقل الإلكترونيّ",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "mukhtar",
+    "lemma": "مُخْتَار",
+    "category": "administration",
+    "definition": "صاحب عملٍ إداريّ محلّي في قرية أو حيّ. وتُعْرف طريقة تولّيه ومهمّاته من وثائق الإدارة في الموضع والزمن المعنيّين.",
+    "usage": "يُذكر اسم المختار والبلدة والزمن عند التوثيق. وإذا ورد الاسم في خبر انتخاب، يُعيّن الإعلان وتاريخه بحسب الشاهد.",
+    "links": [
+      {
+        "path": "source-farhat-bayt-shama-annahar-1998.html",
+        "locator": "ص ١٠، سطر نتيجة بيت شاما",
+        "relation": "witness",
+        "form": "مختار"
+      },
+      {
+        "path": "article-farhat-bekaa-newspapers-jubb-jannine-bayt-shama.html#section-bayt-shama-mukhtar",
+        "locator": "محمّد مخيبر فرحات في إعلان نتيجة المخترة في بيت شاما",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "bunuwwa",
+    "lemma": "بُنُوَّة",
+    "category": "names",
+    "definition": "صلة الابن أو الابنة بأحد والديه، ويُعيَّن طرفاها بحسب الاسم والصفة في الشاهد.",
+    "usage": "يُثبت التصريح بالبنوّة لصاحبه وينسب إلى قيده. وفي خبر تشييع حامد فرحات تَرِد صفة الابن مع اسم الطبيب محمّد.",
+    "links": [
+      {
+        "path": "source-farhat-jubb-jannine-assafir-1996.html",
+        "locator": "فقرة أسماء المتحدّثين في التشييع",
+        "relation": "witness",
+        "form": "ابن الفقيد"
+      },
+      {
+        "path": "article-farhat-bekaa-newspapers-jubb-jannine-bayt-shama.html#section-jubb-jannine-funeral",
+        "locator": "تشييع حامد فرحات والتصريح ببنوّة محمّد له",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "shakhis-masahi",
+    "lemma": "شَاخِصُ مَسَاحَة",
+    "category": "geography",
+    "definition": "علامةٌ مادّية تُثبَّت في الأرض لتدلّ على نقطة يُرجَع إليها في أعمال المساحة، أو على موضع من الحدّ العقاري.",
+    "usage": "يُبيّن نوع الشاخص بحسب عمله، كشواخص التثليث وشواخص التحديد. وقد يُحصي سجلّ المخزون الشواخص بحسب مواقع العمل، ويُعرف موضع نصب الواحد منها من القيد أو المخطّط.",
+    "variants": [
+      {
+        "text": "شواخص",
+        "note": "جمع شاخص، ويُذكر نوعه إذا عُرف."
+      },
+      {
+        "text": "bornes",
+        "note": "اللفظ الفرنسي الوارد في جرد إدارة المساحة."
+      }
+    ],
+    "links": [
+      {
+        "path": "source-duraffourd-damascus-marker-register-397.html",
+        "relation": "witness",
+        "locator": "عنوان سلسلة سجلات المخزون، جرد نانت، ص ٣٣",
+        "form": "bornes"
+      },
+      {
+        "path": "article-tall-commons-1938-cadastre-and-survey-inventories.html#section-damascus-marker-stock-ledger",
+        "relation": "editorial",
+        "locator": "شواخص دائرة دمشق واتفاقات المساحة"
+      }
+    ]
+  },
+  {
+    "id": "musaghghar-filmi",
+    "lemma": "مُصَغَّرٌ فِيلْمِيّ",
+    "category": "evidence",
+    "definition": "صورةٌ مصغّرة تُسجَّل على فيلم لحفظ صفحات الوثيقة وإتاحة قراءتها بالتكبير.",
+    "usage": "في الإحالة إليه يُعيَّن رقم اللفافة ورقم اللقطة عند معرفتهما، ويُثبت رقم السجلّ والورقة كما في الأصل.",
+    "variants": [
+      {
+        "text": "ميكروفيلم",
+        "note": "الاسم المعرب الوارد مع «مصغّرات فيلمية» في وصف قسم التصوير."
+      }
+    ],
+    "links": [
+      {
+        "path": "source-alwatan-damascus-state-documents-and-photography-2019.html",
+        "relation": "witness",
+        "locator": "البند ٧ في تعديد أقسام المركز، قسم التصوير",
+        "form": "مصغرات فيلمية (ميكروفيلم)"
+      },
+      {
+        "path": "article-damascus-archives-copying-and-gazette-branch.html#section-state-gazette-and-photographic-fonds",
+        "relation": "editorial",
+        "locator": "فهارس الجريدة الرسمية ومصوّرات الوثائق"
+      }
+    ]
+  },
+  {
+    "id": "qayd-al-nufus",
+    "lemma": "قَيْدُ النُّفُوسِ",
+    "category": "administration",
+    "definition": "بيانٌ مسجَّل في دفتر الأحوال الشخصيّة يتعلّق بشخص أو أسرة، وتختلف حقوله بحسب زمن وضع السجلّ ونظامه.",
+    "usage": "يُذكر عند الإحالة إليه اسم الدائرة ورقم السجلّ والصفحة أو رقم القيد بحسب ما يظهر في الأصل. ويُحفظ لفظ «رقم السجلّ» إذا ورد في المصدر، لأنّه يدلّ على رقم الدفتر بحسب اصطلاحه.",
+    "links": [
+      {
+        "path": "source-taleb-jubb-jannine-registers-26-and-68.html",
+        "relation": "witness",
+        "locator": "صدر البطاقات العائلية في تراجم أحمد طالب",
+        "form": "رقم السجل"
+      },
+      {
+        "path": "article-farhat-jubb-jannine-rio-and-immigration-records.html#section-jubb-two-family-registers",
+        "relation": "editorial",
+        "locator": "السجلّان ٢٦ و٦٨ في تراجم أحمد طالب"
+      }
+    ]
+  },
+  {
+    "id": "qaima-rukkab",
+    "lemma": "قَائِمَةُ رُكَّابٍ",
+    "category": "evidence",
+    "definition": "كشفٌ بأسماء ركّاب وسيلة نقل في رحلة معيّنة. وقد تشتمل قائمة السفينة على ميناء الركوب وبلد الإقامة والجنسية والعمر إلى جانب الاسم.",
+    "usage": "يُذكر اسم السفينة وميناء الوصول وتاريخه ورقم السطر، وتُقرأ بيانات الشخص في أعمدتها قبل مقابلتها بقيد الاستقبال بعد النزول.",
+    "variants": [
+      {
+        "text": "Lista Geral de Passageiros",
+        "note": "عنوان قائمة ركّاب زيلانديا بالبرتغالية."
+      }
+    ],
+    "links": [
+      {
+        "path": "source-santos-zeelandia-passengers-1916.html",
+        "relation": "witness",
+        "locator": "ص ٢، العنوان المطبوع في صدر قائمة زيلانديا",
+        "form": "Lista Geral de Passageiros"
+      },
+      {
+        "path": "article-farhat-jubb-jannine-rio-and-immigration-records.html#section-nayle-1916-santos",
+        "relation": "editorial",
+        "locator": "قيد Nayle Farhat في دار المهاجرين وقائمة زيلانديا"
+      },
+      {
+        "path": "article-farhat-argentina-provence-1905-passengers.html#section-four-passengers-provence",
+        "relation": "editorial",
+        "locator": "أسماءُ فرحات في فهرس ركّاب بروفانس"
+      }
+    ]
+  },
+  {
+    "id": "ziraa-baliyya",
+    "lemma": "زِرَاعَةٌ بَعْلِيَّة",
+    "category": "geography",
+    "definition": "زراعة تعتمد على مياه المطر ورطوبة التربة في سقي المحصول.",
+    "usage": "يُبيّن موضعها عند وصف أرض البلدة. ويميّز وصف التلّ المنقول عن المعجم الجغرافي بين زرع السفوح البعليّ وزرعٍ يُسقى من النهر والآبار.",
+    "links": [
+      {
+        "path": "source-geo-tal.html",
+        "relation": "witness",
+        "locator": "النقل عن المعجم، في وصف سفوح التلّ شمال شرقيّ المدينة",
+        "form": "الزراعة البعلية"
+      },
+      {
+        "path": "article-farming-tal.html#section-p3",
+        "relation": "editorial",
+        "locator": "الزرع البعليّ وبساتين الزيتون"
+      }
+    ]
+  },
+  {
+    "id": "maqsam-tanzimi",
+    "lemma": "مَقْسَمٌ تَنْظِيمِيّ",
+    "category": "administration",
+    "definition": "قطعة أرض يُعيّنها مخطّط التنظيم برقم وحدود، وتُضبط مساحتها في جداول المقاسم.",
+    "usage": "تُضبط مساحة المقسم من جدوله في مخطّط المدينة. ويُراجع ما اقتُطع للمرافق والمشيدات العامّة عند مقابلة مجموع مساحات المقاسم بمساحة التوسعة المعلنة.",
+    "links": [
+      {
+        "path": "source-allocation.html",
+        "relation": "witness",
+        "locator": "فقرة مساحة التوسعة وعدد المقاسم بعد الاقتطاع",
+        "form": "٣٠٨١ مقسماً تنظيمياً"
+      },
+      {
+        "path": "article-urban-plan.html#section-p2",
+        "relation": "editorial",
+        "locator": "مساحة التوسعة والمقاسم بعد الاقتطاع"
+      }
+    ]
+  },
+  {
+    "id": "mintaqat-dakhkh",
+    "lemma": "مِنْطَقَةُ ضَخٍّ",
+    "category": "geography",
+    "definition": "جهةٌ في شبكة المياه تُذكر باسمٍ يميّزها في برنامج الضخّ. وقد تُعرف باسم حارة أو معلم قريب.",
+    "usage": "يُثبت الاسم كما يظهر في البرنامج، ويُقرن بالحالة وتاريخ تحديثها عند نقل خبر منها. وتُستمدّ حدود الجهة من مخطّط الشبكة.",
+    "links": [
+      {
+        "path": "source-water-board.html",
+        "relation": "witness",
+        "locator": "أسماء صفوف برنامج الضخّ، ومنها جامع حرنة الكبير",
+        "form": "جامع حرنة الكبير"
+      },
+      {
+        "path": "article-water-districts.html#section-p1",
+        "relation": "editorial",
+        "locator": "أسماء المواضع والمعالم في برنامج الضخّ"
+      }
+    ]
+  },
+  {
+    "id": "wahdat-nafadh-dawiyya",
+    "lemma": "وَحْدَةُ نَفَاذٍ ضَوْئِيَّة",
+    "category": "administration",
+    "definition": "جهازٌ يتّصل بشبكة الألياف الضوئيّة ليتيح تشغيل خدمات الاتصالات للمشتركين.",
+    "usage": "تُسمّى في أخبار الاتصالات السوريّة «الأونو». وتُعيَّن الوحدة باسم موضعها أو رقمها عند وصف تشغيلها أو استبدالها.",
+    "variants": [
+      {
+        "text": "الأونو",
+        "note": "الصيغة الواردة في أخبار مراكز الهاتف في ريف دمشق."
+      }
+    ],
+    "links": [
+      {
+        "path": "source-athr-optical-access-units-damascus.html",
+        "relation": "witness",
+        "locator": "صدر تصريح مدير الإدارة الفنّية، ٢٣ كانون الثاني ٢٠٢٤",
+        "form": "وحدات النفاذ الضوئية “الأونو”"
+      },
+      {
+        "path": "article-harna-exchange.html#section-p2",
+        "relation": "editorial",
+        "locator": "وحدات النفاذ الضوئي في خبر المشروع"
+      }
+    ]
+  },
+  {
+    "id": "badal-naql",
+    "lemma": "بَدَلُ نَقْلٍ",
+    "category": "administration",
+    "definition": "مبلغٌ يُدفع لقاء نفقات الانتقال، ومنه ما يُصرف للعامل للوصول إلى مكان عمله.",
+    "usage": "يُذكر زمن صرفه والجهة التي تدفعه والفئة المشمولة. وفي تصريح مجلس التلّ سنة ٢٠٢٤ ورد بدل شهريّ للبعيدين عن مركز المدينة.",
+    "links": [
+      {
+        "path": "source-council-2024.html",
+        "relation": "witness",
+        "locator": "فقرة نقل المعلّمين والموظّفين بعد أخبار تأهيل المدارس",
+        "form": "بدل نقل شهري"
+      },
+      {
+        "path": "article-school-work.html#section-p2",
+        "relation": "editorial",
+        "locator": "بدل النقل للمعلّمين البعيدين عن مركز المدينة"
+      }
+    ]
+  },
+  {
+    "id": "raqaba-tamwiniyya",
+    "lemma": "رَقَابَةٌ تَمْوِينِيَّة",
+    "category": "administration",
+    "definition": "متابعةُ الجهة المختصّة للسلع المعروضة في الأسواق وما يتعلّق بجودتها وصلاحيّتها وأسعارها وفواتيرها.",
+    "usage": "يُذكر اسم الجهة وزمن الجولة ونطاقها في الخبر. وتؤخذ نتائج المخالفات من محاضر الضبط عند إتاحتها.",
+    "links": [
+      {
+        "path": "source-market.html",
+        "relation": "witness",
+        "locator": "صدر خبر جولة المديريّة في ١٩ شباط ٢٠٢٦",
+        "form": "الرقابة التموينية"
+      },
+      {
+        "path": "article-town-market.html#section-p3",
+        "relation": "editorial",
+        "locator": "الأسعار وصلاحيّة السلع والفواتير"
+      }
+    ]
+  },
+  {
+    "id": "ihala-tibbiyya",
+    "lemma": "إِحَالَةٌ طِبِّيَّة",
+    "category": "administration",
+    "definition": "توجيهُ مريض إلى جهة صحيّة أخرى لاستكمال الرعاية أو الحصول على خدمة متاحة لديها.",
+    "usage": "يُذكر المرفق الذي تُحال إليه الحالة والجهة التي تنسّق الإحالة بحسب السند. وقد يتطلّب تنفيذها نقل المريض بين مكانين.",
+    "links": [
+      {
+        "path": "source-referral.html",
+        "relation": "witness",
+        "locator": "تصريح أسامة الحسين في وصف شعبة الإحالة",
+        "form": "شعبة الإحالة"
+      },
+      {
+        "path": "article-referral-office.html#section-p2",
+        "relation": "editorial",
+        "locator": "التنسيق بين مرافق العلاج ونقل المرضى"
+      }
+    ]
+  },
+  {
+    "id": "musahama-ayniyya",
+    "lemma": "مُسَاهَمَةٌ عَيْنِيَّة",
+    "category": "local-life",
+    "definition": "ما يُقدَّم من أشياء أو موادّ أو تجهيزات، كالأجهزة والشتلات وأدوات العمل.",
+    "usage": "تُسمّى الموادّ والجهات التي قدّمتها حسب الخبر. وتُطلب قوائم التسليم لتعيين مقادير الموادّ وقيمتها.",
+    "links": [
+      {
+        "path": "source-kafo.html",
+        "relation": "witness",
+        "locator": "تصريح إسراء عيبور في تعداد مواد التبرّع",
+        "form": "عينية"
+      },
+      {
+        "path": "article-kafo-streets.html#section-p3",
+        "relation": "editorial",
+        "locator": "المتطوّعون وإشراف المجلس ومساهمات الأهالي"
+      },
+      {
+        "path": "article-national-hospital.html#section-p3",
+        "relation": "related",
+        "locator": "مساهمة الأهالي والمنظّمات في تجهيز المشفى"
+      }
+    ]
+  },
+  {
+    "id": "maduba",
+    "lemma": "مَأْدُبَة",
+    "category": "local-life",
+    "definition": "طعامٌ يُعدّ للضيوف في مناسبة، ومنه طعامُ الغداء في احتفالات الزواج.",
+    "usage": "يُضبط يوم المأدبة ومكانها ومَن أعدّها بحسب الخبر. وإذا ورد تقدير عدد الحضور، نُسب إلى قائله.",
+    "links": [
+      {
+        "path": "source-wedding.html",
+        "relation": "related",
+        "locator": "تصريح كمال عرنوس بشأن الغداء السابق للزفاف"
+      },
+      {
+        "path": "article-collective-wedding.html#section-p3",
+        "relation": "editorial",
+        "locator": "مأدبة الغداء السابقة للزفاف"
+      }
+    ]
+  },
+  {
+    "id": "madfan-biri",
+    "lemma": "مَدْفَنٌ بِئْرِيّ",
+    "category": "geography",
+    "definition": "مدفنٌ محفور على هيئة بئرٍ أو له منفذٌ رأسيّ يهبط منه إلى موضع الدفن.",
+    "usage": "يُوصف ما يثبته مخطّط الكشف من المدخل والممرّ ومستويات القبور. ويَرِد وصف «بئريّة الشكل» في خبر مدافن مار تقلا.",
+    "links": [
+      {
+        "path": "source-excavations-2010.html",
+        "relation": "witness",
+        "locator": "تصريح محمود حمود بشأن المدافن المنحوتة في الصخر",
+        "form": "المدافن بئرية الشكل"
+      },
+      {
+        "path": "article-collective-shaft.html#section-p1",
+        "relation": "editorial",
+        "locator": "القبور العُليا والقبران تحت الممرّ"
+      }
+    ]
+  },
+  {
+    "id": "athath-janaizi",
+    "lemma": "أَثَاثٌ جَنَائِزِيّ",
+    "category": "evidence",
+    "definition": "أشياءُ وُضعت في المدفن عند الدفن أو في سياق شعائره، ومنها الحُلِيّ والأواني.",
+    "usage": "تُعيّن نسبة القطعة إلى المدفن أو إلى قبرٍ معيّن بحسب موضع العثور عليها في سجلّ التنقيب. وقد تُذكَر مجموعة اللُّقى جملةً في الخبر الصحفيّ.",
+    "links": [
+      {
+        "path": "source-excavations-2010.html",
+        "relation": "witness",
+        "locator": "تصريح محمود حمود بشأن الأساور والخواتم والأواني",
+        "form": "الأثاث الجنائزي"
+      },
+      {
+        "path": "article-collective-shaft.html#section-p2",
+        "relation": "editorial",
+        "locator": "الحُلِيّ والأواني في أثاث المدافن"
+      }
+    ]
+  },
+  {
+    "id": "qanat-jarr-al-miyah",
+    "lemma": "قَنَاةُ جَرِّ المِيَاهِ",
+    "category": "geography",
+    "definition": "مجرًى مهيّأ لنقل الماء من منبعه أو موضع أخذه إلى موضع الانتفاع به.",
+    "usage": "يُبيَّن مأخذ القناة ومسارها وموضع انتهائها إذا سمّتها المصادر. وتذكر مادّة حلبون قناةً نُحت جانبٌ كبيرٌ منها في الصخر.",
+    "links": [
+      {
+        "path": "source-halbun-site.html",
+        "relation": "witness",
+        "locator": "فقرة قناة حلبون المنحوتة في الصخر وبلوغها نبع الفاخوخ",
+        "form": "قناة جر المياه"
+      },
+      {
+        "path": "article-maaraba-waterwork.html#section-p3",
+        "relation": "related",
+        "locator": "ملتقى الواديين ومأخذ القناة"
+      }
+    ]
+  },
+  {
+    "id": "isnad",
+    "lemma": "إِسْنَاد",
+    "category": "evidence",
+    "definition": "عزو خبر أو نصّ إلى قائله بذكر طريق الرواية إليه. ويطلق الإسناد أيضًا على سلسلة الرواة المذكورة في ذلك الطريق.",
+    "usage": "يُربط اسم الموضع بالراوي أو بفعل التلقّي الذي جاوره في السند. وتقابل طرق الرواية لتمييز صيغ أسماء الرواة.",
+    "links": [
+      {
+        "path": "source-isnad-manin.html",
+        "locator": "ترجمة إسحاق السرّاج، ص ٢٠٨–٢٠٩",
+        "relation": "witness",
+        "form": "بمنين"
+      },
+      {
+        "path": "article-reading-circles.html#section-p2",
+        "locator": "موضع مَنِين في سند ترجمة السرّاج",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "qiraa-ala-al-shaykh",
+    "lemma": "قِرَاءَةٌ عَلَى الشَّيْخِ",
+    "category": "local-life",
+    "definition": "وجهٌ من وجوه التلقّي تُعرض فيه قراءة النصّ على الشيخ بحضوره، من الراوي أو من قارئ يسمع الراوي قراءته.",
+    "usage": "يُثبت من صيغة الرواية ما تعيّنه من شخص ومكان. وفي خبر المقرئ محمد بن رزق الله تعيّن صيغة القراءة مَنِين موضعًا للتلقّي.",
+    "links": [
+      {
+        "path": "source-ibn-asakir.html",
+        "locator": "الترجمة ٦٣٤٥، ص ١٩–٢٠",
+        "relation": "witness",
+        "form": "قراءة عليه بمنين"
+      },
+      {
+        "path": "article-reading-circles.html#section-p1",
+        "locator": "القراءة على المقرئ محمد بن رزق الله",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "matn-wa-sharh",
+    "lemma": "مَتْنٌ وَشَرْح",
+    "category": "historical-writing",
+    "definition": "المتن نصّ يُتّخذ أصلًا للشرح. والشرح عمل يبيّن عباراته أو يتوسّع في بيان معانيه وأخباره.",
+    "usage": "يُميّز في الإحالة بين عنوان المتن وصاحبه وعنوان الشرح وصاحبه. وقد يجتمع العنوانان في صفحة عنوان واحدة أو بطاقة فهرس.",
+    "links": [
+      {
+        "path": "source-fath-wahbi.html",
+        "locator": "تبويب «المتن» ورأس بطاقة الشرح",
+        "relation": "related"
+      },
+      {
+        "path": "article-fath-manuscripts.html#section-p1",
+        "locator": "تاريخ العتبي وشرح المنيني",
+        "relation": "editorial"
+      }
+    ]
+  },
+  {
+    "id": "laqta-archifiyya",
+    "lemma": "لَقْطَةٌ أَرْشِيفِيَّة",
+    "category": "evidence",
+    "definition": "صورة مفردة من تسلسل تصوير مادّة محفوظة. وقد تتناول اللقطة وجهًا من ورقة، أو صفحتين متقابلتين، أو جزءًا من السجلّ.",
+    "usage": "يُعيّن رقم اللقطة من النسخة التي طُلبت أو قوبلت. ويفرد جدول إسام عدد الصفحات عن عدد اللقطات في وصف الدفاتر.",
+    "links": [
+      {
+        "path": "source-isam-damascus-general-register-inventory-pdf.html",
+        "relation": "related",
+        "locator": "جدول المجلّدات، عمود Sayfa / Poz"
+      },
+      {
+        "path": "document-isam-damascus-general-register-inventory-pdf.html",
+        "relation": "editorial",
+        "locator": "مقادير السجلّات ٥ و١٠ و٦٣"
+      },
+      {
+        "path": "article-tall-commons-damascus-mixed-court-catalogue-1940.html#section-separate-series-and-folios",
+        "relation": "editorial",
+        "locator": "اختلاف أعداد الصفحات واللقطات في دفاتر المحاكم"
+      }
+    ]
+  },
+  {
+    "id": "mahkama-mukhtalata",
+    "lemma": "مَحْكَمَةٌ مُخْتَلَطَة",
+    "category": "administration",
+    "definition": "في سورية زمن الانتداب، جهة قضائيّة يشارك في هيئتها قضاة سوريّون وفرنسيّون بحسب تنظيمها. ويذكر قرار 316/LR لسنة ١٩٤٠ قواعد التأليف والإجراءات والاختصاص، ومنها النظر في قضايا يكون أحد أطرافها أجنبيًّا بالشروط التي يعيّنها القرار.",
+    "usage": "تُقرن التسمية في الإحالة بالأرشيف ورمز المجموعة ولغة السجلّ. ويُستدلّ على ولاية المحكمة في قضيّة بعينها من أوراق القضيّة أو من النصّ المنظّم لاختصاصها.",
+    "links": [
+      {
+        "path": "source-isam-damascus-232-french-mixed-1940-registers.html",
+        "relation": "related",
+        "locator": "المجموعة الفرنسيّة İKA ŞS-232"
+      },
+      {
+        "path": "article-tall-commons-damascus-mixed-court-catalogue-1940.html#section-separate-series-and-folios",
+        "relation": "editorial",
+        "locator": "سجلّات المحاكم المختلطة بالعربيّة والفرنسيّة"
+      },
+      {
+        "path": "source-amu-mandate-bulletin-316lr-mixed-courts-1940.html",
+        "relation": "related",
+        "locator": "الموادّ ١ و٢ و٤ و٥، ص ٥٩٤–٥٩٥ من نشرة المفوّضيّة"
+      }
+    ]
+  },
+  {
+    "id": "saff-mulazimin",
+    "lemma": "صَفُّ المُلازِمِينَ",
+    "category": "local-life",
+    "definition": "تسمية لشعبة من التلاميذ في بعض المدارس الابتدائيّة العثمانيّة. وتصف دراسة كشف مدرسة بلبل خاتون بأماسية شعبة الملازمين بأنها تمهّد للسنة الأولى.",
+    "usage": "يُحفظ رسم «صف ملازمين» في نقل كشف التلّ. ويذكر الأتاسي في تفريغه مبادئ القراءة والأبجديّة العثمانيّة، ويعرض في تفريغي حرستا وعربين ألفاظًا قريبة لهذه الشعبة.",
+    "links": [
+      {
+        "path": "source-ottoman-tall-school-primary-mf-ibt-46-66-006-001.html",
+        "relation": "witness",
+        "form": "صف ملازمين",
+        "locator": "عنوان قائمة التلاميذ على يسار الصورة 006_001"
+      },
+      {
+        "path": "source-tall-school-ottoman-1895-mf-ibt-46-66.html",
+        "relation": "witness",
+        "form": "صف الملازمين",
+        "locator": "تفريغ الأتاسي، عنوان الصفّ وذكر موادّه"
+      },
+      {
+        "path": "source-amasya-mulazimin-school-1905.html",
+        "relation": "related",
+        "locator": "جدول الملازمين في مدرسة بلبل خاتون بأماسية"
+      },
+      {
+        "path": "article-farhati-ottoman-school-1895.html#section-reserve-student",
+        "relation": "editorial",
+        "locator": "موضع اسم الفرحاتي في صفّ الملازمين"
+      },
+      {
+        "path": "source-ottoman-harasta-primary-mf-ibt-46-66.html",
+        "relation": "related",
+        "locator": "قسم الملازمين في تفريغ كشف حرستا"
+      }
+    ]
+  },
+  {
+    "id": "ijaza-bil-mukataba",
+    "lemma": "إِجَازَةٌ بِالمُكَاتَبَة",
+    "category": "local-life",
+    "definition": "إذنٌ يبلّغه عالِمٌ إلى من يُجيزه بطريق الكتابة، في رواية نصّ أو جملةٍ من مرويّاته بحسب صيغة الإذن.",
+    "usage": "يُذكر طريق المكاتبة وتسمّى أطرافها على ما في الشاهد. وإذا ورد الخبر مجملًا في ترجمة، يُطلب نصّ الإجازة لتعيين الكتب أو المرويّات التي تناولتها.",
+    "links": [
+      {
+        "path": "source-muradi-abderrahman-manini.html",
+        "relation": "witness",
+        "form": "وأجازه من مصر بالمكاتبة",
+        "locator": "ج ٢، ص ٢٧٥، خبر إجازات عبد الرحمن المنيني"
+      },
+      {
+        "path": "article-rahman-letters.html#section-p2",
+        "relation": "editorial",
+        "locator": "علماء مصر الذين ذكر المرادي إجازتهم"
+      }
+    ]
+  },
+  {
+    "id": "waqf",
+    "lemma": "وَقْف",
+    "category": "administration",
+    "definition": "تخصيص عينٍ أو منفعتها لجهةٍ معيّنة على وجه الاستمرار بحسب الصيغة المقرّرة. ويطلق الوقف في أوصاف العقارات على المال الموقوف نفسه.",
+    "usage": "يُعيّن في الخبر العقار الموقوف والجهة المستفيدة بحسب عبارة الشاهد. ويُذكر حدّ الوقف وتاريخه إذا عيّنهما النصّ.",
+    "links": [
+      {
+        "path": "source-alawi-review.html",
+        "relation": "witness",
+        "form": "أوقاف جامع التل",
+        "locator": "عرض الفصل الرابع، خبر الأرض ووثيقة سنة ٩٩١ هـ، كما نقله العرض"
+      },
+      {
+        "path": "article-great-mosque.html#section-p1",
+        "relation": "editorial",
+        "locator": "أرض الشرق في خبر الوقف"
+      }
+    ]
+  },
+  {
+    "id": "wakala",
+    "lemma": "وَكَالَة",
+    "category": "administration",
+    "definition": "إذنٌ يُنيب به الموكّلُ شخصًا في إجراء تصرّفٍ يجوز أن يتولّاه عنه. وقد يوثّق القاضي الإذن وحدوده وأسماء أطرافه في حجّة.",
+    "usage": "تُضبط صفة كلّ اسم بحسب صيغة الحجّة. وعند نقل قائمةٍ وصفتها روايةٌ بأنّها لأهل التوكيل، تُذكر صفة القائمة على ما في الرواية إلى أن تُعاين الحجّة.",
+    "links": [
+      {
+        "path": "source-alawi-review.html",
+        "relation": "witness",
+        "form": "يحق لهم التوكيل",
+        "locator": "عرض الفصل الخامس، فقرة وثيقة حلبون"
+      },
+      {
+        "path": "article-halbon-proxy.html#section-p3",
+        "relation": "editorial",
+        "locator": "القراءة المطلوبة لصيغة الوكالة"
+      }
+    ]
+  },
+  {
+    "id": "mashlah",
+    "lemma": "مَشْلَح",
+    "category": "local-life",
+    "definition": "موضعُ نزع الثياب ولبسها في الحمّام العامّ. ويختلف موضعه من بقيّة الغرف وتفصيل بنائه من حمّامٍ إلى آخر.",
+    "usage": "تُحفظ التسمية إذا وردت في وصف الحمّام. ويُنسب وصف المشلح إلى المبنى الذي عيّنه الشاهد.",
+    "links": [
+      {
+        "path": "source-baths.html",
+        "relation": "witness",
+        "form": "مشلح",
+        "locator": "فقرة وصف حمّام حلبون في تقرير جلسة ٥ تشرين الثاني ٢٠٠٩"
+      },
+      {
+        "path": "article-village-bath.html#section-p3",
+        "relation": "editorial",
+        "locator": "أجزاء حمّام حلبون في تقرير المحاضرة"
+      }
+    ]
+  },
+  {
+    "id": "mintaqa-idariyya",
+    "lemma": "مِنْطَقَة إِدَارِيَّة",
+    "category": "administration",
+    "definition": "وحدةٌ من وحدات التقسيم الإداريّ في سورية. وفي البيانات الحديثة تُذكر ضمن محافظة، وتندرج فيها ناحيةٌ أو أكثر. وقد تحمل المنطقة وناحية مركزها وبلدة المركز الاسم نفسه.",
+    "usage": "يُصرَّح بالمرتبة عند ذكر الموضع في تعدادٍ أو قرارٍ إداريّ، ويُقيَّد إطلاق الاسم بزمان الشاهد.",
+    "links": [
+      {
+        "path": "source-census-2004.html",
+        "relation": "editorial",
+        "locator": "الجدول المنقول، ريف دمشق، المنطقة والناحية والتجمّع المسمّاة بالتلّ"
+      },
+      {
+        "path": "article-ottoman-affiliation.html#section-p3",
+        "relation": "editorial",
+        "locator": "التلّ في دليل ١٩٥٢ وفي الإحالة إلى مرسوم ١٩٦٤"
+      }
+    ]
+  },
+  {
+    "id": "nawbat-al-saqy",
+    "lemma": "نَوْبَةُ السَّقْي",
+    "category": "local-life",
+    "definition": "وقتٌ معلوم في دورةٍ يعود فيها الانتفاع بالماء إلى صاحب حقٍّ أو إلى الجهة المسمّاة عند توزيع الماء.",
+    "usage": "يُذكر طول النوبة والدورة والجهة المستحقّة على ما في القيد. وتظلّ كمية الماء رهينةً بمعرفة التصريف الفعليّ خلال المدّة.",
+    "links": [
+      {
+        "path": "source-lala-mustafa-waqf-tall-water.html",
+        "relation": "witness",
+        "form": "يوم واحد وليلة واحدة على نوب أهله",
+        "locator": "ص ٧٨ من نشر دائرة الأوقاف، أوّل الصفحة"
+      },
+      {
+        "path": "article-water-shares.html#section-p3",
+        "relation": "editorial",
+        "locator": "نوبة المجرى في الوقفيّة"
+      }
+    ]
+  },
+  {
+    "id": "maqsam-al-maa",
+    "lemma": "مَقْسَمُ المَاءِ",
+    "category": "geography",
+    "definition": "موضعُ قسمة الماء على المجاري المتفرّعة أو وجوه السقي. وقد يوصف في خبرٍ باسم الأرض التي يقع المقسم فيها أو التي يصلها الماء منه.",
+    "usage": "يُذكر موضع قسمة الماء والمجاري التي تتفرّع منه عند ورودها في الشاهد. ومن أمثلته مقاسم نهر عين مَنِين في أراضي التلّ. ويُضبط وقت السقي من قيد النوبة أو جدولها إذا أمكن مقابلته.",
+    "links": [
+      {
+        "path": "source-alawi-review.html",
+        "relation": "witness",
+        "form": "مقاسمه في أراضي التل",
+        "locator": "عرض الفصل الثالث، فقرة فروع نهر عين مَنِين"
+      },
+      {
+        "path": "article-water-shares.html#section-p2",
+        "relation": "editorial",
+        "locator": "المقاسم وموارد السقاية"
+      }
+    ]
+  },
+  {
+    "id": "al-bafrike",
+    "lemma": "البفريكة",
+    "category": "local-life",
+    "definition": "اسمٌ محلّيّ لمنشرة خشبٍ كانت تُدار بالماء، بحسب عرض كتاب فارس أحمد العلاوي عن التلّ.",
+    "usage": "يُحفظ رسم الاسم كما ورد في العرض. وتبقى قراءة ضبطه وموضع المنشأة وطريق الماء إليها معلّقةً على شاهدٍ محلّيّ يعيّنها.",
+    "links": [
+      {
+        "path": "source-alawi-review.html",
+        "relation": "witness",
+        "form": "تعرف بالبفريكة",
+        "locator": "عرض الفصل الرابع، فقرة الطواحين والمناشر"
+      },
+      {
+        "path": "article-mills-harna.html#section-p3",
+        "relation": "editorial",
+        "locator": "منشرة البفريكة"
+      }
+    ]
+  },
+  {
+    "id": "daftar-al-ahkam",
+    "lemma": "دَفْتَرُ الأَحْكَام",
+    "category": "administration",
+    "definition": "سجلٌّ تُقيّد فيه صور الأحكام الصادرة عن الديوان العثمانيّ والموجّهة إلى جهاتٍ في أعمال الولاية أو نواحيها. ويُسمّى الدفتر بحسب الجهة التي رُتّبت فيها مادّته.",
+    "usage": "يُذكر رقم الدفتر والصفحة التي يبدأ فيها الحكم. ويُفصل ترقيم المفَرِّغ عن أرقام الأصل، وتُسمّى الدفاتر التي أحال الحكم إليها بحسب صيغة الإحالة.",
+    "links": [
+      {
+        "path": "source-can-damascus-ahkam-eight-transcription-1843-1850.html",
+        "relation": "witness",
+        "form": "Ahkâm Defteri",
+        "locator": "عنوان الملخّص التركيّ في ص III"
+      },
+      {
+        "path": "article-farhat-bekaa-damascus-ahkam-register-eight.html#section-two-ranges",
+        "relation": "editorial",
+        "locator": "مدّة التفريغَين وموضع صور الدفتر"
+      }
+    ]
+  },
+  {
+    "id": "ruznamja",
+    "lemma": "رُوزْنَامْجَة",
+    "category": "administration",
+    "definition": "لفظٌ استعمل في الدواوين العثمانيّة لدفترٍ تُقيّد فيه وقائع الأعمال مرتَّبةً في الزمن. وتُعيّن الإضافة أو سياق القيد نوع الأعمال التي خُصّ بها.",
+    "usage": "يُحفظ وصف الروزنامجة إذا عيّنه الشاهد. وإذا أحال الحكم إليها مع دفاتر مالية أخرى، تذكر وظيفة الإحالة ويُطلب الرقم أو الصفحة من سجلّها.",
+    "links": [
+      {
+        "path": "source-haliloglu-damascus-ahkam-eight-deir-salman.html",
+        "relation": "witness",
+        "form": "rûznâmçe-i hümâyûn",
+        "locator": "ص ٨٤ من التفريغ، لقطة PDF ٩٥، ذكر الرجوع إلى سجلات الدفترخانة"
+      },
+      {
+        "path": "article-farhat-bekaa-damascus-ahkam-register-eight.html#section-land-and-court-copies",
+        "relation": "editorial",
+        "locator": "الإحالات في عريضة دير سلمان"
+      }
+    ]
+  },
+  {
+    "id": "ramz-al-katib",
+    "lemma": "رَمْزُ الكَاتِب",
+    "category": "evidence",
+    "definition": "كلمةٌ أو علامةٌ تُثبَت في موضعٍ معلوم من النسخة للدلالة على الكاتب. وفي بعض صور الأحكام العثمانيّة يأتي الرمز في الخاتمة بعد التأريخ.",
+    "usage": "يُقرأ الرمز بموضعه من الحكم ويُقابل بأمثلةٍ من الدفتر نفسه. وتُثبت أسماء أطراف المعاملة من المواضع التي سمّاهم فيها المتن.",
+    "links": [
+      {
+        "path": "source-can-damascus-ahkam-eight-ferhat-clerk.html",
+        "relation": "witness",
+        "form": "Ferhat",
+        "locator": "ص ٢٨ في قائمة الرموز وص ٢٩٨ في ذيل حكمٍ عن حمص، تفريغ جان"
+      },
+      {
+        "path": "article-farhat-bekaa-damascus-ahkam-register-eight.html#section-baalbek-and-clerk",
+        "relation": "editorial",
+        "locator": "حجج النسب ورسم الرمز"
+      }
+    ]
+  },
+  {
+    "id": "murfaq",
+    "lemma": "مُرْفَق",
+    "category": "evidence",
+    "definition": "وثيقةٌ تُضمّ إلى رسالةٍ أو تقريرٍ لبيان ما يستند إليه أو لاستكمال مادّته. وقد يفرد الناشر للمرفق عنوانًا ورقمًا تحت رقم الرسالة.",
+    "usage": "تُعيّن الرسالة الحاملة ورقم المرفق وتاريخ كلٍّ منهما إن ظهر. ويُرجع إلى صدر نصّ المرفق لتعيين مخاطَبيه إذا أجمل عنوان الناشر جهة الخطاب.",
+    "links": [
+      {
+        "path": "source-british-bluebook-1843-basilios-west-bekaa-63.html",
+        "relation": "witness",
+        "form": "Inclosure 1 in No. 63.",
+        "locator": "ص ١١٢ من الجزء الثاني من المراسلات البريطانيّة"
+      },
+      {
+        "path": "article-farhat-zahle-1841-printed-bishop-letter.html#section-bishop-extract",
+        "relation": "editorial",
+        "locator": "مقابلة مرفق روز بمقتطف الإرساليّة"
+      }
+    ]
+  },
+  {
+    "id": "gross-population-density",
+    "lemma": "الكَثَافَةُ السُّكَّانِيَّةُ الشَّائِبَة",
+    "category": "geography",
+    "definition": "نسبة عدد السكّان إلى جملة مساحة الرقعة المدروسة بما فيها أرض السكن والطرق والخدمات وغيرها من الاستعمالات.",
+    "usage": "يَرِد هذا الاسم في برنامج مسابقة التلّ. ويُذكر عند استعماله نوع الرقعة، وهل العدد من إحصاء السكّان أم من تقدير سعة الاستيعاب.",
+    "variants": [
+      {
+        "text": "الكثافة الشائبة",
+        "note": "صيغة مختصرة في رأس السطر الأوّل من جدول ص ١٧."
+      }
+    ],
+    "links": [
+      {
+        "path": "source-competition.html",
+        "relation": "witness",
+        "form": "الكثافة السكانية الشائبة",
+        "locator": "ص ١٧، العبارة فوق جدول محدّدات الاستيعاب"
+      },
+      {
+        "path": "article-planning-capacity.html#section-p1",
+        "relation": "editorial",
+        "locator": "تطبيق الكثافة على جملة أرض الدراسة"
+      }
+    ]
+  },
+  {
+    "id": "urban-infill",
+    "lemma": "مَلْءٌ حَضَرِيّ",
+    "category": "geography",
+    "definition": "استعمال رقعة شاغرة في النسيج العمرانيّ أو متّصلة به لاستكمال بنائه.",
+    "usage": "تُعيّن الرقعة التي سمّاها المصدر وموضعها ومساحتها. وتُحفظ التسمية على رسمها عند نقلها نصًّا.",
+    "links": [
+      {
+        "path": "source-competition.html",
+        "relation": "witness",
+        "form": "ملأ حضري",
+        "locator": "ص ١٦، وصف المنطقة الثالثة C على الجهة الجنوبيّة"
+      },
+      {
+        "path": "article-study-boundary.html#section-p1",
+        "relation": "editorial",
+        "locator": "الرقعة الجنوبيّة في القطاعات الثلاثة"
+      }
+    ]
+  },
+  {
+    "id": "hectare",
+    "lemma": "هِكْتَار",
+    "category": "geography",
+    "definition": "وحدة لقياس المساحة تساوي عشرة آلاف متر مربّع.",
+    "usage": "يُصرَّح بالتحويل عند مقابلة ما كُتب بالهكتار وما كُتب بالمتر المربّع، وتُحفظ دقّة العدد كما هي في الجدول المنقول.",
+    "links": [
+      {
+        "path": "source-competition.html",
+        "relation": "witness",
+        "form": "هكتار",
+        "locator": "ص ١٦، وحدة مساحة الدراسة والقطاعات الثلاثة"
+      },
+      {
+        "path": "article-commerce-table.html#section-p3",
+        "relation": "editorial",
+        "locator": "تحويل مساحة التجارة من المتر المربّع إلى الهكتار"
+      },
+      {
+        "path": "article-school-land.html#section-p1",
+        "relation": "editorial",
+        "locator": "تحويل مساحة التعليم الأساسيّ إلى الهكتار"
+      }
+    ]
+  },
+  {
+    "id": "dunam",
+    "lemma": "دُونَم",
+    "category": "geography",
+    "definition": "وحدةٌ لقياس مساحة الأرض تفاوت مقدارها في الاستعمالات التاريخيّة باختلاف نظام القياس والموضع.",
+    "usage": "يُحفظ العدد بالدونم إذا صرّح به الشاهد. ويُشترط لتحويله إلى المتر المربّع تعيين معيار الدونم في الوثيقة أو في نظام القياس الذي عملت به.",
+    "links": [
+      {
+        "path": "source-commons-1940.html",
+        "relation": "witness",
+        "form": "دونم",
+        "locator": "أوّل قسمَين في كشف القسمة المنقول، في سطر الرضايم"
+      },
+      {
+        "path": "source-emecen-donum-1994.html",
+        "relation": "witness",
+        "form": "DÖNÜM",
+        "locator": "ص ٥٢١، تعريف الدونم ومقاديره"
+      },
+      {
+        "path": "article-dunams-and-shares.html#section-p3",
+        "relation": "editorial",
+        "locator": "مقدار الحصّة ومعيار الدونم"
+      }
+    ]
+  },
+  {
+    "id": "al-qawaser",
+    "lemma": "القَوَاصِر",
+    "category": "names",
+    "definition": "اسم أرضٍ من أراضي التلّ، يَرِد في عرض كتاب العلاوي وفي النقل المحلّي لقسمة المشاع، ويستعمله كتيّب مجلس التلّ في أسماء منشآت الماء.",
+    "usage": "يُعيَّن الشاهد الذي ورد فيه الاسم، ويُستفاد من الخريطة أو الوثيقة العقاريّة في تعيين الرقعة المقصودة وحدودها.",
+    "links": [
+      {
+        "path": "source-commons-1940.html",
+        "relation": "witness",
+        "form": "القواصر",
+        "locator": "صدر الرواية وذكر قسم عبد الله هلال وشركائه"
+      },
+      {
+        "path": "source-competition.html",
+        "relation": "witness",
+        "form": "القواصر",
+        "locator": "ص ٣٣، الآبار وخزّان الماء"
+      },
+      {
+        "path": "article-qawaser-exception.html#section-p2",
+        "relation": "editorial",
+        "locator": "لفظ القواصر في ثلاثة أرباع من الكشف"
+      },
+      {
+        "path": "article-qawaser-musa.html#section-p2",
+        "relation": "editorial",
+        "locator": "الاسم في قائمة المنشآت الواجب استبقاؤها"
+      }
+    ]
+  }
+]

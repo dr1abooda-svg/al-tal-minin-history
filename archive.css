@@ -70,6 +70,39 @@ nav a[aria-current] { border-block-end: .14rem solid var(--teal); font-weight: b
 .reading { max-inline-size: 47rem; font-size: 1.08rem; }
 .reading section { padding-block: .5rem 1rem; margin-block-end: 1rem; border-block-end: 1px solid var(--rule); }
 .reading section:target { border-inline-start: .2rem solid var(--teal); padding-inline-start: .8rem; }
+.glossary-directory, .glossary-entry, .glossary-cross-references { max-inline-size: 57rem; }
+.glossary-index-jump { border-block: 1px solid var(--rule); margin-block: 1.15rem 1.7rem; padding-block: .35rem; }
+.glossary-index-jump a { color: var(--teal); font-weight: 700; }
+.glossary-topic-index { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 0 1.35rem; margin-block-end: 1.4rem; }
+.glossary-topic-index a { border-block-end: 1px solid var(--rule); padding-block: .55rem; }
+.glossary-group { display: grid; grid-template-columns: minmax(7rem, 1fr) minmax(0, 3fr); gap: clamp(.6rem, 3vw, 2rem); border-block-start: 1px solid var(--rule); padding-block: 1rem; }
+.glossary-group:target { border-block-start: .2rem solid var(--teal); }
+.glossary-group > h3 { margin: 0; color: var(--dark); font-size: 1.05rem; }
+.glossary-term-list, .glossary-references, .glossary-cross-references ul { list-style: none; padding: 0; margin: 0; }
+.glossary-term-list li + li { margin-block-start: .65rem; }
+.glossary-term-list li h4 { font-size: 1.05rem; margin: 0; }
+.glossary-term-list p { color: var(--muted); margin: 0; }
+.glossary-letter-index { gap: .45rem; margin-block-end: 1rem; }
+.glossary-letter-index a {
+  display: grid; place-items: center; min-inline-size: 2.6rem; min-block-size: 2.65rem;
+  border: 1px solid var(--rule); background: var(--surface); color: var(--teal); font-weight: 700;
+}
+.glossary-letter-index a:hover, .glossary-letter-index a:focus-visible { border-color: var(--teal); text-decoration: underline; }
+#glossary-letters { margin-block: 2rem; }
+.glossary-tools { margin-block: .75rem; }
+.glossary-entry .page-heading { padding-block-start: 1rem; }
+.glossary-entry section { margin-block: 1.5rem; }
+.glossary-entry section > p { max-inline-size: 68ch; }
+.glossary-entry section dl { display: grid; grid-template-columns: minmax(5rem, max-content) 1fr; gap: .5rem 1rem; }
+.glossary-entry section dd { margin: 0; }
+.glossary-entry section dt { font-weight: 700; overflow-wrap: anywhere; }
+.glossary-references li, .glossary-cross-references li { padding-block: .5rem; border-block-start: 1px solid var(--rule); }
+.glossary-references .record-meta, .glossary-cross-references .record-meta { display: block; }
+.glossary-form { margin-inline-end: .5rem; }
+.glossary-cross-references { margin-block: 1.9rem; padding: .9rem 1rem; border-inline-start: .22rem solid var(--teal); background: var(--surface); }
+@media (max-width: 40rem) {
+  .glossary-group { grid-template-columns: minmax(0, 1fr); }
+}
 .citations { font-size: .94rem; padding-inline-start: 1.15rem; margin-block-end: .5rem; }
 .citations li:target { background: #e5eee6; }
 .axis-bar { display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.5rem;border-bottom:1px solid var(--rule);padding-block:1rem }

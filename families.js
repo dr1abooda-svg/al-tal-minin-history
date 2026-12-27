@@ -20,8 +20,8 @@
       if(!r.el.hidden) count++;
     }
     for(const b of alphabet)b.setAttribute("aria-pressed",String(b.textContent===letter));
-    get("f-count").textContent=count ? "المداخل الظاهرة · "+num.format(count)+" من "+num.format(entries.length)
-      : "لا توجد مطابقة. أزل المرشّحات أو جرّب اسمًا أقصر.";
+    get("f-count").textContent=count ? "عدد المداخل المطابِقة "+num.format(count)+" من "+num.format(entries.length)
+      : "تعذّرت مطابقة البحث. جرّب صيغة أخرى للاسم أو عدّل المرشّحات.";
   };
   function reset(){
     input.value=""; selector.value=""; letter=""; filter();

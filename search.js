@@ -22,7 +22,8 @@
   const place = document.querySelector("#search-place");
   const axis = document.querySelector("#search-axis");
   const mode = document.querySelector("#search-mode");
-  const controls = {kind, period, place, axis, mode};
+  const controls = Object.fromEntries(Object.entries({kind, period, place, axis, mode}).filter(([, control]) => control));
+  const fixedGroup = form.dataset.group;
   const fmt = new Intl.NumberFormat("ar-EG");
   const size = 12;
   const normalize = value => value.normalize("NFKC").toLowerCase()
@@ -45,8 +46,14 @@
       return cache.get(x);
     };
     for (const r of records) {
-      r.fields = [r.title,r.text,...r.keywords.split("\n")];
-      r.clean = r.fields.map(folded);
+      r.fields = [
+        ...(r.witnesses ?? []).map(field => ({...field, kind:"witness"})),
+        {text:r.title, kind:"title"},
+        {text:r.text, kind:"summary"},
+        ...(r.editorial ?? []).map(field => ({...field, kind:"editorial"})),
+        ...r.keywords.split("\n").map(text => ({text, kind:"index"})),
+        ...(r.aliases ?? []).map(text => ({text, kind:"alias"})),
+      ].filter(({text}) => text).map(field => ({...field, normalized:folded(field.text)}));
     }
     for (const n of names) n.clean = [n.name,...n.aliases].map(folded);
     return {records,names};
@@ -78,17 +85,26 @@
     control.addEventListener("change", () => find());
   }
   const setState = update => history.replaceState({archiveSearch:{...history.state?.archiveSearch,...update}}, "");
+  const fieldKinds = {
+    witness: {rank:115,label:"في الشاهد"},
+    title: {rank:100,label:"في العنوان"},
+    summary: {rank:85,label:"في الخلاصة"},
+    editorial: {rank:80,label:"في صياغة الأرشيف"},
+    index: {rank:66,label:"في بيانات الفهرس"},
+    alias: {rank:63,label:"في صيغ البحث"},
+  };
   async function find(page = 1, backTo = "") {
     const token = ++revision;
     const query = input.value.trim().slice(0,160);
-    const exact = mode.value === "exact";
+    const exact = mode?.value === "exact";
     const phrase = exact ? query : normalize(query);
     const terms = phrase.split(" ").filter(Boolean);
-    const active = Boolean(query || kind.value || period.value || place.value || axis.value);
+    const active = Boolean(query || kind?.value || period?.value || place?.value || axis?.value);
     setState({query, page, backTo, ...Object.fromEntries(Object.entries(controls).map(([key,c])=>[key,c.value]))});
     groups.replaceChildren();
     directory.hidden = active;
     results.hidden = !active;
+    if (fixedGroup) filters.hidden = !active;
     if (!active) return;
     status.textContent = "يجري تحميل الفهرس…";
     try {
@@ -96,22 +112,27 @@
       const {records,names} = await dataset;
       if (token !== revision) return;
       const aliases = exact || !phrase ? [] : names.filter(n => n.clean.includes(phrase));
+      const searchGroup = fixedGroup || kind?.value;
       const hits = [];
       for (const r of records) {
-        if ((kind.value && r.group !== kind.value) || (place.value && !r.places.includes(place.value))
-          || (period.value && !r.periods.includes(period.value)) || (axis.value && !r.axes.includes(axis.value))) continue;
-        const text = exact ? r.fields : r.clean;
-        const field = phrase ? text.findIndex(x => x.includes(phrase)) : -1;
+        if ((searchGroup && r.group !== searchGroup) || (place?.value && !r.places.includes(place.value))
+          || (period?.value && !r.periods.includes(period.value)) || (axis?.value && !r.axes.includes(axis.value))) continue;
+        const searchable = exact ? r.fields.filter(field => !["index","alias"].includes(field.kind)) : r.fields;
+        const matches = phrase ? searchable.filter(field =>
+          (exact ? field.text : field.normalized).includes(phrase)) : [];
+        const field = matches[0];
         let rank, why;
         if (!query) [rank,why] = [1,"يطابق المرشّحات"];
-        else if (field >= 0) {
-          const literal = r.fields[field].includes(query);
-          rank = (field === 0 ? 100 : field === 1 ? 85 : 75) + (literal ? 4 : 0);
-          why = (literal ? "وردت العبارة" : "صيغة إملائية مطابقة") + [" في العنوان"," في الخلاصة"," في النص أو الفهرس"][Math.min(2,field)];
+        else if (field) {
+          const literal = field.text.includes(query);
+          const {rank: baseRank, label} = fieldKinds[field.kind];
+          rank = baseRank + (literal ? 4 : 0);
+          why = field.kind === "alias" ? "مطابقة في صيغ البحث" :
+            `${literal ? "وردت العبارة" : "وجدت المطابقة بعد توحيد الرسم"} ${label}`;
         } else if (exact || !phrase) continue;
-        else if (terms.every(term=>text.some(x=>x.includes(term)))) [rank,why] = [45,"تظهر الكلمات متفرّقة"];
+        else if (terms.every(term=>searchable.some(field=>field.normalized.includes(term)))) [rank,why] = [45,"تظهر كلمات البحث متفرّقة"];
         else {
-          const alias = aliases.find(n=>r.places.includes(n.id));
+          const alias = !fixedGroup && aliases.find(n=>r.places.includes(n.id));
           if (!alias) continue;
           [rank,why] = [20,"صلة بالمكان · "+alias.name];
         }
@@ -128,10 +149,12 @@
       for(const {r,why,field} of hits.slice((page-1)*size,page*size)) {
         const item=el("li");
         const link=el("a",r.title,"record-title");
-        link.href=r.path;
-        link.addEventListener("click",()=>setState({backTo:r.path,page}));
-        if (r.path === backTo) target=link;
-        const excerpt=field > 1 ? r.fields[field] : r.text;
+        const destination = field?.path ?? r.path;
+        link.href=destination;
+        link.addEventListener("click",()=>setState({backTo:destination,page}));
+        if (destination === backTo) target=link;
+        const excerpt=field && !["title","summary"].includes(field.kind) ?
+          field.locator ? `«${field.text}» · ${field.locator}` : field.text : r.text;
         item.append(el("div",r.group+" · "+why,"record-meta"),link,el("p",excerpt));
         list.append(item);
       }
@@ -151,7 +174,9 @@
     } catch (error) {
       if (token !== revision) return;
       dataset = undefined;
-      status.textContent = "تعذّر تحميل الفهرس. يمكنك تصفّح المواد حسب الفترة أدناه.";
+      status.textContent = fixedGroup ?
+        "تعذّر تحميل فهرس البحث. يمكنك تصفّح المعجم بحسب الباب أو الحرف." :
+        "تعذّر تحميل فهرس البحث. يمكنك تصفّح الدراسات بحسب الحقبة أدناه.";
       directory.hidden = false;
     }
   }
@@ -163,7 +188,7 @@
       status.scrollIntoView({block:"start"});
     }
   });
-  filters.hidden=false;
+  filters.hidden=Boolean(fixedGroup);
   document.querySelector("#clear-search").onclick=()=>{
     input.value="";
     for(const c of Object.values(controls)) c.value="";
